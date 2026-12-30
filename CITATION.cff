@@ -12,3 +12,4 @@ abstract: Analysis notebooks and reproducibility tools for experiments 01–18, 
 version: 0.4.2
 repository-code: https://github.com/bdiaconu/rovinari-garla-thermal-persistence
 license: MIT
+doi: 10.5281/zenodo.25783857

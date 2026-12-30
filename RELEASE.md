@@ -1,5 +1,9 @@
 # v0.4.2 · License terms and companion dataset
 
+[Software v0.4.2](https://doi.org/10.5281/zenodo.25783857) · [Dataset v0.1.2](https://doi.org/10.5281/zenodo.25783858)
+
+The DOI metadata update leaves the numerical inputs, notebooks and verification code unchanged. The companion dataset is required for model refitting in experiments 17 and 18.
+
 Original code is available under MIT. CC BY 4.0 covers eligible original research material. See [license scope](LICENSING.md) and [source terms](THIRD_PARTY_NOTICES.md). The separate v0.1.2 dataset supplies the 156 inputs for experiments 17 and 18. Changes since v0.4.0 affect documentation, licensing, citation metadata and checksums only.
 
 ## Historical notes

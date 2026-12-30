@@ -1,12 +1,14 @@
 # Rovinari–Gârla | Thermal persistence and surface disturbance
 
+[Software v0.4.2](https://doi.org/10.5281/zenodo.25783857) · [Dataset v0.1.2](https://doi.org/10.5281/zenodo.25783858)
+
 [License scope](LICENSING.md) · [Source notices](THIRD_PARTY_NOTICES.md)
 
 Research software • v0.4.2 • 30 December 2026
 
 [Reproduction guide and validation record](REPRODUCIBILITY.md) · [Data access and release notes](RELEASE.md)
 
-This snapshot connects the Rovinari–Gârla analysis to the reported values in manuscript v2.1 and supplementary materials v2.0. It covers the archived versions of these documents. It does not parse subsequent edits. Thermal persistence alone cannot establish combustion or an ignition date.
+This snapshot connects the Rovinari–Gârla analysis to the reported values in manuscript v2.1 and supplementary materials v2.0. It covers the archived versions of these documents. Manuscript v2.2 and supplement v2.1 add citation and replay information and clarify the notebook count. The evidence matrix retains the original audit locators. Thermal persistence alone cannot establish combustion or an ignition date.
 
 ## Companion data
 
@@ -62,4 +64,4 @@ python portable/run.py
 
 The runner validates 140 archived arrays and 16 upstream files, refits the spatial and temporal models of experiment 17, then passes its fresh predictions to experiment 18. Solar geometry for 18 comes from the new scene design. A separate copy of the archived software record documents the reference environment. Software version tables are diagnostic. Model and benchmark CSV checks require matching schemas, exact discrete values and absolute tolerance 1e-8 for floats. JSON values and raster arrays must match. Figures are generated separately from the numerical acceptance checks. Each invocation writes a new directory under results/.
 
-Custodian only — To prepare the inputs from the code package, run python portable/export.py PATH_TO_ROVINARI with the original project root. This is unnecessary for the companion package. The 00AM files document the prior v0.1.2 verification only. Review rights for satellite derivatives and third-party data before sharing either package.
+Custodian only — To prepare the inputs from the code package, run python portable/export.py PATH_TO_ROVINARI with the original project root. This is unnecessary for the companion package. The 00AM files document the prior v0.1.0 verification only. Review rights for satellite derivatives and third-party data before sharing either package.

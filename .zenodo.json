@@ -9,5 +9,13 @@
   ],
   "description": "Analysis notebooks and reproducibility tools for experiments 01–18, including verification of manuscript evidence and longitudinal benchmark reconstruction. MIT applies to original software only. Original documentation and analytical contributions are covered separately under CC BY 4.0. Third-party terms remain applicable. See LICENSING.md and THIRD_PARTY_NOTICES.md.",
   "version": "0.4.2",
-  "license": "MIT"
+  "license": "MIT",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25783858",
+      "relation": "requires",
+      "scheme": "doi",
+      "resource_type": "dataset"
+    }
+  ]
 }
