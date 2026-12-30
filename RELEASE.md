@@ -1,6 +1,6 @@
-# v0.4.1 · Private license review
+# v0.4.2 · License terms and companion dataset
 
-Only packaging and rights metadata changed. Review [the scope](LICENSING.md) and confirm authority to license each original contribution before merging or releasing. The separate v0.1.1 data candidate contains 156 inputs for experiments 17 and 18. The full satellite archive remains outside these packages. Verify the final manuscript, source notices and repository checks before deposit. No DOI has been issued for this candidate.
+Original code is available under MIT. CC BY 4.0 covers eligible original research material. See [license scope](LICENSING.md) and [source terms](THIRD_PARTY_NOTICES.md). The separate v0.1.2 dataset supplies the 156 inputs for experiments 17 and 18. Changes since v0.4.0 affect documentation, licensing, citation metadata and checksums only.
 
 ## Historical notes
 

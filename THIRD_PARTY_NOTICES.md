@@ -1,5 +1,5 @@
 # Data provenance and reuse
-Private candidate • 30 December 2026
+Source notices • 30 December 2026
 
 Bogdan Marian Diaconu created the study-specific software and curated the derived dataset. Cite the project output and the underlying products separately. Source data retain their terms. No project license supersedes third-party rights.
 
