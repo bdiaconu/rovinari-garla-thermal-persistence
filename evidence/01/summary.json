@@ -1,0 +1,14 @@
+{
+  "eligible_scenes": 44,
+  "successful_scenes": 43,
+  "failed_scenes": 1,
+  "candidate_dates": 44,
+  "qualified_dates": 15,
+  "qualified_dates_Jan_to_report": 3,
+  "candidate_regions": 8,
+  "candidate_cells": 37,
+  "target_cells": 1257,
+  "target_cells_with_min_valid_dates": 1240,
+  "min_valid_dates_for_persistence": 3,
+  "interpretation": "Exploratory; no confirmed hotspot geometry, ignition time or causal attribution. Candidate areas are not detected fires."
+}

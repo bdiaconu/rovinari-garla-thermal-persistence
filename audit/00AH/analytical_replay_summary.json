@@ -1,0 +1,18 @@
+{
+  "stage": "00AH",
+  "scientific_output_replay_pass": true,
+  "tables_passed": 15,
+  "rasters_exact": 6,
+  "configuration_and_summary_passed": 2,
+  "png_pixels_exact": 4,
+  "pdf_structure_valid": 4,
+  "byte_identical_tables": 15,
+  "verified_fine_scenes": 45,
+  "source_archive": "35261f26da66c500800e39e33caa8c6003682e0f2e0759796c289ffc6616e4a7",
+  "source_notebook": "da4671556e1e276293601da05978d0306392fe814a075d25a3289ec6a11c48c4",
+  "upstream_00AG": "8ec589b74162aa3882b82dd91746ba55f8e1291b586c5e7f04262c85125d6f23",
+  "baseline": "50fd36516540051bd6c0b33b99003147cfb2e9f88abe8f18993e3b4b56487bfa",
+  "atol": 1e-08,
+  "rtol": 0,
+  "scope": "Archived sources and frozen 10 m arrays. Figure diagnostics independent of scientific pass. PDF structure only."
+}

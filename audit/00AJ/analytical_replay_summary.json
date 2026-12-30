@@ -1,0 +1,20 @@
+{
+  "stage": "00AJ",
+  "scientific_output_replay_pass": true,
+  "tables_passed": 24,
+  "rasters_exact": 5,
+  "configuration_freeze_summary_passed": 3,
+  "png_pixels_exact": 4,
+  "pdf_structure_valid": 4,
+  "byte_identical_tables": 24,
+  "verified_inputs": 250,
+  "source_archive": "e6d6fafca95f426e83d503da22d2ffa734d8d5e04893f55c7ac072e2bcc952df",
+  "source_notebook": "3a0e25d15208d40f3fa805ba94f3b00a61f133511291701b0f714b97c705069a",
+  "upstream_00AI": "55c322721cbb4cbf35a9873c8d4ae887a4b60d2163def676b07a804c756dcea4",
+  "baseline": "50fd36516540051bd6c0b33b99003147cfb2e9f88abe8f18993e3b4b56487bfa",
+  "atol": 1e-08,
+  "rtol": 0,
+  "selection_sha256": "9d1024de018514a04f8d2a7f100200ddd6df952226fa3d1038716c3348661bef",
+  "thermal_verified": 180,
+  "scope": "Archived arrays. Two failed HLS probes use recomputed R2 mask coverage with archived wider coverage. PDF structure only. Figures reported separately."
+}

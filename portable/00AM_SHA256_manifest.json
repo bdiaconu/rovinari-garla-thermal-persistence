@@ -1,0 +1,16 @@
+{
+  "verify.py.log": "3fc1a98363b0f3e8164850e24c28168cedf9095b60c2e67147810a274e7dd852",
+  "replay_benchmark.py.log": "a59eede69945eb2ef257ba112b353cd22ae38c99288d84f1df451265aed09ad8",
+  "summary.json": "ec93a2d97ac2e4c7e769216d2345f5a6f4f49662f342a5462151869ee19a2199",
+  "results/numeric_claim_checks.csv": "0e91e29320e936ef83803b30e737f7ee3592e173acc6eaa7a62c04eea8d33a54",
+  "results/benchmark/common_gated_Ridge_HGB_aggregate.csv": "c7076e2455bf2c9567b5dfbeba6e37ff72f3a225bfe408f24ad1846e40a1d9bd",
+  "results/benchmark/common_gated_Ridge_HGB_fold_summary.csv": "c9457bfa01751fd2b6e20cdebdb5a87f267b66c8104305d5ae24cad06740c223",
+  "results/benchmark/paired_placebo_longitudinal_summary.csv": "c8548f2f532c2f0cd411bfc9ee6cefb44b8afea33b85072e843fe6a4e69cc064",
+  "results/benchmark/longitudinal_benchmark_summary.csv": "b75881ebdcc60809c6a99486fac22846ae7824c9dfa805482b3acf392a8f998a",
+  "results/benchmark/support_waterfall.csv": "a846b141a1b44bfc839b3ce924d5a539fd0787dc835298f891d296554059d688",
+  "results/benchmark/fold_longitudinal_benchmark.csv": "a5cc936d7d9344cab49f05139b3e18df6e40771819077e147c1101c7c6b1e635",
+  "results/benchmark/fold_date_eligibility_audit.csv": "272586d04cf086324a8bfa834cc2c977aced7091f7bf5c9dbcf7e655af1a5ad3",
+  "results/benchmark/paired_placebo_monthly_differences.csv": "2c15366f974e08b2143556b7a0ab598bbd40d0494399a2afcc37d3883995e6ea",
+  "results/benchmark/complete_panel_monthly_scores.csv": "7f73a0d58240c20eea46ee175dab2a3f11c750641963d855f92299530865e84a",
+  "results/benchmark/complete_panel_persistence_scores.csv": "6f9764d9a38ea5e59011184e60c439e4ec4f90f9dc808376894febe0521a022d"
+}

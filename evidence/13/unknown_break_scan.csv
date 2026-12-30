@@ -1,0 +1,321 @@
+sensor,track,candidate_id,metric,status,n,n_admissible,step,bic_gain_vs_no_break,last_before_month,first_after_month
+Collection 1 strict,Optical,1,BSI,ok,40,25.0,0.02813387481688998,-4.29001423688622,2021-06,2021-07
+Collection 1 strict,Optical,1,MNDWI,ok,40,25.0,0.039630725724659595,6.86586491920055,2019-05,2019-06
+Collection 1 strict,Optical,1,NBR,ok,40,25.0,-0.09458351968614447,5.580865663016664,2021-06,2021-07
+Collection 1 strict,Optical,1,NDMI,ok,40,25.0,-0.0459624644205978,-0.45104883856555755,2021-06,2021-07
+Collection 1 strict,Optical,1,NDVI,ok,40,25.0,-0.05990291055926972,5.716346235606914,2021-06,2021-07
+Collection 1 strict,Optical,1,SWIR1,ok,40,25.0,0.007205944885461219,-1.4675213329161911,2020-01,2020-02
+Collection 1 strict,Optical,1,SWIR2,ok,40,25.0,0.01579317410135585,2.6951846857269404,2021-06,2021-07
+Collection 1 strict,Optical,1,brightness,ok,40,25.0,0.010518219947712452,13.077698860979243,2019-05,2019-06
+Collection 1 strict,Optical,2,BSI,ok,41,26.0,0.1286356483149456,24.218955142171062,2020-05,2020-06
+Collection 1 strict,Optical,2,MNDWI,ok,41,26.0,0.09553953403973828,43.41467372437982,2020-05,2020-06
+Collection 1 strict,Optical,2,NBR,ok,41,26.0,-0.2914805922767582,48.67297218998814,2020-05,2020-06
+Collection 1 strict,Optical,2,NDMI,ok,41,26.0,-0.18658010927985377,37.378452442123105,2020-05,2020-06
+Collection 1 strict,Optical,2,NDVI,ok,41,26.0,-0.30003635648871924,60.74961561240691,2020-05,2020-06
+Collection 1 strict,Optical,2,SWIR1,ok,41,26.0,0.026925449801643082,-4.459136511212204,2021-05,2021-06
+Collection 1 strict,Optical,2,SWIR2,ok,41,26.0,0.04148846051459345,1.234883904042018,2021-04,2021-05
+Collection 1 strict,Optical,2,brightness,ok,41,26.0,0.04582942430350611,-1.1437596061251512,2021-04,2021-05
+Collection 1 strict,Optical,3,BSI,ok,40,25.0,0.05685050197580507,4.517292380236916,2021-05,2021-06
+Collection 1 strict,Optical,3,MNDWI,ok,40,25.0,0.039658821348477924,7.110208323826639,2020-11,2021-01
+Collection 1 strict,Optical,3,NBR,ok,40,25.0,-0.14065969601272296,13.72120099266262,2021-05,2021-06
+Collection 1 strict,Optical,3,NDMI,ok,40,25.0,-0.07161555315053235,4.937047497379164,2021-05,2021-06
+Collection 1 strict,Optical,3,NDVI,ok,40,25.0,-0.14487254762770063,23.367744224796137,2021-06,2021-07
+Collection 1 strict,Optical,3,SWIR1,ok,40,25.0,0.05515611359208302,6.0836724918698435,2021-06,2021-07
+Collection 1 strict,Optical,3,SWIR2,ok,40,25.0,0.07337809428259617,19.694062282131508,2021-06,2021-07
+Collection 1 strict,Optical,3,brightness,ok,40,25.0,0.040168074865213364,4.7615031854672685,2021-06,2021-07
+Collection 1 strict,Optical,4,BSI,ok,41,26.0,-0.03287232921866698,-4.490517697498079,2021-06,2021-07
+Collection 1 strict,Optical,4,MNDWI,ok,41,26.0,-0.013488942007656166,-6.470969790841666,2019-12,2020-01
+Collection 1 strict,Optical,4,NBR,ok,41,26.0,0.04070602360418304,-5.0794772690515995,2019-07,2019-08
+Collection 1 strict,Optical,4,NDMI,ok,41,26.0,-0.020749002650434244,-6.07659564985004,2020-09,2020-10
+Collection 1 strict,Optical,4,NDVI,ok,41,26.0,0.05927604034862101,-3.9584776332692853,2021-06,2021-07
+Collection 1 strict,Optical,4,SWIR1,ok,41,26.0,0.007381804462165204,-5.100443260844244,2019-05,2019-06
+Collection 1 strict,Optical,4,SWIR2,ok,41,26.0,-0.005033472460993392,-5.419110602087884,2020-01,2020-02
+Collection 1 strict,Optical,4,brightness,ok,41,26.0,0.00422258140866622,-5.105102625099458,2021-02,2021-03
+Collection 1 strict,Optical,5,BSI,ok,41,26.0,0.027916258256285187,-5.085568564045033,2020-04,2020-05
+Collection 1 strict,Optical,5,MNDWI,ok,41,26.0,-0.02835585627210829,-5.797605096705464,2020-05,2020-06
+Collection 1 strict,Optical,5,NBR,ok,41,26.0,-0.12362725972314269,5.426401921350477,2019-04,2019-05
+Collection 1 strict,Optical,5,NDMI,ok,41,26.0,-0.06205279796205554,0.05133085971026308,2020-04,2020-05
+Collection 1 strict,Optical,5,NDVI,ok,41,26.0,0.049414658941755854,-4.650254580811028,2021-06,2021-07
+Collection 1 strict,Optical,5,SWIR1,ok,41,26.0,-0.009352847752458584,-6.358687879994536,2020-02,2020-03
+Collection 1 strict,Optical,5,SWIR2,ok,41,26.0,0.016479018276172496,-4.276967020167784,2019-04,2019-05
+Collection 1 strict,Optical,5,brightness,ok,41,26.0,0.006455085115412302,-6.165785041323169,2019-04,2019-05
+Collection 1 strict,Optical,6,BSI,ok,41,26.0,0.16391146470203558,22.14315402593723,2019-12,2020-01
+Collection 1 strict,Optical,6,MNDWI,ok,41,26.0,0.16478306399133372,27.692629280983965,2021-06,2021-07
+Collection 1 strict,Optical,6,NBR,ok,41,26.0,-0.356604341784806,46.375518577562225,2020-01,2020-02
+Collection 1 strict,Optical,6,NDMI,ok,41,26.0,-0.24293654732175404,31.834416903663843,2019-12,2020-01
+Collection 1 strict,Optical,6,NDVI,ok,41,26.0,-0.3086946941857786,57.8714612300691,2020-04,2020-05
+Collection 1 strict,Optical,6,SWIR1,ok,41,26.0,-0.04926316069795285,5.2815962714870075,2020-06,2020-07
+Collection 1 strict,Optical,6,SWIR2,ok,41,26.0,0.0339891108703826,-0.3152244400414732,2021-04,2021-05
+Collection 1 strict,Optical,6,brightness,ok,41,26.0,0.03304962502098257,-2.1057010639791782,2021-04,2021-05
+Collection 1 strict,Optical,7,BSI,ok,41,26.0,0.09029049563448452,9.540586606018943,2019-09,2019-10
+Collection 1 strict,Optical,7,MNDWI,ok,41,26.0,0.09899458317824883,13.678900360296877,2021-06,2021-07
+Collection 1 strict,Optical,7,NBR,ok,41,26.0,-0.18542400460040898,23.456489642295843,2019-09,2019-10
+Collection 1 strict,Optical,7,NDMI,ok,41,26.0,-0.1457005816821233,19.59038371483696,2019-09,2019-10
+Collection 1 strict,Optical,7,NDVI,ok,41,26.0,-0.12787302256116972,25.130983420300907,2020-04,2020-05
+Collection 1 strict,Optical,7,SWIR1,ok,41,26.0,-0.03961918001248176,1.6540409887662229,2020-01,2020-02
+Collection 1 strict,Optical,7,SWIR2,ok,41,26.0,-0.018375877167145872,-4.7192702075178525,2020-01,2020-02
+Collection 1 strict,Optical,7,brightness,ok,41,26.0,0.03580926458735149,-3.70051811155825,2021-05,2021-06
+Collection 1 strict,Optical,8,BSI,ok,30,15.0,-0.037594701543963056,-5.203326754935327,2021-06,2021-07
+Collection 1 strict,Optical,8,MNDWI,ok,30,15.0,-0.049341460265572304,-1.9913177894119949,2020-09,2020-10
+Collection 1 strict,Optical,8,NBR,ok,30,15.0,-0.04666390857916446,-4.847956825770621,2020-03,2020-04
+Collection 1 strict,Optical,8,NDMI,ok,30,15.0,-0.04066434531418764,-4.739627844071512,2020-03,2020-04
+Collection 1 strict,Optical,8,NDVI,ok,30,15.0,0.05884467662557294,-2.6945430867697295,2021-01,2021-02
+Collection 1 strict,Optical,8,SWIR1,ok,30,15.0,0.012800228803545574,-4.915401277467972,2019-10,2019-12
+Collection 1 strict,Optical,8,SWIR2,ok,30,15.0,-0.010740562657717433,-5.119328697733986,2021-06,2021-07
+Collection 1 strict,Optical,8,brightness,ok,30,15.0,-0.008970247219173097,2.969739014308348,2020-11,2021-01
+HLS S30,Optical,1,BSI,insufficient_support,42,,,,,
+HLS S30,Optical,1,MNDWI,insufficient_support,42,,,,,
+HLS S30,Optical,1,NBR,insufficient_support,42,,,,,
+HLS S30,Optical,1,NDMI,insufficient_support,42,,,,,
+HLS S30,Optical,1,NDVI,insufficient_support,42,,,,,
+HLS S30,Optical,1,SWIR1,insufficient_support,42,,,,,
+HLS S30,Optical,1,SWIR2,insufficient_support,42,,,,,
+HLS S30,Optical,1,brightness,insufficient_support,42,,,,,
+HLS S30,Optical,2,BSI,insufficient_support,42,,,,,
+HLS S30,Optical,2,MNDWI,insufficient_support,42,,,,,
+HLS S30,Optical,2,NBR,insufficient_support,42,,,,,
+HLS S30,Optical,2,NDMI,insufficient_support,42,,,,,
+HLS S30,Optical,2,NDVI,insufficient_support,42,,,,,
+HLS S30,Optical,2,SWIR1,insufficient_support,42,,,,,
+HLS S30,Optical,2,SWIR2,insufficient_support,42,,,,,
+HLS S30,Optical,2,brightness,insufficient_support,42,,,,,
+HLS S30,Optical,3,BSI,insufficient_support,41,,,,,
+HLS S30,Optical,3,MNDWI,insufficient_support,41,,,,,
+HLS S30,Optical,3,NBR,insufficient_support,41,,,,,
+HLS S30,Optical,3,NDMI,insufficient_support,41,,,,,
+HLS S30,Optical,3,NDVI,insufficient_support,41,,,,,
+HLS S30,Optical,3,SWIR1,insufficient_support,41,,,,,
+HLS S30,Optical,3,SWIR2,insufficient_support,41,,,,,
+HLS S30,Optical,3,brightness,insufficient_support,41,,,,,
+HLS S30,Optical,4,BSI,insufficient_support,42,,,,,
+HLS S30,Optical,4,MNDWI,insufficient_support,42,,,,,
+HLS S30,Optical,4,NBR,insufficient_support,42,,,,,
+HLS S30,Optical,4,NDMI,insufficient_support,42,,,,,
+HLS S30,Optical,4,NDVI,insufficient_support,42,,,,,
+HLS S30,Optical,4,SWIR1,insufficient_support,42,,,,,
+HLS S30,Optical,4,SWIR2,insufficient_support,42,,,,,
+HLS S30,Optical,4,brightness,insufficient_support,42,,,,,
+HLS S30,Optical,5,BSI,insufficient_support,42,,,,,
+HLS S30,Optical,5,MNDWI,insufficient_support,42,,,,,
+HLS S30,Optical,5,NBR,insufficient_support,42,,,,,
+HLS S30,Optical,5,NDMI,insufficient_support,42,,,,,
+HLS S30,Optical,5,NDVI,insufficient_support,42,,,,,
+HLS S30,Optical,5,SWIR1,insufficient_support,42,,,,,
+HLS S30,Optical,5,SWIR2,insufficient_support,42,,,,,
+HLS S30,Optical,5,brightness,insufficient_support,42,,,,,
+HLS S30,Optical,6,BSI,insufficient_support,42,,,,,
+HLS S30,Optical,6,MNDWI,insufficient_support,42,,,,,
+HLS S30,Optical,6,NBR,insufficient_support,42,,,,,
+HLS S30,Optical,6,NDMI,insufficient_support,42,,,,,
+HLS S30,Optical,6,NDVI,insufficient_support,42,,,,,
+HLS S30,Optical,6,SWIR1,insufficient_support,42,,,,,
+HLS S30,Optical,6,SWIR2,insufficient_support,42,,,,,
+HLS S30,Optical,6,brightness,insufficient_support,42,,,,,
+HLS S30,Optical,7,BSI,insufficient_support,42,,,,,
+HLS S30,Optical,7,MNDWI,insufficient_support,42,,,,,
+HLS S30,Optical,7,NBR,insufficient_support,42,,,,,
+HLS S30,Optical,7,NDMI,insufficient_support,42,,,,,
+HLS S30,Optical,7,NDVI,insufficient_support,42,,,,,
+HLS S30,Optical,7,SWIR1,insufficient_support,42,,,,,
+HLS S30,Optical,7,SWIR2,insufficient_support,42,,,,,
+HLS S30,Optical,7,brightness,insufficient_support,42,,,,,
+HLS S30,Optical,8,BSI,insufficient_support,42,,,,,
+HLS S30,Optical,8,MNDWI,insufficient_support,42,,,,,
+HLS S30,Optical,8,NBR,insufficient_support,42,,,,,
+HLS S30,Optical,8,NDMI,insufficient_support,42,,,,,
+HLS S30,Optical,8,NDVI,insufficient_support,42,,,,,
+HLS S30,Optical,8,SWIR1,insufficient_support,42,,,,,
+HLS S30,Optical,8,SWIR2,insufficient_support,42,,,,,
+HLS S30,Optical,8,brightness,insufficient_support,42,,,,,
+S2 class7 + Fmask,Optical,1,BSI,insufficient_support,34,,,,,
+S2 class7 + Fmask,Optical,1,MNDWI,insufficient_support,34,,,,,
+S2 class7 + Fmask,Optical,1,NBR,insufficient_support,34,,,,,
+S2 class7 + Fmask,Optical,1,NDMI,insufficient_support,34,,,,,
+S2 class7 + Fmask,Optical,1,NDVI,insufficient_support,34,,,,,
+S2 class7 + Fmask,Optical,1,SWIR1,insufficient_support,34,,,,,
+S2 class7 + Fmask,Optical,1,SWIR2,insufficient_support,34,,,,,
+S2 class7 + Fmask,Optical,1,brightness,insufficient_support,34,,,,,
+S2 class7 + Fmask,Optical,2,BSI,insufficient_support,35,,,,,
+S2 class7 + Fmask,Optical,2,MNDWI,insufficient_support,35,,,,,
+S2 class7 + Fmask,Optical,2,NBR,insufficient_support,35,,,,,
+S2 class7 + Fmask,Optical,2,NDMI,insufficient_support,35,,,,,
+S2 class7 + Fmask,Optical,2,NDVI,insufficient_support,35,,,,,
+S2 class7 + Fmask,Optical,2,SWIR1,insufficient_support,35,,,,,
+S2 class7 + Fmask,Optical,2,SWIR2,insufficient_support,35,,,,,
+S2 class7 + Fmask,Optical,2,brightness,insufficient_support,35,,,,,
+S2 class7 + Fmask,Optical,3,BSI,insufficient_support,34,,,,,
+S2 class7 + Fmask,Optical,3,MNDWI,insufficient_support,34,,,,,
+S2 class7 + Fmask,Optical,3,NBR,insufficient_support,34,,,,,
+S2 class7 + Fmask,Optical,3,NDMI,insufficient_support,34,,,,,
+S2 class7 + Fmask,Optical,3,NDVI,insufficient_support,34,,,,,
+S2 class7 + Fmask,Optical,3,SWIR1,insufficient_support,34,,,,,
+S2 class7 + Fmask,Optical,3,SWIR2,insufficient_support,34,,,,,
+S2 class7 + Fmask,Optical,3,brightness,insufficient_support,34,,,,,
+S2 class7 + Fmask,Optical,4,BSI,insufficient_support,35,,,,,
+S2 class7 + Fmask,Optical,4,MNDWI,insufficient_support,35,,,,,
+S2 class7 + Fmask,Optical,4,NBR,insufficient_support,35,,,,,
+S2 class7 + Fmask,Optical,4,NDMI,insufficient_support,35,,,,,
+S2 class7 + Fmask,Optical,4,NDVI,insufficient_support,35,,,,,
+S2 class7 + Fmask,Optical,4,SWIR1,insufficient_support,35,,,,,
+S2 class7 + Fmask,Optical,4,SWIR2,insufficient_support,35,,,,,
+S2 class7 + Fmask,Optical,4,brightness,insufficient_support,35,,,,,
+S2 class7 + Fmask,Optical,5,BSI,insufficient_support,32,,,,,
+S2 class7 + Fmask,Optical,5,MNDWI,insufficient_support,32,,,,,
+S2 class7 + Fmask,Optical,5,NBR,insufficient_support,32,,,,,
+S2 class7 + Fmask,Optical,5,NDMI,insufficient_support,32,,,,,
+S2 class7 + Fmask,Optical,5,NDVI,insufficient_support,32,,,,,
+S2 class7 + Fmask,Optical,5,SWIR1,insufficient_support,32,,,,,
+S2 class7 + Fmask,Optical,5,SWIR2,insufficient_support,32,,,,,
+S2 class7 + Fmask,Optical,5,brightness,insufficient_support,32,,,,,
+S2 class7 + Fmask,Optical,6,BSI,insufficient_support,33,,,,,
+S2 class7 + Fmask,Optical,6,MNDWI,insufficient_support,33,,,,,
+S2 class7 + Fmask,Optical,6,NBR,insufficient_support,33,,,,,
+S2 class7 + Fmask,Optical,6,NDMI,insufficient_support,33,,,,,
+S2 class7 + Fmask,Optical,6,NDVI,insufficient_support,33,,,,,
+S2 class7 + Fmask,Optical,6,SWIR1,insufficient_support,33,,,,,
+S2 class7 + Fmask,Optical,6,SWIR2,insufficient_support,33,,,,,
+S2 class7 + Fmask,Optical,6,brightness,insufficient_support,33,,,,,
+S2 class7 + Fmask,Optical,7,BSI,insufficient_support,33,,,,,
+S2 class7 + Fmask,Optical,7,MNDWI,insufficient_support,33,,,,,
+S2 class7 + Fmask,Optical,7,NBR,insufficient_support,33,,,,,
+S2 class7 + Fmask,Optical,7,NDMI,insufficient_support,33,,,,,
+S2 class7 + Fmask,Optical,7,NDVI,insufficient_support,33,,,,,
+S2 class7 + Fmask,Optical,7,SWIR1,insufficient_support,33,,,,,
+S2 class7 + Fmask,Optical,7,SWIR2,insufficient_support,33,,,,,
+S2 class7 + Fmask,Optical,7,brightness,insufficient_support,33,,,,,
+S2 class7 + Fmask,Optical,8,BSI,insufficient_support,20,,,,,
+S2 class7 + Fmask,Optical,8,MNDWI,insufficient_support,20,,,,,
+S2 class7 + Fmask,Optical,8,NBR,insufficient_support,20,,,,,
+S2 class7 + Fmask,Optical,8,NDMI,insufficient_support,20,,,,,
+S2 class7 + Fmask,Optical,8,NDVI,insufficient_support,20,,,,,
+S2 class7 + Fmask,Optical,8,SWIR1,insufficient_support,20,,,,,
+S2 class7 + Fmask,Optical,8,SWIR2,insufficient_support,20,,,,,
+S2 class7 + Fmask,Optical,8,brightness,insufficient_support,20,,,,,
+S2 pre04 dark + Fmask,Optical,1,BSI,insufficient_support,40,,,,,
+S2 pre04 dark + Fmask,Optical,1,MNDWI,insufficient_support,40,,,,,
+S2 pre04 dark + Fmask,Optical,1,NBR,insufficient_support,40,,,,,
+S2 pre04 dark + Fmask,Optical,1,NDMI,insufficient_support,40,,,,,
+S2 pre04 dark + Fmask,Optical,1,NDVI,insufficient_support,40,,,,,
+S2 pre04 dark + Fmask,Optical,1,SWIR1,insufficient_support,40,,,,,
+S2 pre04 dark + Fmask,Optical,1,SWIR2,insufficient_support,40,,,,,
+S2 pre04 dark + Fmask,Optical,1,brightness,insufficient_support,40,,,,,
+S2 pre04 dark + Fmask,Optical,2,BSI,insufficient_support,40,,,,,
+S2 pre04 dark + Fmask,Optical,2,MNDWI,insufficient_support,40,,,,,
+S2 pre04 dark + Fmask,Optical,2,NBR,insufficient_support,40,,,,,
+S2 pre04 dark + Fmask,Optical,2,NDMI,insufficient_support,40,,,,,
+S2 pre04 dark + Fmask,Optical,2,NDVI,insufficient_support,40,,,,,
+S2 pre04 dark + Fmask,Optical,2,SWIR1,insufficient_support,40,,,,,
+S2 pre04 dark + Fmask,Optical,2,SWIR2,insufficient_support,40,,,,,
+S2 pre04 dark + Fmask,Optical,2,brightness,insufficient_support,40,,,,,
+S2 pre04 dark + Fmask,Optical,3,BSI,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,3,MNDWI,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,3,NBR,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,3,NDMI,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,3,NDVI,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,3,SWIR1,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,3,SWIR2,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,3,brightness,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,4,BSI,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,4,MNDWI,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,4,NBR,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,4,NDMI,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,4,NDVI,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,4,SWIR1,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,4,SWIR2,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,4,brightness,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,5,BSI,insufficient_support,40,,,,,
+S2 pre04 dark + Fmask,Optical,5,MNDWI,insufficient_support,40,,,,,
+S2 pre04 dark + Fmask,Optical,5,NBR,insufficient_support,40,,,,,
+S2 pre04 dark + Fmask,Optical,5,NDMI,insufficient_support,40,,,,,
+S2 pre04 dark + Fmask,Optical,5,NDVI,insufficient_support,40,,,,,
+S2 pre04 dark + Fmask,Optical,5,SWIR1,insufficient_support,40,,,,,
+S2 pre04 dark + Fmask,Optical,5,SWIR2,insufficient_support,40,,,,,
+S2 pre04 dark + Fmask,Optical,5,brightness,insufficient_support,40,,,,,
+S2 pre04 dark + Fmask,Optical,6,BSI,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,6,MNDWI,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,6,NBR,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,6,NDMI,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,6,NDVI,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,6,SWIR1,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,6,SWIR2,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,6,brightness,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,7,BSI,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,7,MNDWI,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,7,NBR,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,7,NDMI,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,7,NDVI,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,7,SWIR1,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,7,SWIR2,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,7,brightness,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,8,BSI,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,8,MNDWI,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,8,NBR,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,8,NDMI,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,8,NDVI,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,8,SWIR1,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,8,SWIR2,insufficient_support,39,,,,,
+S2 pre04 dark + Fmask,Optical,8,brightness,insufficient_support,39,,,,,
+S2 strict + Fmask,Optical,1,BSI,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,1,MNDWI,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,1,NBR,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,1,NDMI,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,1,NDVI,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,1,SWIR1,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,1,SWIR2,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,1,brightness,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,2,BSI,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,2,MNDWI,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,2,NBR,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,2,NDMI,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,2,NDVI,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,2,SWIR1,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,2,SWIR2,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,2,brightness,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,3,BSI,insufficient_support,19,,,,,
+S2 strict + Fmask,Optical,3,MNDWI,insufficient_support,19,,,,,
+S2 strict + Fmask,Optical,3,NBR,insufficient_support,19,,,,,
+S2 strict + Fmask,Optical,3,NDMI,insufficient_support,19,,,,,
+S2 strict + Fmask,Optical,3,NDVI,insufficient_support,19,,,,,
+S2 strict + Fmask,Optical,3,SWIR1,insufficient_support,19,,,,,
+S2 strict + Fmask,Optical,3,SWIR2,insufficient_support,19,,,,,
+S2 strict + Fmask,Optical,3,brightness,insufficient_support,19,,,,,
+S2 strict + Fmask,Optical,4,BSI,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,4,MNDWI,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,4,NBR,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,4,NDMI,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,4,NDVI,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,4,SWIR1,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,4,SWIR2,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,4,brightness,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,5,BSI,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,5,MNDWI,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,5,NBR,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,5,NDMI,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,5,NDVI,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,5,SWIR1,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,5,SWIR2,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,5,brightness,insufficient_support,20,,,,,
+S2 strict + Fmask,Optical,6,BSI,insufficient_support,18,,,,,
+S2 strict + Fmask,Optical,6,MNDWI,insufficient_support,18,,,,,
+S2 strict + Fmask,Optical,6,NBR,insufficient_support,18,,,,,
+S2 strict + Fmask,Optical,6,NDMI,insufficient_support,18,,,,,
+S2 strict + Fmask,Optical,6,NDVI,insufficient_support,18,,,,,
+S2 strict + Fmask,Optical,6,SWIR1,insufficient_support,18,,,,,
+S2 strict + Fmask,Optical,6,SWIR2,insufficient_support,18,,,,,
+S2 strict + Fmask,Optical,6,brightness,insufficient_support,18,,,,,
+S2 strict + Fmask,Optical,7,BSI,insufficient_support,19,,,,,
+S2 strict + Fmask,Optical,7,MNDWI,insufficient_support,19,,,,,
+S2 strict + Fmask,Optical,7,NBR,insufficient_support,19,,,,,
+S2 strict + Fmask,Optical,7,NDMI,insufficient_support,19,,,,,
+S2 strict + Fmask,Optical,7,NDVI,insufficient_support,19,,,,,
+S2 strict + Fmask,Optical,7,SWIR1,insufficient_support,19,,,,,
+S2 strict + Fmask,Optical,7,SWIR2,insufficient_support,19,,,,,
+S2 strict + Fmask,Optical,7,brightness,insufficient_support,19,,,,,
+S2 strict + Fmask,Optical,8,BSI,insufficient_support,10,,,,,
+S2 strict + Fmask,Optical,8,MNDWI,insufficient_support,10,,,,,
+S2 strict + Fmask,Optical,8,NBR,insufficient_support,10,,,,,
+S2 strict + Fmask,Optical,8,NDMI,insufficient_support,10,,,,,
+S2 strict + Fmask,Optical,8,NDVI,insufficient_support,10,,,,,
+S2 strict + Fmask,Optical,8,SWIR1,insufficient_support,10,,,,,
+S2 strict + Fmask,Optical,8,SWIR2,insufficient_support,10,,,,,
+S2 strict + Fmask,Optical,8,brightness,insufficient_support,10,,,,,

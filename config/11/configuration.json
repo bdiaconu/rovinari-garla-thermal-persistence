@@ -1,0 +1,76 @@
+{
+  "version": "1.0",
+  "sources": {
+    "09": {
+      "mode": "zip",
+      "name": "09_Rovinari_Thermal_Regime_Change_Point_v1.0_20261220T154346Z_77e2c4.zip",
+      "archive_sha256": "6147b88f964443fbe05208dca430d5d45cf7a82530dfefa9dd71006d2d7da4f8",
+      "manifest_sha256": "ac935f32268cad554dbbc8677ab04667f99302879c85299c0ee0cacbbed5fcf4",
+      "members_sha256": {
+        "configuration.json": "30494dad11a777c0919c59fd4c6bf3b63bf2ce2befa8a6c4ff0de0420ba3360f",
+        "all_analysis_series.csv": "76305a369ed1e2613a65ae9b2906023728cae12167cb05cd19c505347247491f"
+      }
+    },
+    "10": {
+      "mode": "zip",
+      "name": "10_Rovinari_Landsat_Independent_Temporal_Densification_v1.0_20261220T160510Z_cc002a.zip",
+      "archive_sha256": "810f2bc49f7c3ea519b5554976efd4d4261a73435caef0b9ec9efdfe42559f3e",
+      "manifest_sha256": "11a97cbd51a91bcd89ab0f65c1af6998bf4a371773642dbc4d2674797ac2da6b",
+      "members_sha256": {
+        "configuration.json": "38fca8b845101429b15b97e7b9f95f8e1344f07b48a2c348e7eb14df9692f0dd",
+        "summary.json": "b8a01dcbe1245c515f44e6728aa1f480eabad8139e1b2662158a1cb467a8f9e2",
+        "residual_series_2018_2023.csv": "ff5a52ed3e7b2d94e119350af93a0ae67c840a545fcf380dec30f7f7cd0981d7",
+        "change_point_scan_summary.csv": "486b07daf465b754e376620062c7eb4a216ddb11d4eb11ec3a808d978fb6abbf",
+        "excluded_prior_dates_audit.csv": "4a75bfd8a44c50d3732eb0f92a37c92c6a2aed9256be2ac0c2821d6ef902c8a0"
+      }
+    }
+  },
+  "date_start": "2018-01-01",
+  "date_end": "2023-12-31",
+  "primary_dataset": "Landsat new",
+  "focus_region": 2,
+  "exploratory_regions": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "min_total_dates": 20,
+  "min_total_years": 5,
+  "min_side_dates": 8,
+  "min_side_years": 2,
+  "min_side_span_days": 365,
+  "grid_days": 14,
+  "min_ramp_days": 28,
+  "max_ramp_days": 728,
+  "min_interior_dates": 3,
+  "min_interior_span_days": 28,
+  "epoch": "2018-01-01",
+  "models": [
+    "No change",
+    "Trend",
+    "Step",
+    "Linear ramp",
+    "Accelerating ramp"
+  ],
+  "nuisance": [
+    "Annual sin",
+    "Annual cos",
+    "Solar elevation"
+  ],
+  "report_date": "2022-02-18",
+  "simulation_seed": 110217,
+  "simulation_replicates": 160,
+  "simulation_midpoint": "2021-01-15",
+  "simulation_durations_days": [
+    182,
+    364
+  ],
+  "simulation_year_noise_variance_fraction": 0.25,
+  "profile_delta_bic": 2.0,
+  "primary_effect": "Signed amplitude; shape not causal attribution"
+}

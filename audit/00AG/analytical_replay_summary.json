@@ -1,0 +1,24 @@
+{
+  "stage": "00AG",
+  "analytical_replay_pass": true,
+  "tables_per_version": [
+    9,
+    16
+  ],
+  "passed_tables": 25,
+  "verified_cache_inputs": 1760,
+  "qa_scenes": 1513,
+  "daily_rows": [
+    9216,
+    19328
+  ],
+  "matched_acquisitions": 73,
+  "processing_versions": 103,
+  "af_manifest": "e088a9fe1e2d07a1dcb9d3fc8eabf824de31dcfa6347fb31d0823c4f1ddabfee",
+  "absolute_tolerance": 1e-08,
+  "relative_tolerance": 0,
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3",
+  "scope": "Frozen compact arrays and archived selections. No new raw radiometry or historical access tests."
+}

@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "source_archive": "06_Rovinari_ECOSTRESS_Day_Night_Thermal_Specificity_v1.1_20261220T144243Z_0a69bc.zip",
+  "source_archive_sha256": "15c5bb416363fde1ca09252a2aa23e524c3bd56bc9f0f89c71124cbbf12e124c",
+  "source_observations_sha256": "c88ec03347dcd77b67323e4f47ffcbf37ef256d56e7b3b0f9eeb9eab18722d65",
+  "latitude": 44.93698,
+  "longitude": 23.1699,
+  "models": {
+    "era5": [
+      "shortwave_radiation",
+      "precipitation",
+      "wind_speed_10m"
+    ],
+    "era5_land": [
+      "temperature_2m",
+      "soil_moisture_0_to_7cm"
+    ]
+  },
+  "utc": true,
+  "cell_selection": "nearest",
+  "elevation": "nan",
+  "primary_endpoint": "matched_contrast_K",
+  "report_date": "2022-02-18",
+  "alpha": 10.0,
+  "sensitivity_alphas": [
+    3.0,
+    30.0
+  ],
+  "min_train": 12,
+  "min_train_years": 3,
+  "min_correlation_n": 8,
+  "min_common_year_dates": 2,
+  "antecedent_radiation_hours": [
+    3,
+    24
+  ],
+  "antecedent_precipitation_hours": [
+    24,
+    72
+  ]
+}

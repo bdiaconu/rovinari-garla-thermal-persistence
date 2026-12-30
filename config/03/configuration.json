@@ -1,0 +1,54 @@
+{
+  "version": "1.0",
+  "source_pilot": "01_Rovinari_Satellite_Data_Exploration_v1.0_20261220T080610Z_15d3d9.zip",
+  "source_pilot_sha256": "fb0690aec33f4d5599ce1767048fa567ffede87ead298129d1a7e3cdd508bc64",
+  "source_thermal": "02_Rovinari_Independent_Seasonal_Persistence_v1.0_20261220T081830Z_be25c9.zip",
+  "source_thermal_sha256": "1ea16449c3cd92046d4bff3a8e40a9a3af3ad3474e5beed00b377dc2aae7bb70",
+  "optical_years": [
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "summer_months": [
+    6,
+    7,
+    8
+  ],
+  "winter_match_max_days": 5,
+  "focus_regions_for_winter_dates": [
+    2,
+    4
+  ],
+  "stac_url": "https://planetarycomputer.microsoft.com/api/stac/v1",
+  "collection": "sentinel-2-l2a",
+  "crs": "EPSG:32634",
+  "grid_m": 10,
+  "crop_margin_90m_cells": 3,
+  "max_scene_probes_per_window": 8,
+  "min_clear_target_fraction": 0.65,
+  "cloud_buffer_m": 60,
+  "min_region_valid_fraction": 0.5,
+  "min_control_valid_fraction": 0.5,
+  "min_annual_dates": 2,
+  "bands": [
+    "B02",
+    "B03",
+    "B04",
+    "B08",
+    "B11",
+    "B12"
+  ],
+  "water_MNDWI_threshold": 0.1,
+  "water_NIR_threshold": 0.15,
+  "calibration_algorithm": "BOA_XML_then_documented_baseline_fallback_v1",
+  "rgb_display_max": 0.32,
+  "swir_display_max": 0.45,
+  "max_attempts": 3
+}

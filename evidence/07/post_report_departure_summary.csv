@@ -1,0 +1,253 @@
+candidate_id,illumination,alpha,scope,metric,n,n_years,median_K,n_positive
+1,Day,3.0,All complete,matched_contrast_K,27,5,-0.3796539306640625,10
+1,Day,3.0,All complete,resid_geometry_K,27,5,-0.9966653319345506,6
+1,Day,3.0,All complete,resid_weather_K,27,5,-0.8120441750478015,7
+1,Day,3.0,Within marginal ranges,matched_contrast_K,14,5,-0.30438232421875,5
+1,Day,3.0,Within marginal ranges,resid_geometry_K,14,5,-0.8891889200551792,4
+1,Day,3.0,Within marginal ranges,resid_weather_K,14,5,-0.38043919196480525,5
+1,Day,10.0,All complete,matched_contrast_K,27,5,-0.3796539306640625,10
+1,Day,10.0,All complete,resid_geometry_K,27,5,-0.9889485269423612,6
+1,Day,10.0,All complete,resid_weather_K,27,5,-0.7990525427730724,6
+1,Day,10.0,Within marginal ranges,matched_contrast_K,14,5,-0.30438232421875,5
+1,Day,10.0,Within marginal ranges,resid_geometry_K,14,5,-0.841825173632091,4
+1,Day,10.0,Within marginal ranges,resid_weather_K,14,5,-0.4684490023845804,4
+1,Day,30.0,All complete,matched_contrast_K,27,5,-0.3796539306640625,10
+1,Day,30.0,All complete,resid_geometry_K,27,5,-0.9673798511208144,6
+1,Day,30.0,All complete,resid_weather_K,27,5,-0.8544023703058474,6
+1,Day,30.0,Within marginal ranges,matched_contrast_K,14,5,-0.30438232421875,5
+1,Day,30.0,Within marginal ranges,resid_geometry_K,14,5,-0.7778460039361629,4
+1,Day,30.0,Within marginal ranges,resid_weather_K,14,5,-0.5862085026859454,4
+1,Night,3.0,All complete,matched_contrast_K,25,5,0.51593017578125,17
+1,Night,3.0,All complete,resid_geometry_K,25,5,1.033050100645658,21
+1,Night,3.0,All complete,resid_weather_K,25,5,0.936766346497949,22
+1,Night,3.0,Within marginal ranges,matched_contrast_K,13,5,0.6687469482421875,11
+1,Night,3.0,Within marginal ranges,resid_geometry_K,13,5,1.0637319216108823,13
+1,Night,3.0,Within marginal ranges,resid_weather_K,13,5,1.1444907230493158,13
+1,Night,10.0,All complete,matched_contrast_K,25,5,0.51593017578125,17
+1,Night,10.0,All complete,resid_geometry_K,25,5,0.774214464459958,21
+1,Night,10.0,All complete,resid_weather_K,25,5,0.8484446054268544,21
+1,Night,10.0,Within marginal ranges,matched_contrast_K,13,5,0.6687469482421875,11
+1,Night,10.0,Within marginal ranges,resid_geometry_K,13,5,1.025115187975162,13
+1,Night,10.0,Within marginal ranges,resid_weather_K,13,5,0.984951277718501,13
+1,Night,30.0,All complete,matched_contrast_K,25,5,0.51593017578125,17
+1,Night,30.0,All complete,resid_geometry_K,25,5,0.6736003385539626,21
+1,Night,30.0,All complete,resid_weather_K,25,5,0.6894772090049588,21
+1,Night,30.0,Within marginal ranges,matched_contrast_K,13,5,0.6687469482421875,11
+1,Night,30.0,Within marginal ranges,resid_geometry_K,13,5,0.9842692787417715,13
+1,Night,30.0,Within marginal ranges,resid_weather_K,13,5,0.9439996114736229,13
+2,Day,3.0,All complete,matched_contrast_K,25,5,1.655303955078125,23
+2,Day,3.0,All complete,resid_geometry_K,25,5,0.35444055565809296,16
+2,Day,3.0,All complete,resid_weather_K,25,5,0.32869390325522074,15
+2,Day,3.0,Within marginal ranges,matched_contrast_K,11,5,1.8723068237304688,9
+2,Day,3.0,Within marginal ranges,resid_geometry_K,11,5,0.5564126698546557,7
+2,Day,3.0,Within marginal ranges,resid_weather_K,11,5,0.633316192428308,9
+2,Day,10.0,All complete,matched_contrast_K,25,5,1.655303955078125,23
+2,Day,10.0,All complete,resid_geometry_K,25,5,0.4533046677507353,16
+2,Day,10.0,All complete,resid_weather_K,25,5,0.13926430445300686,14
+2,Day,10.0,Within marginal ranges,matched_contrast_K,11,5,1.8723068237304688,9
+2,Day,10.0,Within marginal ranges,resid_geometry_K,11,5,0.5822187272618771,7
+2,Day,10.0,Within marginal ranges,resid_weather_K,11,5,0.615178401560988,7
+2,Day,30.0,All complete,matched_contrast_K,25,5,1.655303955078125,23
+2,Day,30.0,All complete,resid_geometry_K,25,5,0.4846109967752883,16
+2,Day,30.0,All complete,resid_weather_K,25,5,0.2190479649469953,14
+2,Day,30.0,Within marginal ranges,matched_contrast_K,11,5,1.8723068237304688,9
+2,Day,30.0,Within marginal ranges,resid_geometry_K,11,5,0.634223970641373,7
+2,Day,30.0,Within marginal ranges,resid_weather_K,11,5,0.645238109398617,7
+2,Night,3.0,All complete,matched_contrast_K,21,5,0.160491943359375,13
+2,Night,3.0,All complete,resid_geometry_K,21,5,-0.08634372661311429,10
+2,Night,3.0,All complete,resid_weather_K,21,5,-0.025158639520413417,10
+2,Night,3.0,Within marginal ranges,matched_contrast_K,10,5,0.07970046997070315,5
+2,Night,3.0,Within marginal ranges,resid_geometry_K,10,5,-0.34050266482323066,2
+2,Night,3.0,Within marginal ranges,resid_weather_K,10,5,-0.3484384610666511,2
+2,Night,10.0,All complete,matched_contrast_K,21,5,0.160491943359375,13
+2,Night,10.0,All complete,resid_geometry_K,21,5,-0.02435937617120948,10
+2,Night,10.0,All complete,resid_weather_K,21,5,0.03148958114868927,11
+2,Night,10.0,Within marginal ranges,matched_contrast_K,10,5,0.07970046997070315,5
+2,Night,10.0,Within marginal ranges,resid_geometry_K,10,5,-0.2578568217910534,2
+2,Night,10.0,Within marginal ranges,resid_weather_K,10,5,-0.27329915694366336,3
+2,Night,30.0,All complete,matched_contrast_K,21,5,0.160491943359375,13
+2,Night,30.0,All complete,resid_geometry_K,21,5,0.0390811341140091,11
+2,Night,30.0,All complete,resid_weather_K,21,5,0.04238547370057398,11
+2,Night,30.0,Within marginal ranges,matched_contrast_K,10,5,0.07970046997070315,5
+2,Night,30.0,Within marginal ranges,resid_geometry_K,10,5,-0.17455443917524482,4
+2,Night,30.0,Within marginal ranges,resid_weather_K,10,5,-0.19507825679374174,4
+3,Day,3.0,All complete,matched_contrast_K,23,5,0.2186737060546875,15
+3,Day,3.0,All complete,resid_geometry_K,23,5,-1.1984407716458916,4
+3,Day,3.0,All complete,resid_weather_K,23,5,-0.7819249910850057,6
+3,Day,3.0,Within marginal ranges,matched_contrast_K,11,5,0.2860565185546875,10
+3,Day,3.0,Within marginal ranges,resid_geometry_K,11,5,-0.9973958154667331,3
+3,Day,3.0,Within marginal ranges,resid_weather_K,11,5,-0.2389034881881391,3
+3,Day,10.0,All complete,matched_contrast_K,23,5,0.2186737060546875,15
+3,Day,10.0,All complete,resid_geometry_K,23,5,-1.1034595895397936,2
+3,Day,10.0,All complete,resid_weather_K,23,5,-0.9936578611129456,5
+3,Day,10.0,Within marginal ranges,matched_contrast_K,11,5,0.2860565185546875,10
+3,Day,10.0,Within marginal ranges,resid_geometry_K,11,5,-0.9668756335195282,2
+3,Day,10.0,Within marginal ranges,resid_weather_K,11,5,-0.612136655380818,3
+3,Day,30.0,All complete,matched_contrast_K,23,5,0.2186737060546875,15
+3,Day,30.0,All complete,resid_geometry_K,23,5,-1.0569188099381126,2
+3,Day,30.0,All complete,resid_weather_K,23,5,-1.0699199077309844,3
+3,Day,30.0,Within marginal ranges,matched_contrast_K,11,5,0.2860565185546875,10
+3,Day,30.0,Within marginal ranges,resid_geometry_K,11,5,-1.0569188099381126,2
+3,Day,30.0,Within marginal ranges,resid_weather_K,11,5,-0.9327185304037449,3
+3,Night,3.0,All complete,matched_contrast_K,24,5,0.1973876953125,16
+3,Night,3.0,All complete,resid_geometry_K,24,5,0.18144792901440912,15
+3,Night,3.0,All complete,resid_weather_K,24,5,0.16509362368042277,14
+3,Night,3.0,Within marginal ranges,matched_contrast_K,13,5,0.3045654296875,11
+3,Night,3.0,Within marginal ranges,resid_geometry_K,13,5,0.1960076700778869,8
+3,Night,3.0,Within marginal ranges,resid_weather_K,13,5,0.15134908204948097,8
+3,Night,10.0,All complete,matched_contrast_K,24,5,0.1973876953125,16
+3,Night,10.0,All complete,resid_geometry_K,24,5,0.1473993820270755,16
+3,Night,10.0,All complete,resid_weather_K,24,5,0.1586145813269159,16
+3,Night,10.0,Within marginal ranges,matched_contrast_K,13,5,0.3045654296875,11
+3,Night,10.0,Within marginal ranges,resid_geometry_K,13,5,0.1893196642121054,10
+3,Night,10.0,Within marginal ranges,resid_weather_K,13,5,0.1729132482213887,10
+3,Night,30.0,All complete,matched_contrast_K,24,5,0.1973876953125,16
+3,Night,30.0,All complete,resid_geometry_K,24,5,0.15822030234262796,15
+3,Night,30.0,All complete,resid_weather_K,24,5,0.14892770970864,15
+3,Night,30.0,Within marginal ranges,matched_contrast_K,13,5,0.3045654296875,11
+3,Night,30.0,Within marginal ranges,resid_geometry_K,13,5,0.1699484551720394,10
+3,Night,30.0,Within marginal ranges,resid_weather_K,13,5,0.16161840552457896,10
+4,Day,3.0,All complete,matched_contrast_K,31,5,3.1578521728515625,26
+4,Day,3.0,All complete,resid_geometry_K,31,5,0.8105353035872116,20
+4,Day,3.0,All complete,resid_weather_K,31,5,0.9289375067781291,20
+4,Day,3.0,Within marginal ranges,matched_contrast_K,14,5,2.696819305419922,12
+4,Day,3.0,Within marginal ranges,resid_geometry_K,14,5,0.6697774896968564,9
+4,Day,3.0,Within marginal ranges,resid_weather_K,14,5,0.2549098520441788,7
+4,Day,10.0,All complete,matched_contrast_K,31,5,3.1578521728515625,26
+4,Day,10.0,All complete,resid_geometry_K,31,5,0.9563424395525235,21
+4,Day,10.0,All complete,resid_weather_K,31,5,0.9343797003925816,21
+4,Day,10.0,Within marginal ranges,matched_contrast_K,14,5,2.696819305419922,12
+4,Day,10.0,Within marginal ranges,resid_geometry_K,14,5,0.6106790925616234,9
+4,Day,10.0,Within marginal ranges,resid_weather_K,14,5,0.49650409051776734,8
+4,Day,30.0,All complete,matched_contrast_K,31,5,3.1578521728515625,26
+4,Day,30.0,All complete,resid_geometry_K,31,5,0.966858181350263,21
+4,Day,30.0,All complete,resid_weather_K,31,5,0.8816381523615564,20
+4,Day,30.0,Within marginal ranges,matched_contrast_K,14,5,2.696819305419922,12
+4,Day,30.0,Within marginal ranges,resid_geometry_K,14,5,0.46313270206524304,8
+4,Day,30.0,Within marginal ranges,resid_weather_K,14,5,0.675341027989968,8
+4,Night,3.0,All complete,matched_contrast_K,26,5,0.0504188537597656,17
+4,Night,3.0,All complete,resid_geometry_K,26,5,-0.5324125101825871,6
+4,Night,3.0,All complete,resid_weather_K,26,5,-0.5519070108909211,9
+4,Night,3.0,Within marginal ranges,matched_contrast_K,14,5,-0.0094642639160156,7
+4,Night,3.0,Within marginal ranges,resid_geometry_K,14,5,-0.5382285043008641,1
+4,Night,3.0,Within marginal ranges,resid_weather_K,14,5,-0.5519070108909211,4
+4,Night,10.0,All complete,matched_contrast_K,26,5,0.0504188537597656,17
+4,Night,10.0,All complete,resid_geometry_K,26,5,-0.5245571953079218,6
+4,Night,10.0,All complete,resid_weather_K,26,5,-0.4938385076330627,6
+4,Night,10.0,Within marginal ranges,matched_contrast_K,14,5,-0.0094642639160156,7
+4,Night,10.0,Within marginal ranges,resid_geometry_K,14,5,-0.5245571953079218,1
+4,Night,10.0,Within marginal ranges,resid_weather_K,14,5,-0.4938385076330627,1
+4,Night,30.0,All complete,matched_contrast_K,26,5,0.0504188537597656,17
+4,Night,30.0,All complete,resid_geometry_K,26,5,-0.5280760962560469,6
+4,Night,30.0,All complete,resid_weather_K,26,5,-0.5693039210165042,6
+4,Night,30.0,Within marginal ranges,matched_contrast_K,14,5,-0.0094642639160156,7
+4,Night,30.0,Within marginal ranges,resid_geometry_K,14,5,-0.5410716726350728,1
+4,Night,30.0,Within marginal ranges,resid_weather_K,14,5,-0.5693039210165042,1
+5,Day,3.0,All complete,matched_contrast_K,28,5,3.4801788330078125,26
+5,Day,3.0,All complete,resid_geometry_K,28,5,0.6643036781983009,19
+5,Day,3.0,All complete,resid_weather_K,28,5,0.03533253312850748,15
+5,Day,3.0,Within marginal ranges,matched_contrast_K,13,5,2.389633178710937,11
+5,Day,3.0,Within marginal ranges,resid_geometry_K,13,5,0.9635806142825101,9
+5,Day,3.0,Within marginal ranges,resid_weather_K,13,5,0.000738696014106921,7
+5,Day,10.0,All complete,matched_contrast_K,28,5,3.4801788330078125,26
+5,Day,10.0,All complete,resid_geometry_K,28,5,0.7907650945288924,19
+5,Day,10.0,All complete,resid_weather_K,28,5,0.20972174293514434,16
+5,Day,10.0,Within marginal ranges,matched_contrast_K,13,5,2.389633178710937,11
+5,Day,10.0,Within marginal ranges,resid_geometry_K,13,5,0.8252754310580523,9
+5,Day,10.0,Within marginal ranges,resid_weather_K,13,5,0.08078190717621281,7
+5,Day,30.0,All complete,matched_contrast_K,28,5,3.4801788330078125,26
+5,Day,30.0,All complete,resid_geometry_K,28,5,0.9579684352954838,18
+5,Day,30.0,All complete,resid_weather_K,28,5,0.1431139535480701,15
+5,Day,30.0,Within marginal ranges,matched_contrast_K,13,5,2.389633178710937,11
+5,Day,30.0,Within marginal ranges,resid_geometry_K,13,5,0.45097455428626376,9
+5,Day,30.0,Within marginal ranges,resid_weather_K,13,5,-0.011298664343813769,6
+5,Night,3.0,All complete,matched_contrast_K,22,5,0.0740814208984375,15
+5,Night,3.0,All complete,resid_geometry_K,22,5,-0.07534423333574816,9
+5,Night,3.0,All complete,resid_weather_K,22,5,0.0038794912779839333,11
+5,Night,3.0,Within marginal ranges,matched_contrast_K,12,5,0.03446197509765625,8
+5,Night,3.0,Within marginal ranges,resid_geometry_K,12,5,-0.05743594705062163,5
+5,Night,3.0,Within marginal ranges,resid_weather_K,12,5,-0.10227300325796815,5
+5,Night,10.0,All complete,matched_contrast_K,22,5,0.0740814208984375,15
+5,Night,10.0,All complete,resid_geometry_K,22,5,-0.06990355969064999,9
+5,Night,10.0,All complete,resid_weather_K,22,5,-0.011483187544746809,11
+5,Night,10.0,Within marginal ranges,matched_contrast_K,12,5,0.03446197509765625,8
+5,Night,10.0,Within marginal ranges,resid_geometry_K,12,5,-0.06990355969064999,5
+5,Night,10.0,Within marginal ranges,resid_weather_K,12,5,-0.11982040503410636,5
+5,Night,30.0,All complete,matched_contrast_K,22,5,0.0740814208984375,15
+5,Night,30.0,All complete,resid_geometry_K,22,5,-0.042439659785756756,9
+5,Night,30.0,All complete,resid_weather_K,22,5,-0.05453067721416946,10
+5,Night,30.0,Within marginal ranges,matched_contrast_K,12,5,0.03446197509765625,8
+5,Night,30.0,Within marginal ranges,resid_geometry_K,12,5,-0.05191919548981111,4
+5,Night,30.0,Within marginal ranges,resid_weather_K,12,5,-0.10442862534892153,5
+6,Day,3.0,All complete,matched_contrast_K,26,5,-0.9651222229003906,7
+6,Day,3.0,All complete,resid_geometry_K,26,5,-3.009726331893368,2
+6,Day,3.0,All complete,resid_weather_K,26,5,-2.8803722867800285,3
+6,Day,3.0,Within marginal ranges,matched_contrast_K,11,5,-0.4477767944335937,4
+6,Day,3.0,Within marginal ranges,resid_geometry_K,11,5,-1.3974009884576104,1
+6,Day,3.0,Within marginal ranges,resid_weather_K,11,5,-1.2745435402115177,2
+6,Day,10.0,All complete,matched_contrast_K,26,5,-0.9651222229003906,7
+6,Day,10.0,All complete,resid_geometry_K,26,5,-2.79566434496862,2
+6,Day,10.0,All complete,resid_weather_K,26,5,-3.02129164376054,2
+6,Day,10.0,Within marginal ranges,matched_contrast_K,11,5,-0.4477767944335937,4
+6,Day,10.0,Within marginal ranges,resid_geometry_K,11,5,-1.3826135204605026,1
+6,Day,10.0,Within marginal ranges,resid_weather_K,11,5,-1.3655610137310061,1
+6,Day,30.0,All complete,matched_contrast_K,26,5,-0.9651222229003906,7
+6,Day,30.0,All complete,resid_geometry_K,26,5,-2.5032693476986005,2
+6,Day,30.0,All complete,resid_weather_K,26,5,-2.8811127945317314,2
+6,Day,30.0,Within marginal ranges,matched_contrast_K,11,5,-0.4477767944335937,4
+6,Day,30.0,Within marginal ranges,resid_geometry_K,11,5,-1.574213663596725,1
+6,Day,30.0,Within marginal ranges,resid_weather_K,11,5,-1.6029802592719569,1
+6,Night,3.0,All complete,matched_contrast_K,23,5,0.3413009643554687,20
+6,Night,3.0,All complete,resid_geometry_K,23,5,0.44279320186497373,20
+6,Night,3.0,All complete,resid_weather_K,23,5,0.5233397979298644,19
+6,Night,3.0,Within marginal ranges,matched_contrast_K,12,5,0.4017448425292969,11
+6,Night,3.0,Within marginal ranges,resid_geometry_K,12,5,0.5477716679807136,11
+6,Night,3.0,Within marginal ranges,resid_weather_K,12,5,0.6150341571787243,10
+6,Night,10.0,All complete,matched_contrast_K,23,5,0.3413009643554687,20
+6,Night,10.0,All complete,resid_geometry_K,23,5,0.3965942742324086,20
+6,Night,10.0,All complete,resid_weather_K,23,5,0.4262521365467232,19
+6,Night,10.0,Within marginal ranges,matched_contrast_K,12,5,0.4017448425292969,11
+6,Night,10.0,Within marginal ranges,resid_geometry_K,12,5,0.5390292917187833,11
+6,Night,10.0,Within marginal ranges,resid_weather_K,12,5,0.5975430765396834,10
+6,Night,30.0,All complete,matched_contrast_K,23,5,0.3413009643554687,20
+6,Night,30.0,All complete,resid_geometry_K,23,5,0.43803017399638655,21
+6,Night,30.0,All complete,resid_weather_K,23,5,0.44423650628919586,20
+6,Night,30.0,Within marginal ranges,matched_contrast_K,12,5,0.4017448425292969,11
+6,Night,30.0,Within marginal ranges,resid_geometry_K,12,5,0.5114106606396941,11
+6,Night,30.0,Within marginal ranges,resid_weather_K,12,5,0.5663135910186796,11
+7,Day,3.0,All complete,matched_contrast_K,25,5,-0.3120880126953125,9
+7,Day,3.0,All complete,resid_geometry_K,25,5,-1.6898280560991625,4
+7,Day,3.0,All complete,resid_weather_K,25,5,-1.4998765345040785,6
+7,Day,3.0,Within marginal ranges,matched_contrast_K,12,5,-0.010498046875,6
+7,Day,3.0,Within marginal ranges,resid_geometry_K,12,5,-1.0839158754446596,2
+7,Day,3.0,Within marginal ranges,resid_weather_K,12,5,-0.6935026185172408,5
+7,Day,10.0,All complete,matched_contrast_K,25,5,-0.3120880126953125,9
+7,Day,10.0,All complete,resid_geometry_K,25,5,-1.827079021937638,4
+7,Day,10.0,All complete,resid_weather_K,25,5,-1.5051583072908128,6
+7,Day,10.0,Within marginal ranges,matched_contrast_K,12,5,-0.010498046875,6
+7,Day,10.0,Within marginal ranges,resid_geometry_K,12,5,-1.121772282270752,2
+7,Day,10.0,Within marginal ranges,resid_weather_K,12,5,-0.8768301622056829,5
+7,Day,30.0,All complete,matched_contrast_K,25,5,-0.3120880126953125,9
+7,Day,30.0,All complete,resid_geometry_K,25,5,-1.7980365685282378,4
+7,Day,30.0,All complete,resid_weather_K,25,5,-1.4879487111554894,4
+7,Day,30.0,Within marginal ranges,matched_contrast_K,12,5,-0.010498046875,6
+7,Day,30.0,Within marginal ranges,resid_geometry_K,12,5,-1.1619722548594704,2
+7,Day,30.0,Within marginal ranges,resid_weather_K,12,5,-1.0048244743416046,2
+7,Night,3.0,All complete,matched_contrast_K,21,5,0.6804962158203125,15
+7,Night,3.0,All complete,resid_geometry_K,21,5,0.5594283096186122,16
+7,Night,3.0,All complete,resid_weather_K,21,5,0.6023548721425589,16
+7,Night,3.0,Within marginal ranges,matched_contrast_K,11,5,0.976287841796875,7
+7,Night,3.0,Within marginal ranges,resid_geometry_K,11,5,0.9096222258983282,7
+7,Night,3.0,Within marginal ranges,resid_weather_K,11,5,0.9301879061539473,7
+7,Night,10.0,All complete,matched_contrast_K,21,5,0.6804962158203125,15
+7,Night,10.0,All complete,resid_geometry_K,21,5,0.5909506305129941,16
+7,Night,10.0,All complete,resid_weather_K,21,5,0.6448539580032586,16
+7,Night,10.0,Within marginal ranges,matched_contrast_K,11,5,0.976287841796875,7
+7,Night,10.0,Within marginal ranges,resid_geometry_K,11,5,0.8609295778597059,7
+7,Night,10.0,Within marginal ranges,resid_weather_K,11,5,0.8766680369408149,7
+7,Night,30.0,All complete,matched_contrast_K,21,5,0.6804962158203125,15
+7,Night,30.0,All complete,resid_geometry_K,21,5,0.6317702609574276,16
+7,Night,30.0,All complete,resid_weather_K,21,5,0.6848257627979263,16
+7,Night,30.0,Within marginal ranges,matched_contrast_K,11,5,0.976287841796875,7
+7,Night,30.0,Within marginal ranges,resid_geometry_K,11,5,0.9406166743287906,7
+7,Night,30.0,Within marginal ranges,resid_weather_K,11,5,0.9708906870407124,7

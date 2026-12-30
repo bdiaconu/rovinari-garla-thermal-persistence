@@ -1,0 +1,21 @@
+analysis,illumination,period,n_scene_fold_combinations,n_distinct_scenes,after_model_fit,after_independent_count,after_quality_gate,after_placebo_support,after_R2_support,eligible_distinct_scenes
+Primary HGB ≤72 h; 3/4 cells,Night,2022–23,60,15,48,48,45,43,34,9
+Primary HGB ≤72 h; 3/4 cells,Day,2022–23,76,19,68,68,66,63,43,12
+Primary HGB ≤72 h; 3/4 cells,Day,2024–26,84,21,64,64,58,58,31,9
+Primary HGB ≤72 h; 3/4 cells,Night,2024–26,52,13,36,35,21,18,12,5
+Ridge sensitivity ≤72 h; 3/4 cells,Night,2022–23,60,15,48,48,42,40,32,10
+Ridge sensitivity ≤72 h; 3/4 cells,Day,2022–23,76,19,68,68,64,61,42,12
+Ridge sensitivity ≤72 h; 3/4 cells,Day,2024–26,84,21,64,64,57,57,31,9
+Ridge sensitivity ≤72 h; 3/4 cells,Night,2024–26,52,13,36,35,16,14,11,5
+All cells HGB ≤72 h; 4/4 cells,Night,2022–23,60,15,48,48,45,43,28,9
+All cells HGB ≤72 h; 4/4 cells,Day,2022–23,76,19,68,68,66,58,24,9
+All cells HGB ≤72 h; 4/4 cells,Day,2024–26,84,21,64,64,58,55,10,3
+All cells HGB ≤72 h; 4/4 cells,Night,2024–26,52,13,36,35,21,14,5,2
+Optical gap HGB ≤8 days; 3/4 cells,Night,2022–23,68,17,52,52,49,47,38,10
+Optical gap HGB ≤8 days; 3/4 cells,Day,2022–23,92,23,80,80,77,74,51,14
+Optical gap HGB ≤8 days; 3/4 cells,Day,2024–26,96,24,72,72,66,66,38,11
+Optical gap HGB ≤8 days; 3/4 cells,Night,2024–26,72,18,48,47,30,27,12,5
+No positive-skill gate HGB ≤72 h; 3/4 cells,Night,2022–23,60,15,48,48,48,46,35,10
+No positive-skill gate HGB ≤72 h; 3/4 cells,Day,2022–23,76,19,68,68,68,65,45,12
+No positive-skill gate HGB ≤72 h; 3/4 cells,Day,2024–26,84,21,64,64,64,64,35,10
+No positive-skill gate HGB ≤72 h; 3/4 cells,Night,2024–26,52,13,36,35,35,29,21,6

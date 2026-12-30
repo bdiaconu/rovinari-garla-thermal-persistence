@@ -1,0 +1,40 @@
+{
+  "stage": "00R",
+  "finished_utc": "2026-12-29T06:55:56.696098+00:00",
+  "source_crop_replay_passed": true,
+  "night_analytical_replay_passed": true,
+  "frozen_original_catalog": true,
+  "planned_overpasses": 192,
+  "processed_source_tiles": 192,
+  "qualified_unique_primary_days": 80,
+  "qualified_unique_pair_days": 82,
+  "qualified_unique_nights": 61,
+  "R2_valid_primary_local_days": 54,
+  "R2_valid_primary_matched_days": 54,
+  "pair_counts_metadata": {
+    "24": 4,
+    "72": 4
+  },
+  "R2_valid_matched_pairs": {
+    "24": 2,
+    "72": 2
+  },
+  "scientific_table_pass_count": 13,
+  "scientific_table_byte_identical_count": 13,
+  "scientific_table_exact_cells": 138538,
+  "scientific_table_tolerance_only_cells": 0,
+  "raster_pass_count": 2,
+  "raster_byte_identical_count": 2,
+  "png_byte_identical_count": 6,
+  "pdf_byte_identical_count": 0,
+  "expected_figures_exist_count": 12,
+  "scientific_summary_equal": true,
+  "extra_rasters": [],
+  "extra_figures": [],
+  "original_archives_and_code_unchanged": true,
+  "original_crop_cache_unchanged": true,
+  "reconstructed_crop_cache_unchanged": true,
+  "verified_upstream_inputs_unchanged": true,
+  "historical_raw_source_full_byte_equality_established": false,
+  "scientific_output_replay_pass": true
+}

@@ -1,0 +1,91 @@
+dataset,true_model,true_duration_days,selected_model,count,fraction,true_interior_dates,n_replicates
+Landsat combined,Accelerating ramp,182,No change,0,0.0,2,160
+Landsat combined,Accelerating ramp,182,Trend,4,0.025,2,160
+Landsat combined,Accelerating ramp,182,Step,117,0.73125,2,160
+Landsat combined,Accelerating ramp,182,Linear ramp,26,0.1625,2,160
+Landsat combined,Accelerating ramp,182,Accelerating ramp,13,0.08125,2,160
+Landsat combined,Accelerating ramp,364,No change,0,0.0,7,160
+Landsat combined,Accelerating ramp,364,Trend,8,0.05,7,160
+Landsat combined,Accelerating ramp,364,Step,68,0.425,7,160
+Landsat combined,Accelerating ramp,364,Linear ramp,38,0.2375,7,160
+Landsat combined,Accelerating ramp,364,Accelerating ramp,46,0.2875,7,160
+Landsat combined,Linear ramp,182,No change,0,0.0,2,160
+Landsat combined,Linear ramp,182,Trend,7,0.04375,2,160
+Landsat combined,Linear ramp,182,Step,123,0.76875,2,160
+Landsat combined,Linear ramp,182,Linear ramp,19,0.11875,2,160
+Landsat combined,Linear ramp,182,Accelerating ramp,11,0.06875,2,160
+Landsat combined,Linear ramp,364,No change,0,0.0,7,160
+Landsat combined,Linear ramp,364,Trend,7,0.04375,7,160
+Landsat combined,Linear ramp,364,Step,72,0.45,7,160
+Landsat combined,Linear ramp,364,Linear ramp,48,0.3,7,160
+Landsat combined,Linear ramp,364,Accelerating ramp,33,0.20625,7,160
+Landsat combined,No change,0,No change,83,0.51875,0,160
+Landsat combined,No change,0,Trend,21,0.13125,0,160
+Landsat combined,No change,0,Step,56,0.35,0,160
+Landsat combined,No change,0,Linear ramp,0,0.0,0,160
+Landsat combined,No change,0,Accelerating ramp,0,0.0,0,160
+Landsat combined,Step,0,No change,0,0.0,0,160
+Landsat combined,Step,0,Trend,4,0.025,0,160
+Landsat combined,Step,0,Step,117,0.73125,0,160
+Landsat combined,Step,0,Linear ramp,25,0.15625,0,160
+Landsat combined,Step,0,Accelerating ramp,14,0.0875,0,160
+Landsat new,Accelerating ramp,182,No change,0,0.0,2,160
+Landsat new,Accelerating ramp,182,Trend,5,0.03125,2,160
+Landsat new,Accelerating ramp,182,Step,123,0.76875,2,160
+Landsat new,Accelerating ramp,182,Linear ramp,19,0.11875,2,160
+Landsat new,Accelerating ramp,182,Accelerating ramp,13,0.08125,2,160
+Landsat new,Accelerating ramp,364,No change,0,0.0,4,160
+Landsat new,Accelerating ramp,364,Trend,18,0.1125,4,160
+Landsat new,Accelerating ramp,364,Step,57,0.35625,4,160
+Landsat new,Accelerating ramp,364,Linear ramp,47,0.29375,4,160
+Landsat new,Accelerating ramp,364,Accelerating ramp,38,0.2375,4,160
+Landsat new,Linear ramp,182,No change,0,0.0,2,160
+Landsat new,Linear ramp,182,Trend,5,0.03125,2,160
+Landsat new,Linear ramp,182,Step,133,0.83125,2,160
+Landsat new,Linear ramp,182,Linear ramp,11,0.06875,2,160
+Landsat new,Linear ramp,182,Accelerating ramp,11,0.06875,2,160
+Landsat new,Linear ramp,364,No change,0,0.0,4,160
+Landsat new,Linear ramp,364,Trend,16,0.1,4,160
+Landsat new,Linear ramp,364,Step,71,0.44375,4,160
+Landsat new,Linear ramp,364,Linear ramp,55,0.34375,4,160
+Landsat new,Linear ramp,364,Accelerating ramp,18,0.1125,4,160
+Landsat new,No change,0,No change,95,0.59375,0,160
+Landsat new,No change,0,Trend,24,0.15,0,160
+Landsat new,No change,0,Step,41,0.25625,0,160
+Landsat new,No change,0,Linear ramp,0,0.0,0,160
+Landsat new,No change,0,Accelerating ramp,0,0.0,0,160
+Landsat new,Step,0,No change,0,0.0,0,160
+Landsat new,Step,0,Trend,8,0.05,0,160
+Landsat new,Step,0,Step,132,0.825,0,160
+Landsat new,Step,0,Linear ramp,8,0.05,0,160
+Landsat new,Step,0,Accelerating ramp,12,0.075,0,160
+Landsat old,Accelerating ramp,182,No change,0,0.0,0,160
+Landsat old,Accelerating ramp,182,Trend,4,0.025,0,160
+Landsat old,Accelerating ramp,182,Step,123,0.76875,0,160
+Landsat old,Accelerating ramp,182,Linear ramp,25,0.15625,0,160
+Landsat old,Accelerating ramp,182,Accelerating ramp,8,0.05,0,160
+Landsat old,Accelerating ramp,364,No change,0,0.0,3,160
+Landsat old,Accelerating ramp,364,Trend,5,0.03125,3,160
+Landsat old,Accelerating ramp,364,Step,120,0.75,3,160
+Landsat old,Accelerating ramp,364,Linear ramp,26,0.1625,3,160
+Landsat old,Accelerating ramp,364,Accelerating ramp,9,0.05625,3,160
+Landsat old,Linear ramp,182,No change,0,0.0,0,160
+Landsat old,Linear ramp,182,Trend,3,0.01875,0,160
+Landsat old,Linear ramp,182,Step,111,0.69375,0,160
+Landsat old,Linear ramp,182,Linear ramp,31,0.19375,0,160
+Landsat old,Linear ramp,182,Accelerating ramp,15,0.09375,0,160
+Landsat old,Linear ramp,364,No change,0,0.0,3,160
+Landsat old,Linear ramp,364,Trend,7,0.04375,3,160
+Landsat old,Linear ramp,364,Step,116,0.725,3,160
+Landsat old,Linear ramp,364,Linear ramp,26,0.1625,3,160
+Landsat old,Linear ramp,364,Accelerating ramp,11,0.06875,3,160
+Landsat old,No change,0,No change,106,0.6625,0,160
+Landsat old,No change,0,Trend,25,0.15625,0,160
+Landsat old,No change,0,Step,29,0.18125,0,160
+Landsat old,No change,0,Linear ramp,0,0.0,0,160
+Landsat old,No change,0,Accelerating ramp,0,0.0,0,160
+Landsat old,Step,0,No change,0,0.0,0,160
+Landsat old,Step,0,Trend,4,0.025,0,160
+Landsat old,Step,0,Step,125,0.78125,0,160
+Landsat old,Step,0,Linear ramp,19,0.11875,0,160
+Landsat old,Step,0,Accelerating ramp,12,0.075,0,160

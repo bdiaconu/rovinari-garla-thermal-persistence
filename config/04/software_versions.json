@@ -1,0 +1,14 @@
+{
+  "pystac_client": "0.9.1",
+  "planetary_computer": "1.0.0",
+  "rasterio": "1.5.2",
+  "pyproj": "3.8.0",
+  "scipy": "1.16.3",
+  "requests": "2.34.2",
+  "pvlib": "0.16.2",
+  "sklearn": "1.6.1",
+  "threadpoolctl": "3.8.0",
+  "python": "3.13.18",
+  "numpy": "2.4.6",
+  "pandas": "2.2.3"
+}

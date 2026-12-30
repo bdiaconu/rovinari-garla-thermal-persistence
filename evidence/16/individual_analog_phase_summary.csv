@@ -1,0 +1,49 @@
+analog_set,matching_period,patch_id,optical_rank,illumination,phase,n_months,n_dates,n_years,median_R2_minus_analog_K,n_baseline_months,median_above_baseline_K
+Extended nearest (diagnostic),extended,A_010_057_r090,2,Day,2018–19 baseline,7,10,2,2.52618408203125,7,0.0
+Extended nearest (diagnostic),extended,A_010_057_r090,2,Day,2020–21 disturbance,13,13,2,3.4854278564453125,10,2.5370712280273438
+Extended nearest (diagnostic),extended,A_010_057_r090,2,Day,2022–23 later,12,17,2,2.5761795043945312,8,0.9889869689941406
+Extended nearest (diagnostic),extended,A_010_057_r090,2,Day,2024–26 extension,14,17,3,2.2249755859375,9,1.5769805908203125
+Extended nearest (diagnostic),extended,A_010_057_r090,2,Night,2018–19 baseline,2,2,1,2.3963546752929688,2,0.0
+Extended nearest (diagnostic),extended,A_010_057_r090,2,Night,2020–21 disturbance,6,6,2,0.40233612060546875,3,0.37408447265625
+Extended nearest (diagnostic),extended,A_010_057_r090,2,Night,2022–23 later,8,15,2,0.978424072265625,3,-0.7262344360351562
+Extended nearest (diagnostic),extended,A_010_057_r090,2,Night,2024–26 extension,9,11,3,1.67816162109375,4,-0.4010772705078125
+Extended nearest (diagnostic),extended,A_054_059_r180,1,Day,2018–19 baseline,7,12,2,-0.58642578125,7,0.0
+Extended nearest (diagnostic),extended,A_054_059_r180,1,Day,2020–21 disturbance,14,15,2,-0.5174026489257812,9,-0.5954437255859375
+Extended nearest (diagnostic),extended,A_054_059_r180,1,Day,2022–23 later,12,19,2,-0.13212966918945312,8,1.3048095703125
+Extended nearest (diagnostic),extended,A_054_059_r180,1,Day,2024–26 extension,15,18,3,1.4015045166015625,9,1.406951904296875
+Extended nearest (diagnostic),extended,A_054_059_r180,1,Night,2018–19 baseline,4,4,2,0.7944412231445312,4,0.0
+Extended nearest (diagnostic),extended,A_054_059_r180,1,Night,2020–21 disturbance,6,7,2,0.0413665771484375,3,-0.7886505126953125
+Extended nearest (diagnostic),extended,A_054_059_r180,1,Night,2022–23 later,8,16,2,-0.4952850341796875,3,-1.827911376953125
+Extended nearest (diagnostic),extended,A_054_059_r180,1,Night,2024–26 extension,12,14,3,0.06485366821289062,5,-0.22325897216796875
+Extended relaxed,extended,A_054_059_r180,1,Day,2018–19 baseline,7,12,2,-0.58642578125,7,0.0
+Extended relaxed,extended,A_054_059_r180,1,Day,2020–21 disturbance,14,15,2,-0.5174026489257812,9,-0.5954437255859375
+Extended relaxed,extended,A_054_059_r180,1,Day,2022–23 later,12,19,2,-0.13212966918945312,8,1.3048095703125
+Extended relaxed,extended,A_054_059_r180,1,Day,2024–26 extension,15,18,3,1.4015045166015625,9,1.406951904296875
+Extended relaxed,extended,A_054_059_r180,1,Night,2018–19 baseline,4,4,2,0.7944412231445312,4,0.0
+Extended relaxed,extended,A_054_059_r180,1,Night,2020–21 disturbance,6,7,2,0.0413665771484375,3,-0.7886505126953125
+Extended relaxed,extended,A_054_059_r180,1,Night,2022–23 later,8,16,2,-0.4952850341796875,3,-1.827911376953125
+Extended relaxed,extended,A_054_059_r180,1,Night,2024–26 extension,12,14,3,0.06485366821289062,5,-0.22325897216796875
+Historical nearest (diagnostic),historical,A_011_058_r270,2,Day,2018–19 baseline,7,10,2,2.5830230712890625,7,0.0
+Historical nearest (diagnostic),historical,A_011_058_r270,2,Day,2020–21 disturbance,13,13,2,3.4669189453125,10,3.799562454223633
+Historical nearest (diagnostic),historical,A_011_058_r270,2,Day,2022–23 later,12,17,2,2.9764862060546875,8,1.082723617553711
+Historical nearest (diagnostic),historical,A_011_058_r270,2,Day,2024–26 extension,13,16,3,2.4024658203125,8,0.8717041015625
+Historical nearest (diagnostic),historical,A_011_058_r270,2,Night,2018–19 baseline,2,2,1,2.18988037109375,2,0.0
+Historical nearest (diagnostic),historical,A_011_058_r270,2,Night,2020–21 disturbance,6,6,2,0.9075851440429688,3,-0.1064300537109375
+Historical nearest (diagnostic),historical,A_011_058_r270,2,Night,2022–23 later,8,15,2,0.9985198974609375,3,-0.415435791015625
+Historical nearest (diagnostic),historical,A_011_058_r270,2,Night,2024–26 extension,8,10,3,1.7828750610351562,4,-0.17951202392578125
+Historical nearest (diagnostic),historical,A_054_059_r180,1,Day,2018–19 baseline,7,12,2,-0.58642578125,7,0.0
+Historical nearest (diagnostic),historical,A_054_059_r180,1,Day,2020–21 disturbance,14,15,2,-0.5174026489257812,9,-0.5954437255859375
+Historical nearest (diagnostic),historical,A_054_059_r180,1,Day,2022–23 later,12,19,2,-0.13212966918945312,8,1.3048095703125
+Historical nearest (diagnostic),historical,A_054_059_r180,1,Day,2024–26 extension,15,18,3,1.4015045166015625,9,1.406951904296875
+Historical nearest (diagnostic),historical,A_054_059_r180,1,Night,2018–19 baseline,4,4,2,0.7944412231445312,4,0.0
+Historical nearest (diagnostic),historical,A_054_059_r180,1,Night,2020–21 disturbance,6,7,2,0.0413665771484375,3,-0.7886505126953125
+Historical nearest (diagnostic),historical,A_054_059_r180,1,Night,2022–23 later,8,16,2,-0.4952850341796875,3,-1.827911376953125
+Historical nearest (diagnostic),historical,A_054_059_r180,1,Night,2024–26 extension,12,14,3,0.06485366821289062,5,-0.22325897216796875
+Historical relaxed,historical,A_054_059_r180,1,Day,2018–19 baseline,7,12,2,-0.58642578125,7,0.0
+Historical relaxed,historical,A_054_059_r180,1,Day,2020–21 disturbance,14,15,2,-0.5174026489257812,9,-0.5954437255859375
+Historical relaxed,historical,A_054_059_r180,1,Day,2022–23 later,12,19,2,-0.13212966918945312,8,1.3048095703125
+Historical relaxed,historical,A_054_059_r180,1,Day,2024–26 extension,15,18,3,1.4015045166015625,9,1.406951904296875
+Historical relaxed,historical,A_054_059_r180,1,Night,2018–19 baseline,4,4,2,0.7944412231445312,4,0.0
+Historical relaxed,historical,A_054_059_r180,1,Night,2020–21 disturbance,6,7,2,0.0413665771484375,3,-0.7886505126953125
+Historical relaxed,historical,A_054_059_r180,1,Night,2022–23 later,8,16,2,-0.4952850341796875,3,-1.827911376953125
+Historical relaxed,historical,A_054_059_r180,1,Night,2024–26 extension,12,14,3,0.06485366821289062,5,-0.22325897216796875

@@ -1,0 +1,7 @@
+results/
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+portable/inputs/
+*.zip
+.env

@@ -1,0 +1,54 @@
+{
+  "version": "1.0",
+  "pilot_start": "2021-10-01",
+  "pilot_end": "2022-04-30",
+  "event_report_date": "2022-02-18",
+  "context_start": "2022-01-01",
+  "bbox_lonlat": [
+    23.04,
+    44.8,
+    23.28,
+    45.0
+  ],
+  "garla_lonlat": [
+    23.1699,
+    44.93698
+  ],
+  "garla_radius_m": 1800,
+  "plant_lonlat": [
+    23.134,
+    44.91
+  ],
+  "plant_exclusion_radius_m": 800,
+  "crs": "EPSG:32634",
+  "native_grid_m": 30,
+  "analysis_grid_m": 90,
+  "min_valid_subpixels": 6,
+  "max_st_uncertainty_K": 3.0,
+  "min_cloud_distance_km": 1.0,
+  "min_target_coverage": 0.25,
+  "min_reference_coverage": 0.2,
+  "ndvi_bins": [
+    -1.0,
+    -0.05,
+    0.1,
+    0.25,
+    0.4,
+    0.6,
+    0.8,
+    1.001
+  ],
+  "min_reference_cells_per_bin": 40,
+  "min_score_coverage": 0.2,
+  "positive_score_thresholds_K": [
+    3.0,
+    5.0,
+    8.0
+  ],
+  "primary_threshold_K": 5.0,
+  "min_valid_dates_for_persistence": 3,
+  "min_persistence_fraction": 0.5,
+  "max_stac_attempts": 3,
+  "max_scene_attempts": 3,
+  "stac_url": "https://planetarycomputer.microsoft.com/api/stac/v1"
+}

@@ -1,0 +1,181 @@
+{
+  "primary_R2_BIC_ranking": [
+    {
+      "model": "Linear ramp",
+      "n": 51,
+      "amplitude_K": 2.715925874827725,
+      "a_date": "2020-08-24",
+      "b_date": "2021-09-20",
+      "last_before_date": "2020-04-24",
+      "first_after_date": "2021-09-25",
+      "duration_days": 392.0,
+      "n_before": 20.0,
+      "n_during": 4.0,
+      "n_after": 27.0,
+      "bic": -26.462851513506894,
+      "delta_bic_from_best": 0.0,
+      "bic_gain_vs_step": 1.7772702762585908,
+      "bic_gain_vs_trend": 15.458124245449582,
+      "relation_to_report": "Before report"
+    },
+    {
+      "model": "Accelerating ramp",
+      "n": 51,
+      "amplitude_K": 2.727956335009608,
+      "a_date": "2020-04-20",
+      "b_date": "2021-08-09",
+      "last_before_date": "2020-04-15",
+      "first_after_date": "2021-09-25",
+      "duration_days": 476.0,
+      "n_before": 19.0,
+      "n_during": 5.0,
+      "n_after": 27.0,
+      "bic": -26.462781177697327,
+      "delta_bic_from_best": 7.033580956772312e-05,
+      "bic_gain_vs_step": 1.777199940449023,
+      "bic_gain_vs_trend": 15.458053909640014,
+      "relation_to_report": "Before report"
+    },
+    {
+      "model": "Step",
+      "n": 51,
+      "amplitude_K": 2.5627753381699456,
+      "a_date": "2021-01-13",
+      "b_date": "2021-01-13",
+      "last_before_date": "2020-10-17",
+      "first_after_date": "2021-04-11",
+      "duration_days": 0.0,
+      "n_before": 22.0,
+      "n_during": 0.0,
+      "n_after": 29.0,
+      "bic": -24.685581237248304,
+      "delta_bic_from_best": 1.7772702762585908,
+      "bic_gain_vs_step": 0.0,
+      "bic_gain_vs_trend": 13.680853969190991,
+      "relation_to_report": "Before report"
+    },
+    {
+      "model": "Trend",
+      "n": 51,
+      "amplitude_K": null,
+      "a_date": null,
+      "b_date": null,
+      "last_before_date": null,
+      "first_after_date": null,
+      "duration_days": null,
+      "n_before": null,
+      "n_during": null,
+      "n_after": null,
+      "bic": -11.004727268057312,
+      "delta_bic_from_best": 15.458124245449582,
+      "bic_gain_vs_step": -13.680853969190991,
+      "bic_gain_vs_trend": 0.0,
+      "relation_to_report": "Not a transition"
+    },
+    {
+      "model": "No change",
+      "n": 51,
+      "amplitude_K": null,
+      "a_date": null,
+      "b_date": null,
+      "last_before_date": null,
+      "first_after_date": null,
+      "duration_days": null,
+      "n_before": null,
+      "n_during": null,
+      "n_after": null,
+      "bic": 44.73807345199438,
+      "delta_bic_from_best": 71.20092496550127,
+      "bic_gain_vs_step": -69.42365468924268,
+      "bic_gain_vs_trend": -55.74280072005169,
+      "relation_to_report": "Not a transition"
+    }
+  ],
+  "primary_R2_blocked_CV_ranking": [
+    {
+      "dataset": "Landsat new",
+      "candidate_id": 2,
+      "model": "Accelerating ramp",
+      "n_common_years": 6,
+      "n_test_total": 51,
+      "mean_year_RMSE_K": 0.6411617776440849,
+      "mean_year_MAE_K": 0.4974784020768092,
+      "pooled_RMSE_K": 0.6406250414340209
+    },
+    {
+      "dataset": "Landsat new",
+      "candidate_id": 2,
+      "model": "Linear ramp",
+      "n_common_years": 6,
+      "n_test_total": 51,
+      "mean_year_RMSE_K": 0.7116916647751812,
+      "mean_year_MAE_K": 0.5448626179374573,
+      "pooled_RMSE_K": 0.6641288051857556
+    },
+    {
+      "dataset": "Landsat new",
+      "candidate_id": 2,
+      "model": "Trend",
+      "n_common_years": 6,
+      "n_test_total": 51,
+      "mean_year_RMSE_K": 0.9558808085563261,
+      "mean_year_MAE_K": 0.7449035635398045,
+      "pooled_RMSE_K": 0.9457062034029841
+    },
+    {
+      "dataset": "Landsat new",
+      "candidate_id": 2,
+      "model": "Step",
+      "n_common_years": 6,
+      "n_test_total": 51,
+      "mean_year_RMSE_K": 1.1035235076731407,
+      "mean_year_MAE_K": 0.9719633640873128,
+      "pooled_RMSE_K": 1.1597150192172239
+    },
+    {
+      "dataset": "Landsat new",
+      "candidate_id": 2,
+      "model": "No change",
+      "n_common_years": 6,
+      "n_test_total": 51,
+      "mean_year_RMSE_K": 1.816792891782517,
+      "mean_year_MAE_K": 1.6440351943191853,
+      "pooled_RMSE_K": 2.045311771016915
+    }
+  ],
+  "source_integrity": {
+    "09": {
+      "mode": "zip",
+      "name": "09_Rovinari_Thermal_Regime_Change_Point_v1.0_20261220T154346Z_77e2c4.zip",
+      "archive_sha256": "6147b88f964443fbe05208dca430d5d45cf7a82530dfefa9dd71006d2d7da4f8",
+      "manifest_sha256": "ac935f32268cad554dbbc8677ab04667f99302879c85299c0ee0cacbbed5fcf4",
+      "members_sha256": {
+        "configuration.json": "30494dad11a777c0919c59fd4c6bf3b63bf2ce2befa8a6c4ff0de0420ba3360f",
+        "all_analysis_series.csv": "76305a369ed1e2613a65ae9b2906023728cae12167cb05cd19c505347247491f"
+      }
+    },
+    "10": {
+      "mode": "zip",
+      "name": "10_Rovinari_Landsat_Independent_Temporal_Densification_v1.0_20261220T160510Z_cc002a.zip",
+      "archive_sha256": "810f2bc49f7c3ea519b5554976efd4d4261a73435caef0b9ec9efdfe42559f3e",
+      "manifest_sha256": "11a97cbd51a91bcd89ab0f65c1af6998bf4a371773642dbc4d2674797ac2da6b",
+      "members_sha256": {
+        "configuration.json": "38fca8b845101429b15b97e7b9f95f8e1344f07b48a2c348e7eb14df9692f0dd",
+        "summary.json": "b8a01dcbe1245c515f44e6728aa1f480eabad8139e1b2662158a1cb467a8f9e2",
+        "residual_series_2018_2023.csv": "ff5a52ed3e7b2d94e119350af93a0ae67c840a545fcf380dec30f7f7cd0981d7",
+        "change_point_scan_summary.csv": "486b07daf465b754e376620062c7eb4a216ddb11d4eb11ec3a808d978fb6abbf",
+        "excluded_prior_dates_audit.csv": "4a75bfd8a44c50d3732eb0f92a37c92c6a2aed9256be2ac0c2821d6ef902c8a0"
+      }
+    }
+  },
+  "simulation_conditions": {
+    "seed": 110217,
+    "replicates_per_scenario": 160,
+    "durations_days": [
+      182,
+      364
+    ],
+    "shared_year_noise_variance_fraction": 0.25
+  },
+  "interpretation": "Temporal shapes of surface thermal residuals; not reaction kinetics or verified combustion. BIC timing penalties approximate; CV is calendar-year-blocked and only comparable folds are summarized; fixed-timing transfer recalibrates the target; simulated recovery conditional on benchmark and noise assumptions. Same spatial discovery and seasonal sampling limitations remain. An optimal ramp requires interior observations but its exact timing is not necessarily identifiable."
+}

@@ -1,0 +1,9 @@
+sample,method,model,illumination,n_common_calendar_months,median_later_minus_earlier_centered_K,median_later_minus_earlier_raw_K
+Primary ≤72 h,Same overpass,HGB,Day,3,0.03731634290238528,-0.026221320951083982
+Primary ≤72 h,Same overpass,HGB,Night,2,0.43500698645518954,0.45114748175815444
+Primary ≤72 h,Same overpass,Ridge,Day,3,0.27943679084680584,0.31271728670432797
+Primary ≤72 h,Same overpass,Ridge,Night,1,1.5555834822089074,1.5905015439941979
+Sensitivity ≤8 days,Same overpass,HGB,Day,6,-0.512071958135915,-0.5786976740182093
+Sensitivity ≤8 days,Same overpass,HGB,Night,2,0.46401304527314635,0.48578531168541894
+Sensitivity ≤8 days,Same overpass,Ridge,Day,6,0.10203128597794664,0.10593238449662623
+Sensitivity ≤8 days,Same overpass,Ridge,Night,1,1.5555834822089074,1.5905015439941979

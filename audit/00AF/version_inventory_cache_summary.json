@@ -1,0 +1,39 @@
+{
+  "stage": "00AF",
+  "finished_utc": "2026-12-29T12:06:31.485657+00:00",
+  "version_inventory_cache_pass": true,
+  "archived_members_verified": [
+    31,
+    49
+  ],
+  "catalog_products": 2082,
+  "catalog_by_sensor": {
+    "S2": 1028,
+    "C1": 605,
+    "HLS": 449
+  },
+  "products_with_cache_in_shared_directory": 1555,
+  "additional_product_ids_outside_catalog": 171,
+  "v10_matched": 0,
+  "v11_matched": 73,
+  "processing_versions": 103,
+  "historical_C1_exceptions": 124,
+  "files_required_by_13": 1791,
+  "also_used_by_15": 145,
+  "additional_files_from_15": 257,
+  "files_by_kind": {
+    "S2_scl": 743,
+    "HLS_fmask": 596,
+    "HLS_metrics": 149,
+    "C1_scl": 387,
+    "C1_metrics": 70,
+    "S2_HLS_v11": 103
+  },
+  "product_links": 2151,
+  "physical_files": 2048,
+  "verified_files": 2048,
+  "failed_files": 0,
+  "missing": 0,
+  "unexpected": 0,
+  "scientific_replay_performed": false
+}

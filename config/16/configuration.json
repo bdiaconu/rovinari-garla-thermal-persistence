@@ -1,0 +1,128 @@
+{
+  "version": "1.0",
+  "selection_provenance": {
+    "04": {
+      "name": "04_Rovinari_Spectral_Topographic_Thermal_Residuals_v1.0_20261220T113347Z_3f04d0.zip",
+      "archive_sha256": "0403a4ecb3f2b3960d02705ddb6a589e41907b2689adc8811fbeff6a1b6df0dc",
+      "manifest_sha256": "51dd4f4be9c797d74e8541143155b558f3180103dc396cb4ead30ddcd6d18a1e",
+      "members_sha256": {
+        "configuration.json": "4eb18a74b76613ba7f6d99b3079ee9388a6dd99810a9c9f750403550ab6dc9fc",
+        "rasters/model_reference_masks.tif": "39a51d12ebbcee73b1aeac8af383ac62a757d900ed57cbea1cec320957fd1169",
+        "rasters/static_DSM_and_slope.tif": "aafe0c1cbee8ae8754afe0f0a188a66bc2743acc7cb6fbb9dcf2942a7edb7470"
+      }
+    },
+    "13": {
+      "name": "13_Rovinari_Sentinel2_Dark_Surface_Classification_Bias_and_Temporal_Harmonization_v1.1_20261220T185128Z_f1a612.zip",
+      "archive_sha256": "46fee2bed35cd96269b79a609ed3564baa527d5f480a5db6ef19b12b7eae26a7",
+      "manifest_sha256": "7087df0934ef4e17d1d22fec2b930ce8e9f840dab2635cc5d3e7df2b13fd1b04",
+      "members_sha256": {
+        "configuration.json": "c6dbfb7d494d204e9f0a56fcb3602e4b98a4cf00fbc093f2330ae3e787d90a92",
+        "rasters/frozen_analysis_masks.tif": "aa59a359aa8214279eac246de10841f489fc005b888b04143b07ae0b4b986028"
+      }
+    },
+    "14": {
+      "name": "14_Rovinari_Spatial_Temporal_Attribution_of_Surface_Disturbance_and_Thermal_Anomaly_v1.0_20261220T191954Z_134e03.zip",
+      "archive_sha256": "35261f26da66c500800e39e33caa8c6003682e0f2e0759796c289ffc6616e4a7",
+      "manifest_sha256": "a1126a2c53b95f415829d48e55ff1d6015bbeb5871305f8dca584e7b09a5b9b1",
+      "members_sha256": {
+        "configuration.json": "47b94c060636c99435d964b288ce14ffdad4441be8b912c5c18a28600ab54c78",
+        "fine_grid_frozen_scene_plan.csv": "a54afece93ac0c52f9a9a6076e1e1f1caa36541c313f08782b215406771f6e42",
+        "fine_grid_scene_replay_audit.csv": "86d51008af7376dd71b4bee5aad39fcf8f884dfd7164e535b68c9fe6c8d0ee98",
+        "rasters/C1_disturbance_90m.tif": "f9257c8867da86712547263ac34f85dc17e7e13515e418d54d65f707789639bc",
+        "rasters/S2_recovery_90m.tif": "79980d60950be64a0b8cdef6023aabad5f5b82a966baa8e634ba5e2de953b2f2"
+      }
+    },
+    "15_optical": {
+      "name": "15_Rovinari_Diurnal_Nocturnal_Thermal_Persistence_under_Comparable_Surface_Conditions_v1.0_20261220T195532Z_4fb47c.zip",
+      "archive_sha256": "21ef7b5e31a6fed74aa7dbf31a95e94a18af6e624403d8975c9e6555ae05df29",
+      "manifest_sha256": "f8540b96718379f8b58a86d99e453f4d5cfe48c24c1d6f107f5fe5451e0ae2d7",
+      "members_sha256": {
+        "HLS_catalog_inventory.csv": "9ea8dcee55aabaae48cdccf7fe7a7a1fbec391e422fc11dfd3886502d5e376a3",
+        "HLS_catalog_audit.csv": "7178e627d5288e028f64c11b85865415d2a2d7acd467fae08f0fc02e2bd13700"
+      }
+    }
+  },
+  "search_radius_m": 4000.0,
+  "R2_buffer_m": 270.0,
+  "between_patch_cell_distance_m": 180.0,
+  "max_patches_per_set": 8,
+  "min_analog_pool": 3,
+  "original_shape_cells": 4,
+  "rotations": [
+    0,
+    90,
+    180,
+    270
+  ],
+  "disturbance_NDVI_max": -0.15,
+  "disturbance_NDMI_max": -0.08,
+  "disturbance_BSI_min": 0.05,
+  "recovery_NDVI_min": 0.03,
+  "recovery_NDMI_min": 0.02,
+  "recovery_BSI_max": -0.02,
+  "change_calipers": [
+    0.1,
+    0.08,
+    0.07
+  ],
+  "level_calipers": [
+    0.12,
+    0.1,
+    0.08
+  ],
+  "profile_multiplier": 1.5,
+  "relaxed_optical_factor": 2.0,
+  "topo_calipers": [
+    50.0,
+    10.0,
+    10.0,
+    10.0
+  ],
+  "recent_change_calipers": [
+    0.1,
+    0.08,
+    0.07
+  ],
+  "recent_level_calipers": [
+    0.12,
+    0.1,
+    0.08
+  ],
+  "min_fine_fraction": 0.5,
+  "min_common_calendar_months": 2,
+  "summer_months": [
+    6,
+    7,
+    8
+  ],
+  "minimum_years_per_map_phase_month": 2,
+  "recent_reference_year": 2023,
+  "recent_years": [
+    2024,
+    2025,
+    2026
+  ],
+  "min_late_years": 2,
+  "hls_probes_per_half_month": 4,
+  "hls_scene_min_fraction": 0.65,
+  "stac_url": "https://planetarycomputer.microsoft.com/api/stac/v1",
+  "c1_catalog": "https://earth-search.aws.element84.com/v1",
+  "c1_collection": "sentinel-2-c1-l2a",
+  "optical_collection": "sentinel-2-l2a",
+  "hls_collection": "hls2-s30",
+  "hls_rejected_bits": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "cloud_buffer_m": 60,
+  "thermal_min_cells": [
+    3,
+    4,
+    2
+  ],
+  "primary_thermal_min_cells": 3,
+  "primary_sample": "expanded_selected",
+  "fixed_R2_id": 2
+}

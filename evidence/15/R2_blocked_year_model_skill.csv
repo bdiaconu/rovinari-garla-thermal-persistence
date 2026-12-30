@@ -1,0 +1,5 @@
+illumination,endpoint,n_complete_dates,n_years,status,n_valid_folds,equal_year_RMSE_Timing & season,equal_year_RMSE_+ weather,equal_year_RMSE_+ weather & optics
+Day,matched_contrast_K,30,5,descriptive_out_of_year_prediction,4,1.3305643118334411,1.437147578059136,1.3317689859366193
+Night,matched_contrast_K,18,5,insufficient_complete_case_or_year_support,0,,,
+Day,local_contrast_K,30,5,descriptive_out_of_year_prediction,4,1.3802393261092496,1.4742149317014515,1.3804446070816752
+Night,local_contrast_K,18,5,insufficient_complete_case_or_year_support,0,,,

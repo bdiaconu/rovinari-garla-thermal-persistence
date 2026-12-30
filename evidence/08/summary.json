@@ -1,0 +1,14 @@
+{
+  "experiment": "08_Rovinari_ECOSTRESS_Spatial_Placebo_Specificity_v1.0",
+  "n_scenes": 141,
+  "n_day": 80,
+  "n_night": 61,
+  "n_baseline_optical_dates": 19,
+  "n_placebos_near": 234,
+  "n_placebos_wide": 331,
+  "n_site_scene_rows": 81921,
+  "n_near_post_supported_groups": 12,
+  "n_original_observations_reproduced": 1128,
+  "frozen_geometry_sha256": "32dd04fa68cae2df0a2224887790cf9314c165131fa2c3191c050d8727a2ce4d",
+  "interpretation": "Unlabelled spatial placebo benchmark conditional on covariates, QA and dates; not a false-positive rate or p-value"
+}

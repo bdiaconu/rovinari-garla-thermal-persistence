@@ -1,0 +1,43 @@
+{
+  "version": "1.1",
+  "source_archive": "04_Rovinari_Spectral_Topographic_Thermal_Residuals_v1.0_20261220T113347Z_3f04d0.zip",
+  "source_sha256": "0403a4ecb3f2b3960d02705ddb6a589e41907b2689adc8811fbeff6a1b6df0dc",
+  "night_archive": "05_Rovinari_ECOSTRESS_Nocturnal_Validation_v1.1_20261220T134728Z_c36f3e.zip",
+  "night_sha256": "9dfd22bcb8b999ccf8fef337e12b3cdc7ac0dae6c25c8fca891c6de8624bce5f",
+  "product": "ECO_L2T_LSTE",
+  "product_version": "002",
+  "collection_concept_id": "C2076090826-LPCLOUD",
+  "start": "2018-07-09",
+  "end": "2026-12-19",
+  "bbox": [
+    23.113908053662588,
+    44.89724280232811,
+    23.226261924692462,
+    44.97704460710835
+  ],
+  "lon": 23.1699,
+  "lat": 44.93698,
+  "solar_elevation_min_deg": 15.0,
+  "max_primary_overpasses": 180,
+  "max_pair_enrichment": 60,
+  "pair_windows_hours": [
+    24,
+    72
+  ],
+  "seed": 20261221,
+  "max_LST_error_K": 3.0,
+  "max_view_zenith_deg": 45.0,
+  "cloud_buffer_m": 350.0,
+  "min_area_fraction": 0.75,
+  "min_candidate_fraction": 0.5,
+  "min_local_controls": 20,
+  "emissivity_caliper": 0.02,
+  "elevation_caliper_m": 50.0,
+  "slope_caliper_deg": 10.0,
+  "min_matched_controls": 10,
+  "max_matched_controls": 30,
+  "baseline_end": "2020-12-31",
+  "report_date": "2022-02-18",
+  "min_dates_season_year": 2,
+  "min_season_years_period": 3
+}

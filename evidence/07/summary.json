@@ -1,0 +1,16 @@
+{
+  "experiment": "07_Rovinari_ECOSTRESS_Meteorological_Modulation_v1.0",
+  "source_archive": "06_Rovinari_ECOSTRESS_Day_Night_Thermal_Specificity_v1.1_20261220T144243Z_0a69bc.zip",
+  "n_scene": 141,
+  "n_day_scenes": 80,
+  "n_night_scenes": 61,
+  "n_valid_thermal": 653,
+  "n_complete_rows": 653,
+  "n_complete_scenes": 122,
+  "n_primary_model_groups": 14,
+  "n_pre_report_supported_groups": 14,
+  "n_weather_improved_groups": 3,
+  "n_primary_model_predictions": 653,
+  "n_primary_post_predictions": 347,
+  "note": "Prediction and historical departure, not causal combustion attribution"
+}

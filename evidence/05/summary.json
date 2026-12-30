@@ -1,0 +1,15 @@
+{
+  "source_archive": "04_Rovinari_Spectral_Topographic_Thermal_Residuals_v1.0_20261220T113347Z_3f04d0.zip",
+  "source_sha256": "0403a4ecb3f2b3960d02705ddb6a589e41907b2689adc8811fbeff6a1b6df0dc",
+  "catalog_overpasses": 1516,
+  "catalog_strict_night": 240,
+  "selected_overpasses": 180,
+  "required_tiles": 180,
+  "processed_tiles": 180,
+  "unique_valid_nights": 61,
+  "R2_valid_local_nights": 35,
+  "R2_valid_matched_nights": 35,
+  "R4_valid_local_nights": 41,
+  "catalog_years_failed": 0,
+  "interpretation": "Independent strictly nocturnal local thermal contrasts, no causal classification. An empty sample is not a negative result."
+}

@@ -1,0 +1,241 @@
+{
+  "17": [
+    {
+      "file": "R2_cell_predictions.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "all_thermal_sample_support.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "cache_replay_audit.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "common_calendar_month_period_comparison.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "common_calendar_month_period_summary.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "common_temporal_transfer_support.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "configuration.json",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "fixed_pseudo_patch_geometry.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "frozen_scene_design.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "model_fit_audit.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "pseudo_patch_residuals.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "rasters/frozen_spatial_model_geometry.tif",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "same_overpass_common_model_support.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "scene_residual_summary.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "software_versions.json",
+      "byte_equal": true,
+      "status": "environment"
+    },
+    {
+      "file": "spatial_fold_geometry.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "spatial_fold_predictive_skill.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "summary.json",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "support_and_skill_summary.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "supported_monthly_residuals.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "supported_period_residuals.csv",
+      "byte_equal": true,
+      "status": "identical"
+    }
+  ],
+  "18": [
+    {
+      "file": "all_thermal_sample_support.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "cache_replay_audit.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "common_gated_Ridge_HGB_aggregate.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "common_gated_Ridge_HGB_fold_summary.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "complete_panel_monthly_scores.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "complete_panel_persistence_scores.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "configuration.json",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "experiment17_R2_ensemble_replay.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "experiment17_numerical_replay_audit.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "fixed_pseudo_patch_geometry.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "fold_date_eligibility_audit.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "fold_longitudinal_benchmark.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "fold_skill_and_independent_quality_gate.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "frozen_scene_design.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "independent_skill_geometry.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "longitudinal_benchmark_summary.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "model_fit_audit.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "paired_placebo_longitudinal_summary.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "paired_placebo_monthly_differences.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "rasters/frozen_spatial_model_geometry.tif",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "same_model_patch_residuals.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "software_version_replay_audit.csv",
+      "byte_equal": true,
+      "status": "environment"
+    },
+    {
+      "file": "software_versions.json",
+      "byte_equal": true,
+      "status": "environment"
+    },
+    {
+      "file": "spatial_fold_geometry.csv",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "summary.json",
+      "byte_equal": true,
+      "status": "identical"
+    },
+    {
+      "file": "support_waterfall.csv",
+      "byte_equal": true,
+      "status": "identical"
+    }
+  ]
+}

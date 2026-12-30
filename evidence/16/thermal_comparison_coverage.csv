@@ -1,0 +1,577 @@
+sample,minimum_cells_each,analog_set,matching_period,pool_mode,phase,illumination,n_selected_analogs,n_R2_supported_dates,n_any_analog_dates,n_pooled_dates,status
+Expanded,3,Historical strict,historical,At least three analogs,2018–19 baseline,Day,0,12,0,0,insufficient_pooled_thermal_support
+Expanded,3,Historical strict,historical,At least three analogs,2018–19 baseline,Night,0,4,0,0,insufficient_pooled_thermal_support
+Expanded,3,Historical strict,historical,At least three analogs,2020–21 disturbance,Day,0,17,0,0,insufficient_pooled_thermal_support
+Expanded,3,Historical strict,historical,At least three analogs,2020–21 disturbance,Night,0,7,0,0,insufficient_pooled_thermal_support
+Expanded,3,Historical strict,historical,At least three analogs,2022–23 later,Day,0,19,0,0,insufficient_pooled_thermal_support
+Expanded,3,Historical strict,historical,At least three analogs,2022–23 later,Night,0,17,0,0,insufficient_pooled_thermal_support
+Expanded,3,Historical strict,historical,At least three analogs,2024–26 extension,Day,0,19,0,0,insufficient_pooled_thermal_support
+Expanded,3,Historical strict,historical,At least three analogs,2024–26 extension,Night,0,16,0,0,insufficient_pooled_thermal_support
+Expanded,3,Historical strict,historical,All fixed analogs,2018–19 baseline,Day,0,12,0,0,insufficient_pooled_thermal_support
+Expanded,3,Historical strict,historical,All fixed analogs,2018–19 baseline,Night,0,4,0,0,insufficient_pooled_thermal_support
+Expanded,3,Historical strict,historical,All fixed analogs,2020–21 disturbance,Day,0,17,0,0,insufficient_pooled_thermal_support
+Expanded,3,Historical strict,historical,All fixed analogs,2020–21 disturbance,Night,0,7,0,0,insufficient_pooled_thermal_support
+Expanded,3,Historical strict,historical,All fixed analogs,2022–23 later,Day,0,19,0,0,insufficient_pooled_thermal_support
+Expanded,3,Historical strict,historical,All fixed analogs,2022–23 later,Night,0,17,0,0,insufficient_pooled_thermal_support
+Expanded,3,Historical strict,historical,All fixed analogs,2024–26 extension,Day,0,19,0,0,insufficient_pooled_thermal_support
+Expanded,3,Historical strict,historical,All fixed analogs,2024–26 extension,Night,0,16,0,0,insufficient_pooled_thermal_support
+Expanded,3,Historical relaxed,historical,At least three analogs,2018–19 baseline,Day,1,12,12,0,insufficient_pooled_thermal_support
+Expanded,3,Historical relaxed,historical,At least three analogs,2018–19 baseline,Night,1,4,4,0,insufficient_pooled_thermal_support
+Expanded,3,Historical relaxed,historical,At least three analogs,2020–21 disturbance,Day,1,17,15,0,insufficient_pooled_thermal_support
+Expanded,3,Historical relaxed,historical,At least three analogs,2020–21 disturbance,Night,1,7,7,0,insufficient_pooled_thermal_support
+Expanded,3,Historical relaxed,historical,At least three analogs,2022–23 later,Day,1,19,19,0,insufficient_pooled_thermal_support
+Expanded,3,Historical relaxed,historical,At least three analogs,2022–23 later,Night,1,17,16,0,insufficient_pooled_thermal_support
+Expanded,3,Historical relaxed,historical,At least three analogs,2024–26 extension,Day,1,19,18,0,insufficient_pooled_thermal_support
+Expanded,3,Historical relaxed,historical,At least three analogs,2024–26 extension,Night,1,16,14,0,insufficient_pooled_thermal_support
+Expanded,3,Historical relaxed,historical,All fixed analogs,2018–19 baseline,Day,1,12,12,0,insufficient_pooled_thermal_support
+Expanded,3,Historical relaxed,historical,All fixed analogs,2018–19 baseline,Night,1,4,4,0,insufficient_pooled_thermal_support
+Expanded,3,Historical relaxed,historical,All fixed analogs,2020–21 disturbance,Day,1,17,15,0,insufficient_pooled_thermal_support
+Expanded,3,Historical relaxed,historical,All fixed analogs,2020–21 disturbance,Night,1,7,7,0,insufficient_pooled_thermal_support
+Expanded,3,Historical relaxed,historical,All fixed analogs,2022–23 later,Day,1,19,19,0,insufficient_pooled_thermal_support
+Expanded,3,Historical relaxed,historical,All fixed analogs,2022–23 later,Night,1,17,16,0,insufficient_pooled_thermal_support
+Expanded,3,Historical relaxed,historical,All fixed analogs,2024–26 extension,Day,1,19,18,0,insufficient_pooled_thermal_support
+Expanded,3,Historical relaxed,historical,All fixed analogs,2024–26 extension,Night,1,16,14,0,insufficient_pooled_thermal_support
+Expanded,3,Historical nearest (diagnostic),historical,At least three analogs,2018–19 baseline,Day,2,12,12,0,insufficient_pooled_thermal_support
+Expanded,3,Historical nearest (diagnostic),historical,At least three analogs,2018–19 baseline,Night,2,4,4,0,insufficient_pooled_thermal_support
+Expanded,3,Historical nearest (diagnostic),historical,At least three analogs,2020–21 disturbance,Day,2,17,16,0,insufficient_pooled_thermal_support
+Expanded,3,Historical nearest (diagnostic),historical,At least three analogs,2020–21 disturbance,Night,2,7,7,0,insufficient_pooled_thermal_support
+Expanded,3,Historical nearest (diagnostic),historical,At least three analogs,2022–23 later,Day,2,19,19,0,insufficient_pooled_thermal_support
+Expanded,3,Historical nearest (diagnostic),historical,At least three analogs,2022–23 later,Night,2,17,17,0,insufficient_pooled_thermal_support
+Expanded,3,Historical nearest (diagnostic),historical,At least three analogs,2024–26 extension,Day,2,19,19,0,insufficient_pooled_thermal_support
+Expanded,3,Historical nearest (diagnostic),historical,At least three analogs,2024–26 extension,Night,2,16,14,0,insufficient_pooled_thermal_support
+Expanded,3,Historical nearest (diagnostic),historical,All fixed analogs,2018–19 baseline,Day,2,12,12,0,insufficient_pooled_thermal_support
+Expanded,3,Historical nearest (diagnostic),historical,All fixed analogs,2018–19 baseline,Night,2,4,4,0,insufficient_pooled_thermal_support
+Expanded,3,Historical nearest (diagnostic),historical,All fixed analogs,2020–21 disturbance,Day,2,17,16,0,insufficient_pooled_thermal_support
+Expanded,3,Historical nearest (diagnostic),historical,All fixed analogs,2020–21 disturbance,Night,2,7,7,0,insufficient_pooled_thermal_support
+Expanded,3,Historical nearest (diagnostic),historical,All fixed analogs,2022–23 later,Day,2,19,19,0,insufficient_pooled_thermal_support
+Expanded,3,Historical nearest (diagnostic),historical,All fixed analogs,2022–23 later,Night,2,17,17,0,insufficient_pooled_thermal_support
+Expanded,3,Historical nearest (diagnostic),historical,All fixed analogs,2024–26 extension,Day,2,19,19,0,insufficient_pooled_thermal_support
+Expanded,3,Historical nearest (diagnostic),historical,All fixed analogs,2024–26 extension,Night,2,16,14,0,insufficient_pooled_thermal_support
+Expanded,3,Extended strict,extended,At least three analogs,2018–19 baseline,Day,0,12,0,0,insufficient_pooled_thermal_support
+Expanded,3,Extended strict,extended,At least three analogs,2018–19 baseline,Night,0,4,0,0,insufficient_pooled_thermal_support
+Expanded,3,Extended strict,extended,At least three analogs,2020–21 disturbance,Day,0,17,0,0,insufficient_pooled_thermal_support
+Expanded,3,Extended strict,extended,At least three analogs,2020–21 disturbance,Night,0,7,0,0,insufficient_pooled_thermal_support
+Expanded,3,Extended strict,extended,At least three analogs,2022–23 later,Day,0,19,0,0,insufficient_pooled_thermal_support
+Expanded,3,Extended strict,extended,At least three analogs,2022–23 later,Night,0,17,0,0,insufficient_pooled_thermal_support
+Expanded,3,Extended strict,extended,At least three analogs,2024–26 extension,Day,0,19,0,0,insufficient_pooled_thermal_support
+Expanded,3,Extended strict,extended,At least three analogs,2024–26 extension,Night,0,16,0,0,insufficient_pooled_thermal_support
+Expanded,3,Extended strict,extended,All fixed analogs,2018–19 baseline,Day,0,12,0,0,insufficient_pooled_thermal_support
+Expanded,3,Extended strict,extended,All fixed analogs,2018–19 baseline,Night,0,4,0,0,insufficient_pooled_thermal_support
+Expanded,3,Extended strict,extended,All fixed analogs,2020–21 disturbance,Day,0,17,0,0,insufficient_pooled_thermal_support
+Expanded,3,Extended strict,extended,All fixed analogs,2020–21 disturbance,Night,0,7,0,0,insufficient_pooled_thermal_support
+Expanded,3,Extended strict,extended,All fixed analogs,2022–23 later,Day,0,19,0,0,insufficient_pooled_thermal_support
+Expanded,3,Extended strict,extended,All fixed analogs,2022–23 later,Night,0,17,0,0,insufficient_pooled_thermal_support
+Expanded,3,Extended strict,extended,All fixed analogs,2024–26 extension,Day,0,19,0,0,insufficient_pooled_thermal_support
+Expanded,3,Extended strict,extended,All fixed analogs,2024–26 extension,Night,0,16,0,0,insufficient_pooled_thermal_support
+Expanded,3,Extended relaxed,extended,At least three analogs,2018–19 baseline,Day,1,12,12,0,insufficient_pooled_thermal_support
+Expanded,3,Extended relaxed,extended,At least three analogs,2018–19 baseline,Night,1,4,4,0,insufficient_pooled_thermal_support
+Expanded,3,Extended relaxed,extended,At least three analogs,2020–21 disturbance,Day,1,17,15,0,insufficient_pooled_thermal_support
+Expanded,3,Extended relaxed,extended,At least three analogs,2020–21 disturbance,Night,1,7,7,0,insufficient_pooled_thermal_support
+Expanded,3,Extended relaxed,extended,At least three analogs,2022–23 later,Day,1,19,19,0,insufficient_pooled_thermal_support
+Expanded,3,Extended relaxed,extended,At least three analogs,2022–23 later,Night,1,17,16,0,insufficient_pooled_thermal_support
+Expanded,3,Extended relaxed,extended,At least three analogs,2024–26 extension,Day,1,19,18,0,insufficient_pooled_thermal_support
+Expanded,3,Extended relaxed,extended,At least three analogs,2024–26 extension,Night,1,16,14,0,insufficient_pooled_thermal_support
+Expanded,3,Extended relaxed,extended,All fixed analogs,2018–19 baseline,Day,1,12,12,0,insufficient_pooled_thermal_support
+Expanded,3,Extended relaxed,extended,All fixed analogs,2018–19 baseline,Night,1,4,4,0,insufficient_pooled_thermal_support
+Expanded,3,Extended relaxed,extended,All fixed analogs,2020–21 disturbance,Day,1,17,15,0,insufficient_pooled_thermal_support
+Expanded,3,Extended relaxed,extended,All fixed analogs,2020–21 disturbance,Night,1,7,7,0,insufficient_pooled_thermal_support
+Expanded,3,Extended relaxed,extended,All fixed analogs,2022–23 later,Day,1,19,19,0,insufficient_pooled_thermal_support
+Expanded,3,Extended relaxed,extended,All fixed analogs,2022–23 later,Night,1,17,16,0,insufficient_pooled_thermal_support
+Expanded,3,Extended relaxed,extended,All fixed analogs,2024–26 extension,Day,1,19,18,0,insufficient_pooled_thermal_support
+Expanded,3,Extended relaxed,extended,All fixed analogs,2024–26 extension,Night,1,16,14,0,insufficient_pooled_thermal_support
+Expanded,3,Extended nearest (diagnostic),extended,At least three analogs,2018–19 baseline,Day,2,12,12,0,insufficient_pooled_thermal_support
+Expanded,3,Extended nearest (diagnostic),extended,At least three analogs,2018–19 baseline,Night,2,4,4,0,insufficient_pooled_thermal_support
+Expanded,3,Extended nearest (diagnostic),extended,At least three analogs,2020–21 disturbance,Day,2,17,16,0,insufficient_pooled_thermal_support
+Expanded,3,Extended nearest (diagnostic),extended,At least three analogs,2020–21 disturbance,Night,2,7,7,0,insufficient_pooled_thermal_support
+Expanded,3,Extended nearest (diagnostic),extended,At least three analogs,2022–23 later,Day,2,19,19,0,insufficient_pooled_thermal_support
+Expanded,3,Extended nearest (diagnostic),extended,At least three analogs,2022–23 later,Night,2,17,17,0,insufficient_pooled_thermal_support
+Expanded,3,Extended nearest (diagnostic),extended,At least three analogs,2024–26 extension,Day,2,19,19,0,insufficient_pooled_thermal_support
+Expanded,3,Extended nearest (diagnostic),extended,At least three analogs,2024–26 extension,Night,2,16,14,0,insufficient_pooled_thermal_support
+Expanded,3,Extended nearest (diagnostic),extended,All fixed analogs,2018–19 baseline,Day,2,12,12,0,insufficient_pooled_thermal_support
+Expanded,3,Extended nearest (diagnostic),extended,All fixed analogs,2018–19 baseline,Night,2,4,4,0,insufficient_pooled_thermal_support
+Expanded,3,Extended nearest (diagnostic),extended,All fixed analogs,2020–21 disturbance,Day,2,17,16,0,insufficient_pooled_thermal_support
+Expanded,3,Extended nearest (diagnostic),extended,All fixed analogs,2020–21 disturbance,Night,2,7,7,0,insufficient_pooled_thermal_support
+Expanded,3,Extended nearest (diagnostic),extended,All fixed analogs,2022–23 later,Day,2,19,19,0,insufficient_pooled_thermal_support
+Expanded,3,Extended nearest (diagnostic),extended,All fixed analogs,2022–23 later,Night,2,17,17,0,insufficient_pooled_thermal_support
+Expanded,3,Extended nearest (diagnostic),extended,All fixed analogs,2024–26 extension,Day,2,19,19,0,insufficient_pooled_thermal_support
+Expanded,3,Extended nearest (diagnostic),extended,All fixed analogs,2024–26 extension,Night,2,16,14,0,insufficient_pooled_thermal_support
+Expanded,4,Historical strict,historical,At least three analogs,2018–19 baseline,Day,0,11,0,0,insufficient_pooled_thermal_support
+Expanded,4,Historical strict,historical,At least three analogs,2018–19 baseline,Night,0,4,0,0,insufficient_pooled_thermal_support
+Expanded,4,Historical strict,historical,At least three analogs,2020–21 disturbance,Day,0,14,0,0,insufficient_pooled_thermal_support
+Expanded,4,Historical strict,historical,At least three analogs,2020–21 disturbance,Night,0,6,0,0,insufficient_pooled_thermal_support
+Expanded,4,Historical strict,historical,At least three analogs,2022–23 later,Day,0,18,0,0,insufficient_pooled_thermal_support
+Expanded,4,Historical strict,historical,At least three analogs,2022–23 later,Night,0,17,0,0,insufficient_pooled_thermal_support
+Expanded,4,Historical strict,historical,At least three analogs,2024–26 extension,Day,0,12,0,0,insufficient_pooled_thermal_support
+Expanded,4,Historical strict,historical,At least three analogs,2024–26 extension,Night,0,11,0,0,insufficient_pooled_thermal_support
+Expanded,4,Historical strict,historical,All fixed analogs,2018–19 baseline,Day,0,11,0,0,insufficient_pooled_thermal_support
+Expanded,4,Historical strict,historical,All fixed analogs,2018–19 baseline,Night,0,4,0,0,insufficient_pooled_thermal_support
+Expanded,4,Historical strict,historical,All fixed analogs,2020–21 disturbance,Day,0,14,0,0,insufficient_pooled_thermal_support
+Expanded,4,Historical strict,historical,All fixed analogs,2020–21 disturbance,Night,0,6,0,0,insufficient_pooled_thermal_support
+Expanded,4,Historical strict,historical,All fixed analogs,2022–23 later,Day,0,18,0,0,insufficient_pooled_thermal_support
+Expanded,4,Historical strict,historical,All fixed analogs,2022–23 later,Night,0,17,0,0,insufficient_pooled_thermal_support
+Expanded,4,Historical strict,historical,All fixed analogs,2024–26 extension,Day,0,12,0,0,insufficient_pooled_thermal_support
+Expanded,4,Historical strict,historical,All fixed analogs,2024–26 extension,Night,0,11,0,0,insufficient_pooled_thermal_support
+Expanded,4,Historical relaxed,historical,At least three analogs,2018–19 baseline,Day,1,11,11,0,insufficient_pooled_thermal_support
+Expanded,4,Historical relaxed,historical,At least three analogs,2018–19 baseline,Night,1,4,4,0,insufficient_pooled_thermal_support
+Expanded,4,Historical relaxed,historical,At least three analogs,2020–21 disturbance,Day,1,14,13,0,insufficient_pooled_thermal_support
+Expanded,4,Historical relaxed,historical,At least three analogs,2020–21 disturbance,Night,1,6,5,0,insufficient_pooled_thermal_support
+Expanded,4,Historical relaxed,historical,At least three analogs,2022–23 later,Day,1,18,17,0,insufficient_pooled_thermal_support
+Expanded,4,Historical relaxed,historical,At least three analogs,2022–23 later,Night,1,17,14,0,insufficient_pooled_thermal_support
+Expanded,4,Historical relaxed,historical,At least three analogs,2024–26 extension,Day,1,12,12,0,insufficient_pooled_thermal_support
+Expanded,4,Historical relaxed,historical,At least three analogs,2024–26 extension,Night,1,11,11,0,insufficient_pooled_thermal_support
+Expanded,4,Historical relaxed,historical,All fixed analogs,2018–19 baseline,Day,1,11,11,0,insufficient_pooled_thermal_support
+Expanded,4,Historical relaxed,historical,All fixed analogs,2018–19 baseline,Night,1,4,4,0,insufficient_pooled_thermal_support
+Expanded,4,Historical relaxed,historical,All fixed analogs,2020–21 disturbance,Day,1,14,13,0,insufficient_pooled_thermal_support
+Expanded,4,Historical relaxed,historical,All fixed analogs,2020–21 disturbance,Night,1,6,5,0,insufficient_pooled_thermal_support
+Expanded,4,Historical relaxed,historical,All fixed analogs,2022–23 later,Day,1,18,17,0,insufficient_pooled_thermal_support
+Expanded,4,Historical relaxed,historical,All fixed analogs,2022–23 later,Night,1,17,14,0,insufficient_pooled_thermal_support
+Expanded,4,Historical relaxed,historical,All fixed analogs,2024–26 extension,Day,1,12,12,0,insufficient_pooled_thermal_support
+Expanded,4,Historical relaxed,historical,All fixed analogs,2024–26 extension,Night,1,11,11,0,insufficient_pooled_thermal_support
+Expanded,4,Historical nearest (diagnostic),historical,At least three analogs,2018–19 baseline,Day,2,11,11,0,insufficient_pooled_thermal_support
+Expanded,4,Historical nearest (diagnostic),historical,At least three analogs,2018–19 baseline,Night,2,4,4,0,insufficient_pooled_thermal_support
+Expanded,4,Historical nearest (diagnostic),historical,At least three analogs,2020–21 disturbance,Day,2,14,14,0,insufficient_pooled_thermal_support
+Expanded,4,Historical nearest (diagnostic),historical,At least three analogs,2020–21 disturbance,Night,2,6,6,0,insufficient_pooled_thermal_support
+Expanded,4,Historical nearest (diagnostic),historical,At least three analogs,2022–23 later,Day,2,18,17,0,insufficient_pooled_thermal_support
+Expanded,4,Historical nearest (diagnostic),historical,At least three analogs,2022–23 later,Night,2,17,17,0,insufficient_pooled_thermal_support
+Expanded,4,Historical nearest (diagnostic),historical,At least three analogs,2024–26 extension,Day,2,12,12,0,insufficient_pooled_thermal_support
+Expanded,4,Historical nearest (diagnostic),historical,At least three analogs,2024–26 extension,Night,2,11,11,0,insufficient_pooled_thermal_support
+Expanded,4,Historical nearest (diagnostic),historical,All fixed analogs,2018–19 baseline,Day,2,11,11,0,insufficient_pooled_thermal_support
+Expanded,4,Historical nearest (diagnostic),historical,All fixed analogs,2018–19 baseline,Night,2,4,4,0,insufficient_pooled_thermal_support
+Expanded,4,Historical nearest (diagnostic),historical,All fixed analogs,2020–21 disturbance,Day,2,14,14,0,insufficient_pooled_thermal_support
+Expanded,4,Historical nearest (diagnostic),historical,All fixed analogs,2020–21 disturbance,Night,2,6,6,0,insufficient_pooled_thermal_support
+Expanded,4,Historical nearest (diagnostic),historical,All fixed analogs,2022–23 later,Day,2,18,17,0,insufficient_pooled_thermal_support
+Expanded,4,Historical nearest (diagnostic),historical,All fixed analogs,2022–23 later,Night,2,17,17,0,insufficient_pooled_thermal_support
+Expanded,4,Historical nearest (diagnostic),historical,All fixed analogs,2024–26 extension,Day,2,12,12,0,insufficient_pooled_thermal_support
+Expanded,4,Historical nearest (diagnostic),historical,All fixed analogs,2024–26 extension,Night,2,11,11,0,insufficient_pooled_thermal_support
+Expanded,4,Extended strict,extended,At least three analogs,2018–19 baseline,Day,0,11,0,0,insufficient_pooled_thermal_support
+Expanded,4,Extended strict,extended,At least three analogs,2018–19 baseline,Night,0,4,0,0,insufficient_pooled_thermal_support
+Expanded,4,Extended strict,extended,At least three analogs,2020–21 disturbance,Day,0,14,0,0,insufficient_pooled_thermal_support
+Expanded,4,Extended strict,extended,At least three analogs,2020–21 disturbance,Night,0,6,0,0,insufficient_pooled_thermal_support
+Expanded,4,Extended strict,extended,At least three analogs,2022–23 later,Day,0,18,0,0,insufficient_pooled_thermal_support
+Expanded,4,Extended strict,extended,At least three analogs,2022–23 later,Night,0,17,0,0,insufficient_pooled_thermal_support
+Expanded,4,Extended strict,extended,At least three analogs,2024–26 extension,Day,0,12,0,0,insufficient_pooled_thermal_support
+Expanded,4,Extended strict,extended,At least three analogs,2024–26 extension,Night,0,11,0,0,insufficient_pooled_thermal_support
+Expanded,4,Extended strict,extended,All fixed analogs,2018–19 baseline,Day,0,11,0,0,insufficient_pooled_thermal_support
+Expanded,4,Extended strict,extended,All fixed analogs,2018–19 baseline,Night,0,4,0,0,insufficient_pooled_thermal_support
+Expanded,4,Extended strict,extended,All fixed analogs,2020–21 disturbance,Day,0,14,0,0,insufficient_pooled_thermal_support
+Expanded,4,Extended strict,extended,All fixed analogs,2020–21 disturbance,Night,0,6,0,0,insufficient_pooled_thermal_support
+Expanded,4,Extended strict,extended,All fixed analogs,2022–23 later,Day,0,18,0,0,insufficient_pooled_thermal_support
+Expanded,4,Extended strict,extended,All fixed analogs,2022–23 later,Night,0,17,0,0,insufficient_pooled_thermal_support
+Expanded,4,Extended strict,extended,All fixed analogs,2024–26 extension,Day,0,12,0,0,insufficient_pooled_thermal_support
+Expanded,4,Extended strict,extended,All fixed analogs,2024–26 extension,Night,0,11,0,0,insufficient_pooled_thermal_support
+Expanded,4,Extended relaxed,extended,At least three analogs,2018–19 baseline,Day,1,11,11,0,insufficient_pooled_thermal_support
+Expanded,4,Extended relaxed,extended,At least three analogs,2018–19 baseline,Night,1,4,4,0,insufficient_pooled_thermal_support
+Expanded,4,Extended relaxed,extended,At least three analogs,2020–21 disturbance,Day,1,14,13,0,insufficient_pooled_thermal_support
+Expanded,4,Extended relaxed,extended,At least three analogs,2020–21 disturbance,Night,1,6,5,0,insufficient_pooled_thermal_support
+Expanded,4,Extended relaxed,extended,At least three analogs,2022–23 later,Day,1,18,17,0,insufficient_pooled_thermal_support
+Expanded,4,Extended relaxed,extended,At least three analogs,2022–23 later,Night,1,17,14,0,insufficient_pooled_thermal_support
+Expanded,4,Extended relaxed,extended,At least three analogs,2024–26 extension,Day,1,12,12,0,insufficient_pooled_thermal_support
+Expanded,4,Extended relaxed,extended,At least three analogs,2024–26 extension,Night,1,11,11,0,insufficient_pooled_thermal_support
+Expanded,4,Extended relaxed,extended,All fixed analogs,2018–19 baseline,Day,1,11,11,0,insufficient_pooled_thermal_support
+Expanded,4,Extended relaxed,extended,All fixed analogs,2018–19 baseline,Night,1,4,4,0,insufficient_pooled_thermal_support
+Expanded,4,Extended relaxed,extended,All fixed analogs,2020–21 disturbance,Day,1,14,13,0,insufficient_pooled_thermal_support
+Expanded,4,Extended relaxed,extended,All fixed analogs,2020–21 disturbance,Night,1,6,5,0,insufficient_pooled_thermal_support
+Expanded,4,Extended relaxed,extended,All fixed analogs,2022–23 later,Day,1,18,17,0,insufficient_pooled_thermal_support
+Expanded,4,Extended relaxed,extended,All fixed analogs,2022–23 later,Night,1,17,14,0,insufficient_pooled_thermal_support
+Expanded,4,Extended relaxed,extended,All fixed analogs,2024–26 extension,Day,1,12,12,0,insufficient_pooled_thermal_support
+Expanded,4,Extended relaxed,extended,All fixed analogs,2024–26 extension,Night,1,11,11,0,insufficient_pooled_thermal_support
+Expanded,4,Extended nearest (diagnostic),extended,At least three analogs,2018–19 baseline,Day,2,11,11,0,insufficient_pooled_thermal_support
+Expanded,4,Extended nearest (diagnostic),extended,At least three analogs,2018–19 baseline,Night,2,4,4,0,insufficient_pooled_thermal_support
+Expanded,4,Extended nearest (diagnostic),extended,At least three analogs,2020–21 disturbance,Day,2,14,14,0,insufficient_pooled_thermal_support
+Expanded,4,Extended nearest (diagnostic),extended,At least three analogs,2020–21 disturbance,Night,2,6,6,0,insufficient_pooled_thermal_support
+Expanded,4,Extended nearest (diagnostic),extended,At least three analogs,2022–23 later,Day,2,18,17,0,insufficient_pooled_thermal_support
+Expanded,4,Extended nearest (diagnostic),extended,At least three analogs,2022–23 later,Night,2,17,17,0,insufficient_pooled_thermal_support
+Expanded,4,Extended nearest (diagnostic),extended,At least three analogs,2024–26 extension,Day,2,12,12,0,insufficient_pooled_thermal_support
+Expanded,4,Extended nearest (diagnostic),extended,At least three analogs,2024–26 extension,Night,2,11,11,0,insufficient_pooled_thermal_support
+Expanded,4,Extended nearest (diagnostic),extended,All fixed analogs,2018–19 baseline,Day,2,11,11,0,insufficient_pooled_thermal_support
+Expanded,4,Extended nearest (diagnostic),extended,All fixed analogs,2018–19 baseline,Night,2,4,4,0,insufficient_pooled_thermal_support
+Expanded,4,Extended nearest (diagnostic),extended,All fixed analogs,2020–21 disturbance,Day,2,14,14,0,insufficient_pooled_thermal_support
+Expanded,4,Extended nearest (diagnostic),extended,All fixed analogs,2020–21 disturbance,Night,2,6,6,0,insufficient_pooled_thermal_support
+Expanded,4,Extended nearest (diagnostic),extended,All fixed analogs,2022–23 later,Day,2,18,17,0,insufficient_pooled_thermal_support
+Expanded,4,Extended nearest (diagnostic),extended,All fixed analogs,2022–23 later,Night,2,17,17,0,insufficient_pooled_thermal_support
+Expanded,4,Extended nearest (diagnostic),extended,All fixed analogs,2024–26 extension,Day,2,12,12,0,insufficient_pooled_thermal_support
+Expanded,4,Extended nearest (diagnostic),extended,All fixed analogs,2024–26 extension,Night,2,11,11,0,insufficient_pooled_thermal_support
+Expanded,2,Historical strict,historical,At least three analogs,2018–19 baseline,Day,0,12,0,0,insufficient_pooled_thermal_support
+Expanded,2,Historical strict,historical,At least three analogs,2018–19 baseline,Night,0,4,0,0,insufficient_pooled_thermal_support
+Expanded,2,Historical strict,historical,At least three analogs,2020–21 disturbance,Day,0,17,0,0,insufficient_pooled_thermal_support
+Expanded,2,Historical strict,historical,At least three analogs,2020–21 disturbance,Night,0,8,0,0,insufficient_pooled_thermal_support
+Expanded,2,Historical strict,historical,At least three analogs,2022–23 later,Day,0,20,0,0,insufficient_pooled_thermal_support
+Expanded,2,Historical strict,historical,At least three analogs,2022–23 later,Night,0,17,0,0,insufficient_pooled_thermal_support
+Expanded,2,Historical strict,historical,At least three analogs,2024–26 extension,Day,0,22,0,0,insufficient_pooled_thermal_support
+Expanded,2,Historical strict,historical,At least three analogs,2024–26 extension,Night,0,18,0,0,insufficient_pooled_thermal_support
+Expanded,2,Historical strict,historical,All fixed analogs,2018–19 baseline,Day,0,12,0,0,insufficient_pooled_thermal_support
+Expanded,2,Historical strict,historical,All fixed analogs,2018–19 baseline,Night,0,4,0,0,insufficient_pooled_thermal_support
+Expanded,2,Historical strict,historical,All fixed analogs,2020–21 disturbance,Day,0,17,0,0,insufficient_pooled_thermal_support
+Expanded,2,Historical strict,historical,All fixed analogs,2020–21 disturbance,Night,0,8,0,0,insufficient_pooled_thermal_support
+Expanded,2,Historical strict,historical,All fixed analogs,2022–23 later,Day,0,20,0,0,insufficient_pooled_thermal_support
+Expanded,2,Historical strict,historical,All fixed analogs,2022–23 later,Night,0,17,0,0,insufficient_pooled_thermal_support
+Expanded,2,Historical strict,historical,All fixed analogs,2024–26 extension,Day,0,22,0,0,insufficient_pooled_thermal_support
+Expanded,2,Historical strict,historical,All fixed analogs,2024–26 extension,Night,0,18,0,0,insufficient_pooled_thermal_support
+Expanded,2,Historical relaxed,historical,At least three analogs,2018–19 baseline,Day,1,12,12,0,insufficient_pooled_thermal_support
+Expanded,2,Historical relaxed,historical,At least three analogs,2018–19 baseline,Night,1,4,4,0,insufficient_pooled_thermal_support
+Expanded,2,Historical relaxed,historical,At least three analogs,2020–21 disturbance,Day,1,17,15,0,insufficient_pooled_thermal_support
+Expanded,2,Historical relaxed,historical,At least three analogs,2020–21 disturbance,Night,1,8,8,0,insufficient_pooled_thermal_support
+Expanded,2,Historical relaxed,historical,At least three analogs,2022–23 later,Day,1,20,20,0,insufficient_pooled_thermal_support
+Expanded,2,Historical relaxed,historical,At least three analogs,2022–23 later,Night,1,17,16,0,insufficient_pooled_thermal_support
+Expanded,2,Historical relaxed,historical,At least three analogs,2024–26 extension,Day,1,22,21,0,insufficient_pooled_thermal_support
+Expanded,2,Historical relaxed,historical,At least three analogs,2024–26 extension,Night,1,18,17,0,insufficient_pooled_thermal_support
+Expanded,2,Historical relaxed,historical,All fixed analogs,2018–19 baseline,Day,1,12,12,0,insufficient_pooled_thermal_support
+Expanded,2,Historical relaxed,historical,All fixed analogs,2018–19 baseline,Night,1,4,4,0,insufficient_pooled_thermal_support
+Expanded,2,Historical relaxed,historical,All fixed analogs,2020–21 disturbance,Day,1,17,15,0,insufficient_pooled_thermal_support
+Expanded,2,Historical relaxed,historical,All fixed analogs,2020–21 disturbance,Night,1,8,8,0,insufficient_pooled_thermal_support
+Expanded,2,Historical relaxed,historical,All fixed analogs,2022–23 later,Day,1,20,20,0,insufficient_pooled_thermal_support
+Expanded,2,Historical relaxed,historical,All fixed analogs,2022–23 later,Night,1,17,16,0,insufficient_pooled_thermal_support
+Expanded,2,Historical relaxed,historical,All fixed analogs,2024–26 extension,Day,1,22,21,0,insufficient_pooled_thermal_support
+Expanded,2,Historical relaxed,historical,All fixed analogs,2024–26 extension,Night,1,18,17,0,insufficient_pooled_thermal_support
+Expanded,2,Historical nearest (diagnostic),historical,At least three analogs,2018–19 baseline,Day,2,12,12,0,insufficient_pooled_thermal_support
+Expanded,2,Historical nearest (diagnostic),historical,At least three analogs,2018–19 baseline,Night,2,4,4,0,insufficient_pooled_thermal_support
+Expanded,2,Historical nearest (diagnostic),historical,At least three analogs,2020–21 disturbance,Day,2,17,16,0,insufficient_pooled_thermal_support
+Expanded,2,Historical nearest (diagnostic),historical,At least three analogs,2020–21 disturbance,Night,2,8,8,0,insufficient_pooled_thermal_support
+Expanded,2,Historical nearest (diagnostic),historical,At least three analogs,2022–23 later,Day,2,20,20,0,insufficient_pooled_thermal_support
+Expanded,2,Historical nearest (diagnostic),historical,At least three analogs,2022–23 later,Night,2,17,17,0,insufficient_pooled_thermal_support
+Expanded,2,Historical nearest (diagnostic),historical,At least three analogs,2024–26 extension,Day,2,22,22,0,insufficient_pooled_thermal_support
+Expanded,2,Historical nearest (diagnostic),historical,At least three analogs,2024–26 extension,Night,2,18,18,0,insufficient_pooled_thermal_support
+Expanded,2,Historical nearest (diagnostic),historical,All fixed analogs,2018–19 baseline,Day,2,12,12,0,insufficient_pooled_thermal_support
+Expanded,2,Historical nearest (diagnostic),historical,All fixed analogs,2018–19 baseline,Night,2,4,4,0,insufficient_pooled_thermal_support
+Expanded,2,Historical nearest (diagnostic),historical,All fixed analogs,2020–21 disturbance,Day,2,17,16,0,insufficient_pooled_thermal_support
+Expanded,2,Historical nearest (diagnostic),historical,All fixed analogs,2020–21 disturbance,Night,2,8,8,0,insufficient_pooled_thermal_support
+Expanded,2,Historical nearest (diagnostic),historical,All fixed analogs,2022–23 later,Day,2,20,20,0,insufficient_pooled_thermal_support
+Expanded,2,Historical nearest (diagnostic),historical,All fixed analogs,2022–23 later,Night,2,17,17,0,insufficient_pooled_thermal_support
+Expanded,2,Historical nearest (diagnostic),historical,All fixed analogs,2024–26 extension,Day,2,22,22,0,insufficient_pooled_thermal_support
+Expanded,2,Historical nearest (diagnostic),historical,All fixed analogs,2024–26 extension,Night,2,18,18,0,insufficient_pooled_thermal_support
+Expanded,2,Extended strict,extended,At least three analogs,2018–19 baseline,Day,0,12,0,0,insufficient_pooled_thermal_support
+Expanded,2,Extended strict,extended,At least three analogs,2018–19 baseline,Night,0,4,0,0,insufficient_pooled_thermal_support
+Expanded,2,Extended strict,extended,At least three analogs,2020–21 disturbance,Day,0,17,0,0,insufficient_pooled_thermal_support
+Expanded,2,Extended strict,extended,At least three analogs,2020–21 disturbance,Night,0,8,0,0,insufficient_pooled_thermal_support
+Expanded,2,Extended strict,extended,At least three analogs,2022–23 later,Day,0,20,0,0,insufficient_pooled_thermal_support
+Expanded,2,Extended strict,extended,At least three analogs,2022–23 later,Night,0,17,0,0,insufficient_pooled_thermal_support
+Expanded,2,Extended strict,extended,At least three analogs,2024–26 extension,Day,0,22,0,0,insufficient_pooled_thermal_support
+Expanded,2,Extended strict,extended,At least three analogs,2024–26 extension,Night,0,18,0,0,insufficient_pooled_thermal_support
+Expanded,2,Extended strict,extended,All fixed analogs,2018–19 baseline,Day,0,12,0,0,insufficient_pooled_thermal_support
+Expanded,2,Extended strict,extended,All fixed analogs,2018–19 baseline,Night,0,4,0,0,insufficient_pooled_thermal_support
+Expanded,2,Extended strict,extended,All fixed analogs,2020–21 disturbance,Day,0,17,0,0,insufficient_pooled_thermal_support
+Expanded,2,Extended strict,extended,All fixed analogs,2020–21 disturbance,Night,0,8,0,0,insufficient_pooled_thermal_support
+Expanded,2,Extended strict,extended,All fixed analogs,2022–23 later,Day,0,20,0,0,insufficient_pooled_thermal_support
+Expanded,2,Extended strict,extended,All fixed analogs,2022–23 later,Night,0,17,0,0,insufficient_pooled_thermal_support
+Expanded,2,Extended strict,extended,All fixed analogs,2024–26 extension,Day,0,22,0,0,insufficient_pooled_thermal_support
+Expanded,2,Extended strict,extended,All fixed analogs,2024–26 extension,Night,0,18,0,0,insufficient_pooled_thermal_support
+Expanded,2,Extended relaxed,extended,At least three analogs,2018–19 baseline,Day,1,12,12,0,insufficient_pooled_thermal_support
+Expanded,2,Extended relaxed,extended,At least three analogs,2018–19 baseline,Night,1,4,4,0,insufficient_pooled_thermal_support
+Expanded,2,Extended relaxed,extended,At least three analogs,2020–21 disturbance,Day,1,17,15,0,insufficient_pooled_thermal_support
+Expanded,2,Extended relaxed,extended,At least three analogs,2020–21 disturbance,Night,1,8,8,0,insufficient_pooled_thermal_support
+Expanded,2,Extended relaxed,extended,At least three analogs,2022–23 later,Day,1,20,20,0,insufficient_pooled_thermal_support
+Expanded,2,Extended relaxed,extended,At least three analogs,2022–23 later,Night,1,17,16,0,insufficient_pooled_thermal_support
+Expanded,2,Extended relaxed,extended,At least three analogs,2024–26 extension,Day,1,22,21,0,insufficient_pooled_thermal_support
+Expanded,2,Extended relaxed,extended,At least three analogs,2024–26 extension,Night,1,18,17,0,insufficient_pooled_thermal_support
+Expanded,2,Extended relaxed,extended,All fixed analogs,2018–19 baseline,Day,1,12,12,0,insufficient_pooled_thermal_support
+Expanded,2,Extended relaxed,extended,All fixed analogs,2018–19 baseline,Night,1,4,4,0,insufficient_pooled_thermal_support
+Expanded,2,Extended relaxed,extended,All fixed analogs,2020–21 disturbance,Day,1,17,15,0,insufficient_pooled_thermal_support
+Expanded,2,Extended relaxed,extended,All fixed analogs,2020–21 disturbance,Night,1,8,8,0,insufficient_pooled_thermal_support
+Expanded,2,Extended relaxed,extended,All fixed analogs,2022–23 later,Day,1,20,20,0,insufficient_pooled_thermal_support
+Expanded,2,Extended relaxed,extended,All fixed analogs,2022–23 later,Night,1,17,16,0,insufficient_pooled_thermal_support
+Expanded,2,Extended relaxed,extended,All fixed analogs,2024–26 extension,Day,1,22,21,0,insufficient_pooled_thermal_support
+Expanded,2,Extended relaxed,extended,All fixed analogs,2024–26 extension,Night,1,18,17,0,insufficient_pooled_thermal_support
+Expanded,2,Extended nearest (diagnostic),extended,At least three analogs,2018–19 baseline,Day,2,12,12,0,insufficient_pooled_thermal_support
+Expanded,2,Extended nearest (diagnostic),extended,At least three analogs,2018–19 baseline,Night,2,4,4,0,insufficient_pooled_thermal_support
+Expanded,2,Extended nearest (diagnostic),extended,At least three analogs,2020–21 disturbance,Day,2,17,16,0,insufficient_pooled_thermal_support
+Expanded,2,Extended nearest (diagnostic),extended,At least three analogs,2020–21 disturbance,Night,2,8,8,0,insufficient_pooled_thermal_support
+Expanded,2,Extended nearest (diagnostic),extended,At least three analogs,2022–23 later,Day,2,20,20,0,insufficient_pooled_thermal_support
+Expanded,2,Extended nearest (diagnostic),extended,At least three analogs,2022–23 later,Night,2,17,17,0,insufficient_pooled_thermal_support
+Expanded,2,Extended nearest (diagnostic),extended,At least three analogs,2024–26 extension,Day,2,22,22,0,insufficient_pooled_thermal_support
+Expanded,2,Extended nearest (diagnostic),extended,At least three analogs,2024–26 extension,Night,2,18,18,0,insufficient_pooled_thermal_support
+Expanded,2,Extended nearest (diagnostic),extended,All fixed analogs,2018–19 baseline,Day,2,12,12,0,insufficient_pooled_thermal_support
+Expanded,2,Extended nearest (diagnostic),extended,All fixed analogs,2018–19 baseline,Night,2,4,4,0,insufficient_pooled_thermal_support
+Expanded,2,Extended nearest (diagnostic),extended,All fixed analogs,2020–21 disturbance,Day,2,17,16,0,insufficient_pooled_thermal_support
+Expanded,2,Extended nearest (diagnostic),extended,All fixed analogs,2020–21 disturbance,Night,2,8,8,0,insufficient_pooled_thermal_support
+Expanded,2,Extended nearest (diagnostic),extended,All fixed analogs,2022–23 later,Day,2,20,20,0,insufficient_pooled_thermal_support
+Expanded,2,Extended nearest (diagnostic),extended,All fixed analogs,2022–23 later,Night,2,17,17,0,insufficient_pooled_thermal_support
+Expanded,2,Extended nearest (diagnostic),extended,All fixed analogs,2024–26 extension,Day,2,22,22,0,insufficient_pooled_thermal_support
+Expanded,2,Extended nearest (diagnostic),extended,All fixed analogs,2024–26 extension,Night,2,18,18,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical strict,historical,At least three analogs,2018–19 baseline,Day,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical strict,historical,At least three analogs,2018–19 baseline,Night,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical strict,historical,At least three analogs,2020–21 disturbance,Day,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical strict,historical,At least three analogs,2020–21 disturbance,Night,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical strict,historical,At least three analogs,2022–23 later,Day,0,11,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical strict,historical,At least three analogs,2022–23 later,Night,0,5,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical strict,historical,At least three analogs,2024–26 extension,Day,0,5,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical strict,historical,At least three analogs,2024–26 extension,Night,0,3,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical strict,historical,All fixed analogs,2018–19 baseline,Day,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical strict,historical,All fixed analogs,2018–19 baseline,Night,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical strict,historical,All fixed analogs,2020–21 disturbance,Day,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical strict,historical,All fixed analogs,2020–21 disturbance,Night,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical strict,historical,All fixed analogs,2022–23 later,Day,0,11,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical strict,historical,All fixed analogs,2022–23 later,Night,0,5,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical strict,historical,All fixed analogs,2024–26 extension,Day,0,5,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical strict,historical,All fixed analogs,2024–26 extension,Night,0,3,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical relaxed,historical,At least three analogs,2018–19 baseline,Day,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical relaxed,historical,At least three analogs,2018–19 baseline,Night,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical relaxed,historical,At least three analogs,2020–21 disturbance,Day,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical relaxed,historical,At least three analogs,2020–21 disturbance,Night,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical relaxed,historical,At least three analogs,2022–23 later,Day,1,11,11,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical relaxed,historical,At least three analogs,2022–23 later,Night,1,5,5,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical relaxed,historical,At least three analogs,2024–26 extension,Day,1,5,5,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical relaxed,historical,At least three analogs,2024–26 extension,Night,1,3,3,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical relaxed,historical,All fixed analogs,2018–19 baseline,Day,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical relaxed,historical,All fixed analogs,2018–19 baseline,Night,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical relaxed,historical,All fixed analogs,2020–21 disturbance,Day,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical relaxed,historical,All fixed analogs,2020–21 disturbance,Night,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical relaxed,historical,All fixed analogs,2022–23 later,Day,1,11,11,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical relaxed,historical,All fixed analogs,2022–23 later,Night,1,5,5,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical relaxed,historical,All fixed analogs,2024–26 extension,Day,1,5,5,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical relaxed,historical,All fixed analogs,2024–26 extension,Night,1,3,3,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical nearest (diagnostic),historical,At least three analogs,2018–19 baseline,Day,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical nearest (diagnostic),historical,At least three analogs,2018–19 baseline,Night,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical nearest (diagnostic),historical,At least three analogs,2020–21 disturbance,Day,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical nearest (diagnostic),historical,At least three analogs,2020–21 disturbance,Night,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical nearest (diagnostic),historical,At least three analogs,2022–23 later,Day,2,11,11,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical nearest (diagnostic),historical,At least three analogs,2022–23 later,Night,2,5,5,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical nearest (diagnostic),historical,At least three analogs,2024–26 extension,Day,2,5,5,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical nearest (diagnostic),historical,At least three analogs,2024–26 extension,Night,2,3,3,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical nearest (diagnostic),historical,All fixed analogs,2018–19 baseline,Day,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical nearest (diagnostic),historical,All fixed analogs,2018–19 baseline,Night,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical nearest (diagnostic),historical,All fixed analogs,2020–21 disturbance,Day,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical nearest (diagnostic),historical,All fixed analogs,2020–21 disturbance,Night,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical nearest (diagnostic),historical,All fixed analogs,2022–23 later,Day,2,11,11,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical nearest (diagnostic),historical,All fixed analogs,2022–23 later,Night,2,5,5,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical nearest (diagnostic),historical,All fixed analogs,2024–26 extension,Day,2,5,5,0,insufficient_pooled_thermal_support
+New date holdout,3,Historical nearest (diagnostic),historical,All fixed analogs,2024–26 extension,Night,2,3,3,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended strict,extended,At least three analogs,2018–19 baseline,Day,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended strict,extended,At least three analogs,2018–19 baseline,Night,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended strict,extended,At least three analogs,2020–21 disturbance,Day,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended strict,extended,At least three analogs,2020–21 disturbance,Night,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended strict,extended,At least three analogs,2022–23 later,Day,0,11,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended strict,extended,At least three analogs,2022–23 later,Night,0,5,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended strict,extended,At least three analogs,2024–26 extension,Day,0,5,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended strict,extended,At least three analogs,2024–26 extension,Night,0,3,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended strict,extended,All fixed analogs,2018–19 baseline,Day,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended strict,extended,All fixed analogs,2018–19 baseline,Night,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended strict,extended,All fixed analogs,2020–21 disturbance,Day,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended strict,extended,All fixed analogs,2020–21 disturbance,Night,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended strict,extended,All fixed analogs,2022–23 later,Day,0,11,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended strict,extended,All fixed analogs,2022–23 later,Night,0,5,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended strict,extended,All fixed analogs,2024–26 extension,Day,0,5,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended strict,extended,All fixed analogs,2024–26 extension,Night,0,3,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended relaxed,extended,At least three analogs,2018–19 baseline,Day,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended relaxed,extended,At least three analogs,2018–19 baseline,Night,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended relaxed,extended,At least three analogs,2020–21 disturbance,Day,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended relaxed,extended,At least three analogs,2020–21 disturbance,Night,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended relaxed,extended,At least three analogs,2022–23 later,Day,1,11,11,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended relaxed,extended,At least three analogs,2022–23 later,Night,1,5,5,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended relaxed,extended,At least three analogs,2024–26 extension,Day,1,5,5,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended relaxed,extended,At least three analogs,2024–26 extension,Night,1,3,3,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended relaxed,extended,All fixed analogs,2018–19 baseline,Day,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended relaxed,extended,All fixed analogs,2018–19 baseline,Night,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended relaxed,extended,All fixed analogs,2020–21 disturbance,Day,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended relaxed,extended,All fixed analogs,2020–21 disturbance,Night,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended relaxed,extended,All fixed analogs,2022–23 later,Day,1,11,11,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended relaxed,extended,All fixed analogs,2022–23 later,Night,1,5,5,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended relaxed,extended,All fixed analogs,2024–26 extension,Day,1,5,5,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended relaxed,extended,All fixed analogs,2024–26 extension,Night,1,3,3,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended nearest (diagnostic),extended,At least three analogs,2018–19 baseline,Day,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended nearest (diagnostic),extended,At least three analogs,2018–19 baseline,Night,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended nearest (diagnostic),extended,At least three analogs,2020–21 disturbance,Day,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended nearest (diagnostic),extended,At least three analogs,2020–21 disturbance,Night,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended nearest (diagnostic),extended,At least three analogs,2022–23 later,Day,2,11,11,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended nearest (diagnostic),extended,At least three analogs,2022–23 later,Night,2,5,5,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended nearest (diagnostic),extended,At least three analogs,2024–26 extension,Day,2,5,5,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended nearest (diagnostic),extended,At least three analogs,2024–26 extension,Night,2,3,3,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended nearest (diagnostic),extended,All fixed analogs,2018–19 baseline,Day,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended nearest (diagnostic),extended,All fixed analogs,2018–19 baseline,Night,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended nearest (diagnostic),extended,All fixed analogs,2020–21 disturbance,Day,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended nearest (diagnostic),extended,All fixed analogs,2020–21 disturbance,Night,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended nearest (diagnostic),extended,All fixed analogs,2022–23 later,Day,2,11,11,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended nearest (diagnostic),extended,All fixed analogs,2022–23 later,Night,2,5,5,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended nearest (diagnostic),extended,All fixed analogs,2024–26 extension,Day,2,5,5,0,insufficient_pooled_thermal_support
+New date holdout,3,Extended nearest (diagnostic),extended,All fixed analogs,2024–26 extension,Night,2,3,3,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical strict,historical,At least three analogs,2018–19 baseline,Day,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical strict,historical,At least three analogs,2018–19 baseline,Night,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical strict,historical,At least three analogs,2020–21 disturbance,Day,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical strict,historical,At least three analogs,2020–21 disturbance,Night,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical strict,historical,At least three analogs,2022–23 later,Day,0,11,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical strict,historical,At least three analogs,2022–23 later,Night,0,5,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical strict,historical,At least three analogs,2024–26 extension,Day,0,3,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical strict,historical,At least three analogs,2024–26 extension,Night,0,2,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical strict,historical,All fixed analogs,2018–19 baseline,Day,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical strict,historical,All fixed analogs,2018–19 baseline,Night,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical strict,historical,All fixed analogs,2020–21 disturbance,Day,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical strict,historical,All fixed analogs,2020–21 disturbance,Night,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical strict,historical,All fixed analogs,2022–23 later,Day,0,11,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical strict,historical,All fixed analogs,2022–23 later,Night,0,5,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical strict,historical,All fixed analogs,2024–26 extension,Day,0,3,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical strict,historical,All fixed analogs,2024–26 extension,Night,0,2,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical relaxed,historical,At least three analogs,2018–19 baseline,Day,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical relaxed,historical,At least three analogs,2018–19 baseline,Night,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical relaxed,historical,At least three analogs,2020–21 disturbance,Day,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical relaxed,historical,At least three analogs,2020–21 disturbance,Night,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical relaxed,historical,At least three analogs,2022–23 later,Day,1,11,10,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical relaxed,historical,At least three analogs,2022–23 later,Night,1,5,5,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical relaxed,historical,At least three analogs,2024–26 extension,Day,1,3,3,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical relaxed,historical,At least three analogs,2024–26 extension,Night,1,2,2,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical relaxed,historical,All fixed analogs,2018–19 baseline,Day,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical relaxed,historical,All fixed analogs,2018–19 baseline,Night,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical relaxed,historical,All fixed analogs,2020–21 disturbance,Day,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical relaxed,historical,All fixed analogs,2020–21 disturbance,Night,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical relaxed,historical,All fixed analogs,2022–23 later,Day,1,11,10,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical relaxed,historical,All fixed analogs,2022–23 later,Night,1,5,5,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical relaxed,historical,All fixed analogs,2024–26 extension,Day,1,3,3,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical relaxed,historical,All fixed analogs,2024–26 extension,Night,1,2,2,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical nearest (diagnostic),historical,At least three analogs,2018–19 baseline,Day,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical nearest (diagnostic),historical,At least three analogs,2018–19 baseline,Night,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical nearest (diagnostic),historical,At least three analogs,2020–21 disturbance,Day,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical nearest (diagnostic),historical,At least three analogs,2020–21 disturbance,Night,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical nearest (diagnostic),historical,At least three analogs,2022–23 later,Day,2,11,10,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical nearest (diagnostic),historical,At least three analogs,2022–23 later,Night,2,5,5,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical nearest (diagnostic),historical,At least three analogs,2024–26 extension,Day,2,3,3,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical nearest (diagnostic),historical,At least three analogs,2024–26 extension,Night,2,2,2,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical nearest (diagnostic),historical,All fixed analogs,2018–19 baseline,Day,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical nearest (diagnostic),historical,All fixed analogs,2018–19 baseline,Night,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical nearest (diagnostic),historical,All fixed analogs,2020–21 disturbance,Day,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical nearest (diagnostic),historical,All fixed analogs,2020–21 disturbance,Night,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical nearest (diagnostic),historical,All fixed analogs,2022–23 later,Day,2,11,10,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical nearest (diagnostic),historical,All fixed analogs,2022–23 later,Night,2,5,5,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical nearest (diagnostic),historical,All fixed analogs,2024–26 extension,Day,2,3,3,0,insufficient_pooled_thermal_support
+New date holdout,4,Historical nearest (diagnostic),historical,All fixed analogs,2024–26 extension,Night,2,2,2,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended strict,extended,At least three analogs,2018–19 baseline,Day,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended strict,extended,At least three analogs,2018–19 baseline,Night,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended strict,extended,At least three analogs,2020–21 disturbance,Day,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended strict,extended,At least three analogs,2020–21 disturbance,Night,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended strict,extended,At least three analogs,2022–23 later,Day,0,11,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended strict,extended,At least three analogs,2022–23 later,Night,0,5,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended strict,extended,At least three analogs,2024–26 extension,Day,0,3,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended strict,extended,At least three analogs,2024–26 extension,Night,0,2,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended strict,extended,All fixed analogs,2018–19 baseline,Day,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended strict,extended,All fixed analogs,2018–19 baseline,Night,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended strict,extended,All fixed analogs,2020–21 disturbance,Day,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended strict,extended,All fixed analogs,2020–21 disturbance,Night,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended strict,extended,All fixed analogs,2022–23 later,Day,0,11,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended strict,extended,All fixed analogs,2022–23 later,Night,0,5,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended strict,extended,All fixed analogs,2024–26 extension,Day,0,3,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended strict,extended,All fixed analogs,2024–26 extension,Night,0,2,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended relaxed,extended,At least three analogs,2018–19 baseline,Day,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended relaxed,extended,At least three analogs,2018–19 baseline,Night,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended relaxed,extended,At least three analogs,2020–21 disturbance,Day,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended relaxed,extended,At least three analogs,2020–21 disturbance,Night,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended relaxed,extended,At least three analogs,2022–23 later,Day,1,11,10,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended relaxed,extended,At least three analogs,2022–23 later,Night,1,5,5,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended relaxed,extended,At least three analogs,2024–26 extension,Day,1,3,3,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended relaxed,extended,At least three analogs,2024–26 extension,Night,1,2,2,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended relaxed,extended,All fixed analogs,2018–19 baseline,Day,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended relaxed,extended,All fixed analogs,2018–19 baseline,Night,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended relaxed,extended,All fixed analogs,2020–21 disturbance,Day,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended relaxed,extended,All fixed analogs,2020–21 disturbance,Night,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended relaxed,extended,All fixed analogs,2022–23 later,Day,1,11,10,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended relaxed,extended,All fixed analogs,2022–23 later,Night,1,5,5,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended relaxed,extended,All fixed analogs,2024–26 extension,Day,1,3,3,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended relaxed,extended,All fixed analogs,2024–26 extension,Night,1,2,2,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended nearest (diagnostic),extended,At least three analogs,2018–19 baseline,Day,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended nearest (diagnostic),extended,At least three analogs,2018–19 baseline,Night,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended nearest (diagnostic),extended,At least three analogs,2020–21 disturbance,Day,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended nearest (diagnostic),extended,At least three analogs,2020–21 disturbance,Night,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended nearest (diagnostic),extended,At least three analogs,2022–23 later,Day,2,11,10,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended nearest (diagnostic),extended,At least three analogs,2022–23 later,Night,2,5,5,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended nearest (diagnostic),extended,At least three analogs,2024–26 extension,Day,2,3,3,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended nearest (diagnostic),extended,At least three analogs,2024–26 extension,Night,2,2,2,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended nearest (diagnostic),extended,All fixed analogs,2018–19 baseline,Day,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended nearest (diagnostic),extended,All fixed analogs,2018–19 baseline,Night,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended nearest (diagnostic),extended,All fixed analogs,2020–21 disturbance,Day,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended nearest (diagnostic),extended,All fixed analogs,2020–21 disturbance,Night,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended nearest (diagnostic),extended,All fixed analogs,2022–23 later,Day,2,11,10,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended nearest (diagnostic),extended,All fixed analogs,2022–23 later,Night,2,5,5,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended nearest (diagnostic),extended,All fixed analogs,2024–26 extension,Day,2,3,3,0,insufficient_pooled_thermal_support
+New date holdout,4,Extended nearest (diagnostic),extended,All fixed analogs,2024–26 extension,Night,2,2,2,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical strict,historical,At least three analogs,2018–19 baseline,Day,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical strict,historical,At least three analogs,2018–19 baseline,Night,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical strict,historical,At least three analogs,2020–21 disturbance,Day,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical strict,historical,At least three analogs,2020–21 disturbance,Night,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical strict,historical,At least three analogs,2022–23 later,Day,0,11,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical strict,historical,At least three analogs,2022–23 later,Night,0,5,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical strict,historical,At least three analogs,2024–26 extension,Day,0,5,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical strict,historical,At least three analogs,2024–26 extension,Night,0,5,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical strict,historical,All fixed analogs,2018–19 baseline,Day,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical strict,historical,All fixed analogs,2018–19 baseline,Night,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical strict,historical,All fixed analogs,2020–21 disturbance,Day,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical strict,historical,All fixed analogs,2020–21 disturbance,Night,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical strict,historical,All fixed analogs,2022–23 later,Day,0,11,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical strict,historical,All fixed analogs,2022–23 later,Night,0,5,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical strict,historical,All fixed analogs,2024–26 extension,Day,0,5,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical strict,historical,All fixed analogs,2024–26 extension,Night,0,5,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical relaxed,historical,At least three analogs,2018–19 baseline,Day,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical relaxed,historical,At least three analogs,2018–19 baseline,Night,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical relaxed,historical,At least three analogs,2020–21 disturbance,Day,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical relaxed,historical,At least three analogs,2020–21 disturbance,Night,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical relaxed,historical,At least three analogs,2022–23 later,Day,1,11,11,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical relaxed,historical,At least three analogs,2022–23 later,Night,1,5,5,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical relaxed,historical,At least three analogs,2024–26 extension,Day,1,5,5,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical relaxed,historical,At least three analogs,2024–26 extension,Night,1,5,5,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical relaxed,historical,All fixed analogs,2018–19 baseline,Day,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical relaxed,historical,All fixed analogs,2018–19 baseline,Night,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical relaxed,historical,All fixed analogs,2020–21 disturbance,Day,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical relaxed,historical,All fixed analogs,2020–21 disturbance,Night,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical relaxed,historical,All fixed analogs,2022–23 later,Day,1,11,11,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical relaxed,historical,All fixed analogs,2022–23 later,Night,1,5,5,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical relaxed,historical,All fixed analogs,2024–26 extension,Day,1,5,5,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical relaxed,historical,All fixed analogs,2024–26 extension,Night,1,5,5,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical nearest (diagnostic),historical,At least three analogs,2018–19 baseline,Day,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical nearest (diagnostic),historical,At least three analogs,2018–19 baseline,Night,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical nearest (diagnostic),historical,At least three analogs,2020–21 disturbance,Day,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical nearest (diagnostic),historical,At least three analogs,2020–21 disturbance,Night,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical nearest (diagnostic),historical,At least three analogs,2022–23 later,Day,2,11,11,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical nearest (diagnostic),historical,At least three analogs,2022–23 later,Night,2,5,5,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical nearest (diagnostic),historical,At least three analogs,2024–26 extension,Day,2,5,5,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical nearest (diagnostic),historical,At least three analogs,2024–26 extension,Night,2,5,5,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical nearest (diagnostic),historical,All fixed analogs,2018–19 baseline,Day,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical nearest (diagnostic),historical,All fixed analogs,2018–19 baseline,Night,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical nearest (diagnostic),historical,All fixed analogs,2020–21 disturbance,Day,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical nearest (diagnostic),historical,All fixed analogs,2020–21 disturbance,Night,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical nearest (diagnostic),historical,All fixed analogs,2022–23 later,Day,2,11,11,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical nearest (diagnostic),historical,All fixed analogs,2022–23 later,Night,2,5,5,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical nearest (diagnostic),historical,All fixed analogs,2024–26 extension,Day,2,5,5,0,insufficient_pooled_thermal_support
+New date holdout,2,Historical nearest (diagnostic),historical,All fixed analogs,2024–26 extension,Night,2,5,5,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended strict,extended,At least three analogs,2018–19 baseline,Day,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended strict,extended,At least three analogs,2018–19 baseline,Night,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended strict,extended,At least three analogs,2020–21 disturbance,Day,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended strict,extended,At least three analogs,2020–21 disturbance,Night,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended strict,extended,At least three analogs,2022–23 later,Day,0,11,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended strict,extended,At least three analogs,2022–23 later,Night,0,5,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended strict,extended,At least three analogs,2024–26 extension,Day,0,5,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended strict,extended,At least three analogs,2024–26 extension,Night,0,5,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended strict,extended,All fixed analogs,2018–19 baseline,Day,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended strict,extended,All fixed analogs,2018–19 baseline,Night,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended strict,extended,All fixed analogs,2020–21 disturbance,Day,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended strict,extended,All fixed analogs,2020–21 disturbance,Night,0,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended strict,extended,All fixed analogs,2022–23 later,Day,0,11,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended strict,extended,All fixed analogs,2022–23 later,Night,0,5,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended strict,extended,All fixed analogs,2024–26 extension,Day,0,5,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended strict,extended,All fixed analogs,2024–26 extension,Night,0,5,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended relaxed,extended,At least three analogs,2018–19 baseline,Day,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended relaxed,extended,At least three analogs,2018–19 baseline,Night,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended relaxed,extended,At least three analogs,2020–21 disturbance,Day,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended relaxed,extended,At least three analogs,2020–21 disturbance,Night,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended relaxed,extended,At least three analogs,2022–23 later,Day,1,11,11,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended relaxed,extended,At least three analogs,2022–23 later,Night,1,5,5,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended relaxed,extended,At least three analogs,2024–26 extension,Day,1,5,5,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended relaxed,extended,At least three analogs,2024–26 extension,Night,1,5,5,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended relaxed,extended,All fixed analogs,2018–19 baseline,Day,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended relaxed,extended,All fixed analogs,2018–19 baseline,Night,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended relaxed,extended,All fixed analogs,2020–21 disturbance,Day,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended relaxed,extended,All fixed analogs,2020–21 disturbance,Night,1,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended relaxed,extended,All fixed analogs,2022–23 later,Day,1,11,11,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended relaxed,extended,All fixed analogs,2022–23 later,Night,1,5,5,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended relaxed,extended,All fixed analogs,2024–26 extension,Day,1,5,5,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended relaxed,extended,All fixed analogs,2024–26 extension,Night,1,5,5,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended nearest (diagnostic),extended,At least three analogs,2018–19 baseline,Day,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended nearest (diagnostic),extended,At least three analogs,2018–19 baseline,Night,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended nearest (diagnostic),extended,At least three analogs,2020–21 disturbance,Day,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended nearest (diagnostic),extended,At least three analogs,2020–21 disturbance,Night,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended nearest (diagnostic),extended,At least three analogs,2022–23 later,Day,2,11,11,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended nearest (diagnostic),extended,At least three analogs,2022–23 later,Night,2,5,5,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended nearest (diagnostic),extended,At least three analogs,2024–26 extension,Day,2,5,5,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended nearest (diagnostic),extended,At least three analogs,2024–26 extension,Night,2,5,5,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended nearest (diagnostic),extended,All fixed analogs,2018–19 baseline,Day,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended nearest (diagnostic),extended,All fixed analogs,2018–19 baseline,Night,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended nearest (diagnostic),extended,All fixed analogs,2020–21 disturbance,Day,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended nearest (diagnostic),extended,All fixed analogs,2020–21 disturbance,Night,2,0,0,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended nearest (diagnostic),extended,All fixed analogs,2022–23 later,Day,2,11,11,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended nearest (diagnostic),extended,All fixed analogs,2022–23 later,Night,2,5,5,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended nearest (diagnostic),extended,All fixed analogs,2024–26 extension,Day,2,5,5,0,insufficient_pooled_thermal_support
+New date holdout,2,Extended nearest (diagnostic),extended,All fixed analogs,2024–26 extension,Night,2,5,5,0,insufficient_pooled_thermal_support

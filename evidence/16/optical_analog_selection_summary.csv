@@ -1,0 +1,7 @@
+analog_set,matching_period,caliper_factor,n_eligible_overlapping_footprints,n_spatially_separated_selected,status
+Historical strict,historical,1.0,0,0,insufficient_analog_count
+Historical relaxed,historical,2.0,3,1,insufficient_analog_count
+Historical nearest (diagnostic),historical,,14,2,insufficient_analog_count
+Extended strict,extended,1.0,0,0,insufficient_analog_count
+Extended relaxed,extended,2.0,1,1,insufficient_analog_count
+Extended nearest (diagnostic),extended,,14,2,insufficient_analog_count

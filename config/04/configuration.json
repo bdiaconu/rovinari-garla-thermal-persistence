@@ -1,0 +1,80 @@
+{
+  "version": "1.0",
+  "pilot_archive": "01_Rovinari_Satellite_Data_Exploration_v1.0_20261220T080610Z_15d3d9.zip",
+  "pilot_sha256": "fb0690aec33f4d5599ce1767048fa567ffede87ead298129d1a7e3cdd508bc64",
+  "independent_archive": "02_Rovinari_Independent_Seasonal_Persistence_v1.0_20261220T081830Z_be25c9.zip",
+  "independent_sha256": "1ea16449c3cd92046d4bff3a8e40a9a3af3ad3474e5beed00b377dc2aae7bb70",
+  "crs": "EPSG:32634",
+  "grid_m": 90,
+  "native_m": 30,
+  "stac_url": "https://planetarycomputer.microsoft.com/api/stac/v1",
+  "min_valid_subpixels": 6,
+  "max_st_uncertainty_K": 3.0,
+  "min_cloud_distance_km": 1.0,
+  "garla_lonlat": [
+    23.1699,
+    44.93698
+  ],
+  "fit_radius_m": 4000,
+  "crop_radius_m": 4270,
+  "candidate_exclusion_buffer_m": 270,
+  "block_m": 450,
+  "holdout_buffer_m": 180,
+  "n_folds": 4,
+  "min_valid_reference_cells": 300,
+  "min_train_cells": 150,
+  "min_test_cells": 30,
+  "min_fold_models": 3,
+  "min_candidate_coverage": 0.5,
+  "min_supported_local_controls": 20,
+  "support_quantile": 0.95,
+  "min_ensemble_fraction": 0.75,
+  "min_dates_per_season_year": 2,
+  "min_supported_years": 3,
+  "min_winter_map_dates": 3,
+  "feature_algorithm": "Landsat_QA90_same_acquisition_optical_v1",
+  "bands": [
+    "blue",
+    "green",
+    "red",
+    "nir08",
+    "swir16",
+    "swir22"
+  ],
+  "models": {
+    "NDVI": [
+      "NDVI"
+    ],
+    "Optical": [
+      "NDVI",
+      "NDMI",
+      "MNDWI",
+      "BSI",
+      "brightness",
+      "SWIR1",
+      "SWIR2"
+    ],
+    "Optical+DSM": [
+      "NDVI",
+      "NDMI",
+      "MNDWI",
+      "BSI",
+      "brightness",
+      "SWIR1",
+      "SWIR2",
+      "elevation",
+      "slope",
+      "cos_incidence"
+    ]
+  },
+  "hgb": {
+    "max_iter": 80,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 20,
+    "l2_regularization": 1.0,
+    "learning_rate": 0.08,
+    "early_stopping": false,
+    "random_state": 42
+  },
+  "max_attempts": 3
+}

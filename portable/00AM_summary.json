@@ -1,0 +1,8 @@
+{
+  "package_sha256": "5441c228c5325232450fa3a6a21eae34cfccf5d581f0d2d33c3ddfc07ef2c94e",
+  "stage": "00AM",
+  "package_checks_passed": true,
+  "benchmark_tables": 10,
+  "field_checks": 459,
+  "scope": "Offline evidence and post-model benchmark"
+}

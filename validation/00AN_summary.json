@@ -1,0 +1,16 @@
+{
+  "stage": "00AN",
+  "portable_replay_pass": true,
+  "package_sha256": "a87e5e51cfc5dc23e60f9c771bff46de56159f8273177ecda3a8a81667614c16",
+  "companion_sha256": "c932bc184e8422ec4acf9583068ecf8e37c6744bb593943db00aa0216b7fae52",
+  "inputs": 156,
+  "field_checks": 459,
+  "comparisons": {
+    "17": 21,
+    "18": 26
+  },
+  "byte_identical": {
+    "17": 21,
+    "18": 26
+  }
+}

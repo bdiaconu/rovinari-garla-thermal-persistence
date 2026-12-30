@@ -1,0 +1,82 @@
+{
+  "version": "1.0",
+  "source_provenance": {
+    "04": {
+      "name": "04_Rovinari_Spectral_Topographic_Thermal_Residuals_v1.0_20261220T113347Z_3f04d0.zip",
+      "archive_sha256": "0403a4ecb3f2b3960d02705ddb6a589e41907b2689adc8811fbeff6a1b6df0dc",
+      "manifest_sha256": "51dd4f4be9c797d74e8541143155b558f3180103dc396cb4ead30ddcd6d18a1e",
+      "members_sha256": {
+        "configuration.json": "4eb18a74b76613ba7f6d99b3079ee9388a6dd99810a9c9f750403550ab6dc9fc",
+        "rasters/model_reference_masks.tif": "39a51d12ebbcee73b1aeac8af383ac62a757d900ed57cbea1cec320957fd1169",
+        "rasters/static_DSM_and_slope.tif": "aafe0c1cbee8ae8754afe0f0a188a66bc2743acc7cb6fbb9dcf2942a7edb7470"
+      }
+    },
+    "13": {
+      "name": "13_Rovinari_Sentinel2_Dark_Surface_Classification_Bias_and_Temporal_Harmonization_v1.1_20261220T185128Z_f1a612.zip",
+      "archive_sha256": "46fee2bed35cd96269b79a609ed3564baa527d5f480a5db6ef19b12b7eae26a7",
+      "manifest_sha256": "7087df0934ef4e17d1d22fec2b930ce8e9f840dab2635cc5d3e7df2b13fd1b04",
+      "members_sha256": {
+        "configuration.json": "c6dbfb7d494d204e9f0a56fcb3602e4b98a4cf00fbc093f2330ae3e787d90a92",
+        "rasters/frozen_analysis_masks.tif": "aa59a359aa8214279eac246de10841f489fc005b888b04143b07ae0b4b986028"
+      }
+    },
+    "05": {
+      "name": "05_Rovinari_ECOSTRESS_Nocturnal_Validation_v1.1_20261220T134728Z_c36f3e.zip",
+      "archive_sha256": "9dfd22bcb8b999ccf8fef337e12b3cdc7ac0dae6c25c8fca891c6de8624bce5f",
+      "manifest_sha256": "d4dd7fc491660c83f02104960e47db77d787da944a3a2a414b84e0de9ef20a19",
+      "members_sha256": {
+        "tile_processing_audit.csv": "c73e4b0ec4a31a310ed79de239625abecd4844ffe4dcd25ebc2de4e1ef5ea070"
+      }
+    },
+    "06": {
+      "name": "06_Rovinari_ECOSTRESS_Day_Night_Thermal_Specificity_v1.1_20261220T144243Z_0a69bc.zip",
+      "archive_sha256": "15c5bb416363fde1ca09252a2aa23e524c3bd56bc9f0f89c71124cbbf12e124c",
+      "manifest_sha256": "d0e728ce3868092f8ff62668bc1a4dfa41fb2dedde6594f4ac2788c198837036",
+      "members_sha256": {
+        "configuration.json": "f95a97ae526159860a49068ae2c7a87674a25f3e731055ee8a73f881df418bfa",
+        "tile_processing_audit.csv": "a0c56f84a018864fe8d7239ef3389b867c2fce1e2e0c6ca959b05d69901156f7"
+      }
+    },
+    "15": {
+      "name": "15_Rovinari_Diurnal_Nocturnal_Thermal_Persistence_under_Comparable_Surface_Conditions_v1.0_20261220T195532Z_4fb47c.zip",
+      "archive_sha256": "21ef7b5e31a6fed74aa7dbf31a95e94a18af6e624403d8975c9e6555ae05df29",
+      "manifest_sha256": "f8540b96718379f8b58a86d99e453f4d5cfe48c24c1d6f107f5fe5451e0ae2d7",
+      "members_sha256": {
+        "configuration.json": "f2d1a3be6e7b995a1b23e43aa1e614a0130dc3fd96d0ee11f465b34310a4906c",
+        "all_overpass_quality_and_selection.csv": "db6e5318ba4e859a8121405def3d08b4d3576adbc0a4309b2a45c5c5d4291c5d",
+        "all_thermal_observations_with_context.csv": "5fc407e120a8e05faaa7adcaf6ac6ff3352984a2399b58fc7355ce49adfac5f6",
+        "thermal_optical_weather_matches.csv": "219c1ee0189c5533c78906fb8b706906bdf6190f32dd526c479ee2eeaa96e067",
+        "new_tile_processing_audit.csv": "1416f6e03bfcf348c922f2265a7f7b9b4a2073450aaef4052a650942c7c9b0d3",
+        "HLS_regional_contrasts.csv": "aa089b5aca36e7fb0546290fee141580a28e10cd765fa90a0de30ab3667fdfca",
+        "HLS_processing_audit.csv": "fafc965f8d0adc3477f5a0cdfaa39f6f43d5ede5aecfa5d002b4cc78e4aa3cc6",
+        "thermal_HLS_metadata_probe_plan.csv": "5ce3233ce915fe7e416b489084badc2db71cb306db4946db6e9c99e033144b0d"
+      }
+    }
+  },
+  "primary_max_gap_hours": 72.0,
+  "sensitivity_max_gap_hours": 192.0,
+  "block_cells": 5,
+  "fold_count": 4,
+  "buffer_m": 180.0,
+  "candidate_buffer_m": 270.0,
+  "min_train_cells": 120,
+  "min_test_cells": 25,
+  "min_applicable_folds": 3,
+  "patch_min_cells": 3,
+  "min_benchmark_patches": 10,
+  "knn_k": 5,
+  "support_quantile": 0.95,
+  "min_pooled_training_dates": 8,
+  "min_pooled_training_years": 2,
+  "ridge_alpha": 10.0,
+  "hgb": {
+    "max_iter": 80,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 20,
+    "l2_regularization": 1.0,
+    "learning_rate": 0.08,
+    "early_stopping": false,
+    "random_state": 42
+  },
+  "seed": 20261220
+}

@@ -1,0 +1,24 @@
+{
+  "mode": "ALL_96",
+  "eligible_cohort": 96,
+  "planned": 96,
+  "accounted_for": 96,
+  "status_counts": {
+    "EXACT_NUMERICAL": 96
+  },
+  "numerically_reproduced": 96,
+  "complete_cohort_replayed": true,
+  "all_original_selected_cache_hashes_unchanged": true,
+  "original_source_full_byte_equality_established": false,
+  "all_18_experiments_reproduced": false,
+  "comparison_atol": {
+    "lst": 0.0001,
+    "ndvi": 1e-06,
+    "snowfrac": 1e-12,
+    "waterfrac": 1e-12,
+    "target_coverage": 1e-12,
+    "reference_coverage": 1e-12,
+    "domain_coverage": 1e-12
+  },
+  "finished_utc": "2026-12-28T09:02:30.516372+00:00"
+}

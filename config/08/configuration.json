@@ -1,0 +1,62 @@
+{
+  "version": "1.0",
+  "source_archives": {
+    "2": "02_Rovinari_Independent_Seasonal_Persistence_v1.0_20261220T081830Z_be25c9.zip",
+    "4": "04_Rovinari_Spectral_Topographic_Thermal_Residuals_v1.0_20261220T113347Z_3f04d0.zip",
+    "5": "05_Rovinari_ECOSTRESS_Nocturnal_Validation_v1.1_20261220T134728Z_c36f3e.zip",
+    "6": "06_Rovinari_ECOSTRESS_Day_Night_Thermal_Specificity_v1.1_20261220T144243Z_0a69bc.zip"
+  },
+  "source_sha256": {
+    "2": "1ea16449c3cd92046d4bff3a8e40a9a3af3ad3474e5beed00b377dc2aae7bb70",
+    "4": "0403a4ecb3f2b3960d02705ddb6a589e41907b2689adc8811fbeff6a1b6df0dc",
+    "5": "9dfd22bcb8b999ccf8fef337e12b3cdc7ac0dae6c25c8fca891c6de8624bce5f",
+    "6": "15c5bb416363fde1ca09252a2aa23e524c3bd56bc9f0f89c71124cbbf12e124c"
+  },
+  "cache_optical_sig": "86be4c5ab32dac88",
+  "cache_ecostress_sig": "ebedd85a545d0d1a",
+  "pre_optical_end": "2020-12-31",
+  "min_optical_dates": 3,
+  "min_static_foot_fraction": 0.5,
+  "min_ring_fraction": 0.5,
+  "feature_names": [
+    "NDVI",
+    "NDMI",
+    "MNDWI",
+    "brightness",
+    "elevation_m",
+    "slope_deg"
+  ],
+  "feature_calipers": [
+    0.2,
+    0.2,
+    0.2,
+    0.08,
+    50.0,
+    10.0
+  ],
+  "max_placebos_per_template": 60,
+  "min_centroid_distance_m": 270,
+  "min_footprint_separation_m": 180,
+  "min_pair_dates": 8,
+  "min_pair_fraction": 0.5,
+  "min_pair_years": 2,
+  "min_season_year_pairs": 2,
+  "min_supported_placebos": 10,
+  "min_scene_placebos": 10,
+  "thresholds_K": [
+    0.0,
+    1.0,
+    3.0
+  ],
+  "local_inner_m": 270,
+  "local_outer_m": 1200,
+  "contrast_settings": {
+    "min_candidate_fraction": 0.5,
+    "min_local_controls": 20,
+    "emissivity_caliper": 0.02,
+    "elevation_caliper_m": 50.0,
+    "slope_caliper_deg": 10.0,
+    "min_matched_controls": 10,
+    "max_matched_controls": 30
+  }
+}

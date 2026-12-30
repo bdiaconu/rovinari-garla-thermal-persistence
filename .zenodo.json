@@ -1,0 +1,11 @@
+{
+  "title": "Rovinari–Gârla thermal persistence and surface disturbance analysis software",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Diaconu, Bogdan Marian",
+      "orcid": "0000-0002-3000-1077"
+    }
+  ],
+  "description": "Analysis notebooks and reproducibility tools for experiments 01–18, including verification of manuscript evidence and longitudinal benchmark reconstruction."
+}

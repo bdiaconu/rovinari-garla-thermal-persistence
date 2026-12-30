@@ -1,0 +1,25 @@
+dataset,candidate_id,n_before,n_after,n_inside_prior_bracket,prior_interval_contrast_K,status
+New only,1,19,25,6,0.5813428293753294,ok
+New only,2,20,27,4,2.726388980752026,ok
+New only,3,15,19,7,-1.6950998180875443,ok
+New only,4,22,28,6,-1.1041492039371632,ok
+New only,5,13,14,6,2.2262121633691834,ok
+New only,6,19,0,0,,insufficient_support
+New only,7,13,7,0,,insufficient_support
+New only,8,19,27,7,-1.1361894604963074,ok
+Old only,1,14,18,3,-0.27048996016756455,ok
+Old only,2,14,20,0,3.2693888133743094,ok
+Old only,3,13,16,4,-1.5950939656935348,ok
+Old only,4,13,19,4,0.26240240120235225,ok
+Old only,5,13,9,4,1.1938885432849893,ok
+Old only,6,10,2,0,,insufficient_support
+Old only,7,3,5,0,,insufficient_support
+Old only,8,10,18,4,1.8950136653086282,ok
+Combined,1,33,43,9,0.38406962704162195,ok
+Combined,2,34,47,4,2.9489672070416404,ok
+Combined,3,28,35,11,-1.7536065974826565,ok
+Combined,4,35,47,10,-0.30164335652434904,ok
+Combined,5,26,23,10,1.639342149965449,ok
+Combined,6,29,2,0,,insufficient_support
+Combined,7,16,12,0,3.0692920458901365,ok
+Combined,8,29,45,11,0.15096130817515474,ok

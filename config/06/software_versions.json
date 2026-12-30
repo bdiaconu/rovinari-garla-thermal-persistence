@@ -1,0 +1,7 @@
+{
+  "earthaccess": "1.0.0",
+  "rasterio": "1.5.2",
+  "pvlib": "0.16.2",
+  "pyproj": "3.8.0",
+  "scipy": "1.16.3"
+}

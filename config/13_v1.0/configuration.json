@@ -1,0 +1,162 @@
+{
+  "version": "1.0",
+  "sources": {
+    "03": {
+      "mode": "zip",
+      "name": "03_Rovinari_Sentinel2_Surface_Evolution_v1.0_20261220T085908Z_2b68ef.zip",
+      "archive_sha256": "9e3e690cee1346b21e9992edc32146fbaf21b1f57af0d64a8ce7beed848b1dc4",
+      "manifest_sha256": "8c83e653a9c925883fb49b82d6d6933f14d8853563f9f996ed8e566b68a0151c",
+      "members_sha256": {
+        "configuration.json": "3f954898377fe1f1d83b809a8ee7549d9e7fba5eba9debbb23c0931219527dc7",
+        "selected_optical_observations.csv": "16f150c49ce958b232679355708e3002809eb723f3c9ddcbfba56c97c5d8d95f"
+      }
+    },
+    "04": {
+      "mode": "zip",
+      "name": "04_Rovinari_Spectral_Topographic_Thermal_Residuals_v1.0_20261220T113347Z_3f04d0.zip",
+      "archive_sha256": "0403a4ecb3f2b3960d02705ddb6a589e41907b2689adc8811fbeff6a1b6df0dc",
+      "manifest_sha256": "51dd4f4be9c797d74e8541143155b558f3180103dc396cb4ead30ddcd6d18a1e",
+      "members_sha256": {
+        "configuration.json": "4eb18a74b76613ba7f6d99b3079ee9388a6dd99810a9c9f750403550ab6dc9fc",
+        "rasters/model_reference_masks.tif": "39a51d12ebbcee73b1aeac8af383ac62a757d900ed57cbea1cec320957fd1169"
+      }
+    },
+    "10": {
+      "mode": "zip",
+      "name": "10_Rovinari_Landsat_Independent_Temporal_Densification_v1.0_20261220T160510Z_cc002a.zip",
+      "archive_sha256": "810f2bc49f7c3ea519b5554976efd4d4261a73435caef0b9ec9efdfe42559f3e",
+      "manifest_sha256": "11a97cbd51a91bcd89ab0f65c1af6998bf4a371773642dbc4d2674797ac2da6b",
+      "members_sha256": {
+        "configuration.json": "38fca8b845101429b15b97e7b9f95f8e1344f07b48a2c348e7eb14df9692f0dd",
+        "summary.json": "b8a01dcbe1245c515f44e6728aa1f480eabad8139e1b2662158a1cb467a8f9e2",
+        "residual_series_2018_2023.csv": "ff5a52ed3e7b2d94e119350af93a0ae67c840a545fcf380dec30f7f7cd0981d7",
+        "change_point_scan_summary.csv": "486b07daf465b754e376620062c7eb4a216ddb11d4eb11ec3a808d978fb6abbf"
+      }
+    },
+    "11": {
+      "mode": "zip",
+      "name": "11_Rovinari_Thermal_Transition_Shape_and_Identifiability_v1.0_20261220T163825Z_dd87f2.zip",
+      "archive_sha256": "b465a5d84a97ea33ce4f77fd66d098b2568af77f352ee1285ec1228b76311ac9",
+      "manifest_sha256": "09c3922a6c1c1a81e9bbfbab2d5c179c563aff92a1572b2467b676fb8dd38580",
+      "members_sha256": {
+        "configuration.json": "bfdd749fdce0ebd0340ff967bb285c543cc7d9fc158d215d50f4e4ebe947193c",
+        "shape_model_comparison.csv": "54850a3006b836d20c7f782ff915c88eed49b5b504f10d1811ba5a40e71cdf11"
+      }
+    },
+    "12": {
+      "mode": "zip",
+      "name": "12_Rovinari_Dynamic_Surface_Change_and_Thermal_Attribution_v1.0_20261220T165518Z_2af10a.zip",
+      "archive_sha256": "24b190cd2bf6ad5b7e6e04e02418a3ad22bbc484831b7016ecb457124df1dd6d",
+      "manifest_sha256": "3bfb9129fcaec41d406838c96afb8ba8716fa8ba8e5d89482c5466dfeac3e43c",
+      "members_sha256": {
+        "configuration.json": "a7398eb04b8592951eb84726c31a8789e2a55e6fddd5667205aa25df3e377bd4",
+        "sentinel2_shortlist.csv": "5ef069e1b25a17daadbe700c1cb70c181a016fef786aded39b892a1ceb6eb7e5",
+        "sentinel2_scene_QA_audit.csv": "75fdf939d665c0396672fd9eb0a2102fa7ad5fc7c20e27e79d59bc17377629a0",
+        "sentinel2_selection_audit.csv": "9ff9e9c0957f8383130f5a13e037359df6fa1c7dce12885b02aff733ad5e5f12"
+      }
+    }
+  },
+  "date_start": "2018-01-01",
+  "date_end": "2023-12-31",
+  "stac_url": "https://planetarycomputer.microsoft.com/api/stac/v1",
+  "optical_collection": "sentinel-2-l2a",
+  "radar_collection": "sentinel-1-rtc",
+  "grid_m": 10,
+  "analysis_grid_m": 90,
+  "cloud_buffer_m": 60,
+  "bands": [
+    "B02",
+    "B03",
+    "B04",
+    "B08",
+    "B11",
+    "B12"
+  ],
+  "calibration_algorithm": "BOA_XML_then_documented_baseline_fallback_v1",
+  "min_scene_candidate_clear": 0.65,
+  "min_scene_control_clear": 0.65,
+  "min_valid_fine_fraction": 0.5,
+  "min_region_cell_fraction": 0.5,
+  "max_optical_probes_per_half_month": 5,
+  "max_radar_probes_per_month": 3,
+  "radar_platform": "sentinel-1a",
+  "radar_mode": "IW",
+  "fixed_windows": {
+    "Thermal step gap": [
+      "2020-10-17",
+      "2021-04-11"
+    ],
+    "Thermal ramp window": [
+      "2020-07-13",
+      "2021-07-12"
+    ],
+    "Radar exploratory interval": [
+      "2020-04-01",
+      "2020-06-01"
+    ]
+  },
+  "report_date": "2022-02-18",
+  "primary_region": 2,
+  "min_months_total": 20,
+  "min_side_months": 8,
+  "min_side_years": 2,
+  "bootstrap_reps": 499,
+  "bootstrap_seed": 120618,
+  "min_attribution_pairs": 26,
+  "min_attribution_side_pairs": 8,
+  "surface_screening_margins": {
+    "NDVI": 0.05,
+    "NDMI": 0.05,
+    "NBR": 0.05,
+    "BSI": 0.05,
+    "MNDWI": 0.05,
+    "brightness": 0.02,
+    "SWIR1": 0.025,
+    "SWIR2": 0.025,
+    "vegetation_fraction": 0.1,
+    "bare_fraction": 0.1,
+    "water_fraction": 0.1,
+    "VV_dB": 1.0,
+    "VH_dB": 1.0,
+    "VH_minus_VV_dB": 1.0
+  },
+  "optical_attribution_features": [
+    "NDVI",
+    "NDMI",
+    "BSI",
+    "brightness"
+  ],
+  "radar_attribution_features": [
+    "VV_dB",
+    "VH_dB"
+  ],
+  "map_summer_months": [
+    6,
+    7,
+    8
+  ],
+  "map_pre_years": [
+    2018,
+    2019
+  ],
+  "map_post_years": [
+    2022,
+    2023
+  ],
+  "hls_collection": "hls2-s30",
+  "c1_catalog": "https://earth-search.aws.element84.com/v1",
+  "c1_collection": "sentinel-2-c1-l2a",
+  "hls_rejected_bits": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "hls_reject_high_aerosol": true,
+  "hls_match_seconds": 120,
+  "c1_min_baseline": 5.0,
+  "radar_window": [
+    "2020-04-01",
+    "2020-06-01"
+  ]
+}

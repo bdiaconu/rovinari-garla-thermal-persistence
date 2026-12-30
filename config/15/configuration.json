@@ -1,0 +1,135 @@
+{
+  "version": "1.0",
+  "source_archive": "04_Rovinari_Spectral_Topographic_Thermal_Residuals_v1.0_20261220T113347Z_3f04d0.zip",
+  "source_sha256": "0403a4ecb3f2b3960d02705ddb6a589e41907b2689adc8811fbeff6a1b6df0dc",
+  "night_archive": "05_Rovinari_ECOSTRESS_Nocturnal_Validation_v1.1_20261220T134728Z_c36f3e.zip",
+  "night_sha256": "9dfd22bcb8b999ccf8fef337e12b3cdc7ac0dae6c25c8fca891c6de8624bce5f",
+  "product": "ECO_L2T_LSTE",
+  "product_version": "002",
+  "collection_concept_id": "C2076090826-LPCLOUD",
+  "start": "2018-07-09",
+  "end": "2026-12-19",
+  "bbox": [
+    23.113908053662588,
+    44.89724280232811,
+    23.226261924692462,
+    44.97704460710835
+  ],
+  "lon": 23.1699,
+  "lat": 44.93698,
+  "solar_elevation_min_deg": 15.0,
+  "max_primary_overpasses": 180,
+  "max_pair_enrichment": 60,
+  "pair_windows_hours": [
+    24,
+    72
+  ],
+  "seed": 20261221,
+  "max_LST_error_K": 3.0,
+  "max_view_zenith_deg": 45.0,
+  "cloud_buffer_m": 350.0,
+  "min_area_fraction": 0.75,
+  "min_candidate_fraction": 0.5,
+  "min_local_controls": 20,
+  "emissivity_caliper": 0.02,
+  "elevation_caliper_m": 50.0,
+  "slope_caliper_deg": 10.0,
+  "min_matched_controls": 10,
+  "max_matched_controls": 30,
+  "baseline_end": "2020-12-31",
+  "report_date": "2022-02-18",
+  "min_dates_season_year": 2,
+  "min_season_years_period": 3,
+  "source_provenance": {
+    "04": {
+      "name": "04_Rovinari_Spectral_Topographic_Thermal_Residuals_v1.0_20261220T113347Z_3f04d0.zip",
+      "archive_sha256": "0403a4ecb3f2b3960d02705ddb6a589e41907b2689adc8811fbeff6a1b6df0dc",
+      "manifest_sha256": "51dd4f4be9c797d74e8541143155b558f3180103dc396cb4ead30ddcd6d18a1e",
+      "members_sha256": {
+        "configuration.json": "4eb18a74b76613ba7f6d99b3079ee9388a6dd99810a9c9f750403550ab6dc9fc",
+        "rasters/model_reference_masks.tif": "39a51d12ebbcee73b1aeac8af383ac62a757d900ed57cbea1cec320957fd1169",
+        "rasters/static_DSM_and_slope.tif": "aafe0c1cbee8ae8754afe0f0a188a66bc2743acc7cb6fbb9dcf2942a7edb7470"
+      }
+    },
+    "05": {
+      "name": "05_Rovinari_ECOSTRESS_Nocturnal_Validation_v1.1_20261220T134728Z_c36f3e.zip",
+      "archive_sha256": "9dfd22bcb8b999ccf8fef337e12b3cdc7ac0dae6c25c8fca891c6de8624bce5f",
+      "manifest_sha256": "d4dd7fc491660c83f02104960e47db77d787da944a3a2a414b84e0de9ef20a19",
+      "members_sha256": {
+        "configuration.json": "6c70ec0c204873589145e7a63e1a276c9d14dd9f742ca54b859296309e38ad0b",
+        "summary.json": "27d99c7ddf608531e9b2eeaa4b50c3147f178000196d17328f7300993ea3921a",
+        "catalog_overpasses_selection.csv": "b38ea438cf67b8e51f0bdc042e8620914f3ea821bc0a0faee75dfbe6987ed16d",
+        "catalog_granules_all.csv": "0d9ac5cc7d0c54ab77686996866fc4bdccae82099bc8267427ad96a6764b48a7",
+        "overpass_quality_and_night_selection.csv": "eebf85eb75c4d7f3bdbc6471ab39464050bb2e5fcab0e3786c498ed53e23f116",
+        "candidate_all_overpass_contrasts.csv": "b1e82e98142143323a6ed567adb579fa45295d92abfdc05e4b1619dece2f3992"
+      }
+    },
+    "06": {
+      "name": "06_Rovinari_ECOSTRESS_Day_Night_Thermal_Specificity_v1.1_20261220T144243Z_0a69bc.zip",
+      "archive_sha256": "15c5bb416363fde1ca09252a2aa23e524c3bd56bc9f0f89c71124cbbf12e124c",
+      "manifest_sha256": "d0e728ce3868092f8ff62668bc1a4dfa41fb2dedde6594f4ac2788c198837036",
+      "members_sha256": {
+        "configuration.json": "f95a97ae526159860a49068ae2c7a87674a25f3e731055ee8a73f881df418bfa",
+        "summary.json": "7f6143045846483510ef12c90329b107c9ca8446712f3da8ba9ff30f332fdbbb",
+        "day_overpass_quality_and_selection.csv": "8004bee13ae6b34a125ef1cb47ae3f2e876e0fd5c8dc95f76772b3a444dc4b71",
+        "candidate_all_day_overpass_contrasts.csv": "0d56b4e7b8c795244ed95746ace76157956470e33425fb8cc46f2a5518f6bb2c",
+        "same_sensor_primary_observations.csv": "c88ec03347dcd77b67323e4f47ffcbf37ef256d56e7b3b0f9eeb9eab18722d65"
+      }
+    },
+    "07": {
+      "name": "07_Rovinari_ECOSTRESS_Meteorological_Modulation_v1.0_20261220T151109Z_0f8f1d.zip",
+      "archive_sha256": "1e3ee3c60e0593ced51b4394276e4c04967f68a236696908e87c3b97b74e6386",
+      "manifest_sha256": "beb5e96abda87304b1b70bec1ab3d1db163c431b470d11725c8fe8411670359d",
+      "members_sha256": {
+        "configuration.json": "7b5f8156e23049fe1bf7224cd2f73869d80ae2d5776cf96fe5511bd0aff2c469",
+        "hourly_reanalysis.csv.gz": "cf3f4d33b9218aa94325d89adac5210d8125cc71373b5b719a291aa34114946c",
+        "weather_download_audit.csv": "8a98fcf93529dc84ccd40d79a8ea7dd847d754caeacaaa4f8e47bbdf4a37b80c"
+      }
+    },
+    "13": {
+      "name": "13_Rovinari_Sentinel2_Dark_Surface_Classification_Bias_and_Temporal_Harmonization_v1.1_20261220T185128Z_f1a612.zip",
+      "archive_sha256": "46fee2bed35cd96269b79a609ed3564baa527d5f480a5db6ef19b12b7eae26a7",
+      "manifest_sha256": "7087df0934ef4e17d1d22fec2b930ce8e9f840dab2635cc5d3e7df2b13fd1b04",
+      "members_sha256": {
+        "configuration.json": "c6dbfb7d494d204e9f0a56fcb3602e4b98a4cf00fbc093f2330ae3e787d90a92",
+        "rasters/frozen_analysis_masks.tif": "aa59a359aa8214279eac246de10841f489fc005b888b04143b07ae0b4b986028",
+        "surface_daily_metrics.csv": "652bd6e0ed5f9b68e7dad057d4acf05b60579a59f2b628ffc7eba80f7d0df775"
+      }
+    },
+    "14": {
+      "name": "14_Rovinari_Spatial_Temporal_Attribution_of_Surface_Disturbance_and_Thermal_Anomaly_v1.0_20261220T191954Z_134e03.zip",
+      "archive_sha256": "35261f26da66c500800e39e33caa8c6003682e0f2e0759796c289ffc6616e4a7",
+      "manifest_sha256": "a1126a2c53b95f415829d48e55ff1d6015bbeb5871305f8dca584e7b09a5b9b1",
+      "members_sha256": {
+        "configuration.json": "47b94c060636c99435d964b288ce14ffdad4441be8b912c5c18a28600ab54c78",
+        "phase_parity_summary.csv": "7211daeea38e26aeddfbacf3384204bb83d847646736ccd7ce9b392d78968397"
+      }
+    }
+  },
+  "analysis_start": "2022-01-01",
+  "catalog_end": "2026-12-19",
+  "new_day_per_solar_month": 1,
+  "new_day_timing_enrichment_per_month": 1,
+  "new_day_seed": 20261220,
+  "hls_collection": "hls2-s30",
+  "stac_url": "https://planetarycomputer.microsoft.com/api/stac/v1",
+  "hls_rejected_bits": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "optical_probe_dates": 4,
+  "optical_max_elapsed_days": 8,
+  "optical_short_elapsed_days": 3,
+  "parity_margin": 0.05,
+  "solar_24h_caliper_MJ_m2": 5.0,
+  "soil_moisture_caliper": 0.05,
+  "mean_air_24h_caliper_K": 5.0,
+  "ridge_alpha": 10.0,
+  "min_complete_rows": 26,
+  "min_complete_years": 3,
+  "min_training_rows": 20,
+  "min_test_rows": 3,
+  "min_assoc_n": 8
+}

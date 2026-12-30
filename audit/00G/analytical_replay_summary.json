@@ -1,0 +1,29 @@
+{
+  "stage": "00G",
+  "finished_utc": "2026-12-28T09:19:04.530241+00:00",
+  "eligible_roster": 268,
+  "source_reconstructed_daily_inputs": 96,
+  "frozen_nonselected_successful_screening_cache": 33,
+  "frozen_qa_rejections": 139,
+  "screening_metrics_within_tol": 268,
+  "daily_selection_matches_96_reconstructed_inputs": true,
+  "tables_planned": 7,
+  "table_status_counts": {
+    "EXACT_VALUES": 7
+  },
+  "table_byte_matches": 7,
+  "summary_exact": true,
+  "summary_byte_equal": true,
+  "geometry": {
+    "spatial_equal": true,
+    "raster_values_exact": true,
+    "byte_equal": true
+  },
+  "figures_generated": 10,
+  "figure_byte_matches": 5,
+  "scientific_output_replay_pass": true,
+  "original_source_search_replayed": false,
+  "all_268_scene_sources_replayed": false,
+  "pilot_geometry_rediscovered": false,
+  "all_18_experiments_reproduced": false
+}

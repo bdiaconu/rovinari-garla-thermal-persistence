@@ -1,0 +1,37 @@
+{
+  "stage": "00H",
+  "finished_utc": "2026-12-28T09:48:32.639024+00:00",
+  "archived_eligible_roster": 268,
+  "reused_independent_00f_derivatives": 96,
+  "planned_new_source_replays": 172,
+  "resolved_new_exact_products": 172,
+  "new_comparison_counts": {
+    "EXACT_QA_REJECTION": 139,
+    "EXACT_NUMERICAL": 33
+  },
+  "all_comparison_counts": {
+    "EXACT_QA_REJECTION": 139,
+    "EXACT_NUMERICAL": 129
+  },
+  "new_byte_identical": 172,
+  "all_byte_identical": 268,
+  "observed_status_counts": {
+    "qa_rejected": 139,
+    "ok": 129
+  },
+  "all_frozen_eligible_scene_screening_pass": true,
+  "daily_selection_categories_equal": true,
+  "daily_selection_metrics_within_tol": true,
+  "daily_selection_byte_equal": true,
+  "daily_selection_matches_96_00f_inputs": true,
+  "qualified_dates": 96,
+  "original_search_completed": true,
+  "original_search_inventory_match": true,
+  "original_search_inventory_byte_equal": true,
+  "frozen_roster_replay_pass": true,
+  "original_cache_hashes_unchanged": true,
+  "prior_00g_scientific_output_replay_pass": true,
+  "pilot_geometry_rediscovered": false,
+  "historical_raw_source_full_byte_equality_established": false,
+  "all_18_experiments_reproduced": false
+}

@@ -1,0 +1,16 @@
+{
+  "pilot_archive": "01_Rovinari_Satellite_Data_Exploration_v1.0_20261220T080610Z_15d3d9.zip",
+  "pilot_sha256": "fb0690aec33f4d5599ce1767048fa567ffede87ead298129d1a7e3cdd508bc64",
+  "thermal_archive": "02_Rovinari_Independent_Seasonal_Persistence_v1.0_20261220T081830Z_be25c9.zip",
+  "thermal_sha256": "1ea16449c3cd92046d4bff3a8e40a9a3af3ad3474e5beed00b377dc2aae7bb70",
+  "frozen_regions": 8,
+  "candidate_cells_90m": 37,
+  "proposed_summer_windows": 30,
+  "selected_summer_windows": 30,
+  "summer_years_with_at_least_two_selected_dates": 10,
+  "proposed_winter_context_windows": 12,
+  "selected_winter_context_windows": 9,
+  "same_day_winter_matches": 4,
+  "calibration_fallback_windows": 0,
+  "interpretation": "Optical surface evolution and date-lagged thermal context; no confirmed combustion or validated cover classes."
+}

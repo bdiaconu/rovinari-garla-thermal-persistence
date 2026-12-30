@@ -1,0 +1,15 @@
+{
+  "pilot_archive": "01_Rovinari_Satellite_Data_Exploration_v1.0_20261220T080610Z_15d3d9.zip",
+  "pilot_sha256": "fb0690aec33f4d5599ce1767048fa567ffede87ead298129d1a7e3cdd508bc64",
+  "independent_archive": "02_Rovinari_Independent_Seasonal_Persistence_v1.0_20261220T081830Z_be25c9.zip",
+  "independent_sha256": "1ea16449c3cd92046d4bff3a8e40a9a3af3ad3474e5beed00b377dc2aae7bb70",
+  "frozen_regions": 8,
+  "candidate_cells": 37,
+  "planned_acquisitions": 96,
+  "feature_scenes_available": 96,
+  "weather_context_available": 96,
+  "reference_models_supported": 288,
+  "primary_optical_post_winter_regions_with_period_support": 3,
+  "primary_optical_post_winter_supported_regions_positive": 2,
+  "interpretation": "Conditional reference-trained optical temperature residuals. Static DSM sensitivity only. No causal combustion classification."
+}

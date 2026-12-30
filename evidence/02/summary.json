@@ -1,0 +1,16 @@
+{
+  "pilot_archive": "01_Rovinari_Satellite_Data_Exploration_v1.0_20261220T080610Z_15d3d9.zip",
+  "pilot_sha256": "fb0690aec33f4d5599ce1767048fa567ffede87ead298129d1a7e3cdd508bc64",
+  "independent_candidate_regions": 8,
+  "candidate_cells": 37,
+  "eligible_scenes": 268,
+  "scenes_processed": 129,
+  "qa_rejections": 139,
+  "failures": 0,
+  "qualified_dates": 96,
+  "supported_region_season_years": 74,
+  "supported_winter_region_periods": 3,
+  "supported_winter_region_periods_positive": 2,
+  "supported_winter_region_periods_gt_3K": 1,
+  "interpretation": "Descriptive independent seasonal transfer of fixed pilot regions; not ground-truth fires. Single-cell regions are particularly uncertain."
+}

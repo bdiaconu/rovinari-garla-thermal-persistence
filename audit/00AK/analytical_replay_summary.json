@@ -1,0 +1,25 @@
+{
+  "stage": "00AK",
+  "scientific_output_replay_pass": true,
+  "tables_passed": 17,
+  "rasters_exact": 1,
+  "configuration_and_summary_passed": 2,
+  "png_pixels_exact": 5,
+  "pdf_structure_valid": 5,
+  "byte_identical_tables": 17,
+  "verified_inputs": 140,
+  "source_archive": "5633553faf551937188cbd6af766e78a9fd466efbdfa383f3a53bd52e9924cde",
+  "source_notebook": "e18bafa48bc3c2118829c35f083a30bc9283c526c7baee8420f457de49fbf7e5",
+  "upstream_00AJ": "0420649344008eca6c1023058827972f2fcddc993e01a7a4a09061f4cd564463",
+  "baseline": "50fd36516540051bd6c0b33b99003147cfb2e9f88abe8f18993e3b4b56487bfa",
+  "atol": 1e-08,
+  "rtol": 0,
+  "model_fit_status": {
+    "fitted": 292,
+    "insufficient": 76
+  },
+  "verified_scenes": 82,
+  "primary_scenes": 68,
+  "pseudo_targets": 176,
+  "scope": "Frozen arrays. Buffered spatial validation and joint annual and spatial holdout. Insufficient support retained. PDF structure only. Figures reported separately."
+}

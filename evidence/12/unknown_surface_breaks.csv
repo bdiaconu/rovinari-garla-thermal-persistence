@@ -1,0 +1,225 @@
+sensor,track,candidate_id,metric,scope,status,n,n_admissible,step,bic_gain_vs_no_break,last_before_month,first_after_month
+S1,Ascending orbit 29,1,VH_dB,All,ok,72,47.0,0.7241854881538256,2.86014997429689,2022-06,2022-07
+S1,Ascending orbit 29,1,VH_minus_VV_dB,All,ok,72,47.0,0.36044012251893986,-6.275410419952744,2022-05,2022-06
+S1,Ascending orbit 29,1,VV_dB,All,ok,72,47.0,0.41651344209385266,-5.070884025926057,2022-06,2022-07
+S1,Ascending orbit 29,2,VH_dB,All,ok,72,47.0,0.8308382407136782,5.09820234757095,2022-05,2022-06
+S1,Ascending orbit 29,2,VH_minus_VV_dB,All,ok,72,47.0,-1.9340498663322339,43.56395837560757,2020-04,2020-05
+S1,Ascending orbit 29,2,VV_dB,All,ok,72,47.0,1.6793179413993686,21.846387974403562,2020-04,2020-05
+S1,Ascending orbit 29,3,VH_dB,All,ok,72,47.0,0.6504959319275162,-0.6815460704931198,2022-06,2022-07
+S1,Ascending orbit 29,3,VH_minus_VV_dB,All,ok,72,47.0,-1.1178162529868467,1.9812980778361453,2019-01,2019-02
+S1,Ascending orbit 29,3,VV_dB,All,ok,72,47.0,0.5046873602064023,-2.5551486076399126,2020-09,2020-10
+S1,Ascending orbit 29,4,VH_dB,All,ok,72,47.0,1.028866792545539,10.106828231907079,2019-09,2019-10
+S1,Ascending orbit 29,4,VH_minus_VV_dB,All,ok,72,47.0,0.5465955514197035,-1.742278154243997,2021-02,2021-03
+S1,Ascending orbit 29,4,VV_dB,All,ok,72,47.0,1.1450215724770652,-1.8168949974491877,2022-04,2022-05
+S1,Ascending orbit 29,5,VH_dB,All,ok,72,47.0,-3.090487728154935,65.06385459561157,2019-01,2019-02
+S1,Ascending orbit 29,5,VH_minus_VV_dB,All,ok,72,47.0,-1.2435425881854072,4.214213335670573,2022-08,2022-09
+S1,Ascending orbit 29,5,VV_dB,All,ok,72,47.0,-3.3185236225396633,29.13996692076293,2019-01,2019-02
+S1,Ascending orbit 29,6,VH_dB,All,ok,72,47.0,-0.5414161132889063,-1.3663664244542497,2020-05,2020-06
+S1,Ascending orbit 29,6,VH_minus_VV_dB,All,ok,72,47.0,-0.8564921133206559,15.098921464758023,2020-06,2020-07
+S1,Ascending orbit 29,6,VV_dB,All,ok,72,47.0,0.5864428374160009,-2.81754328243219,2020-02,2020-03
+S1,Ascending orbit 29,7,VH_dB,All,ok,72,47.0,-1.6120726676708559,13.407629694320937,2019-07,2019-08
+S1,Ascending orbit 29,7,VH_minus_VV_dB,All,ok,72,47.0,-1.5739882727512065,33.42330867474429,2019-09,2019-10
+S1,Ascending orbit 29,7,VV_dB,All,ok,72,47.0,0.5137552904280519,-5.6274737288233325,2020-11,2020-12
+S1,Ascending orbit 29,8,VH_dB,All,ok,72,47.0,0.911865786170664,17.636361312439675,2022-04,2022-05
+S1,Ascending orbit 29,8,VH_minus_VV_dB,All,ok,72,47.0,-0.9341811205830507,-0.4935990212007155,2020-04,2020-05
+S1,Ascending orbit 29,8,VV_dB,All,ok,72,47.0,1.587973723357183,18.687628694696578,2020-04,2020-05
+S1,Descending orbit 7,1,VH_dB,All,ok,72,47.0,0.641222154360903,9.304870114017932,2020-12,2021-01
+S1,Descending orbit 7,1,VH_minus_VV_dB,All,ok,72,47.0,-0.5084338125146616,-2.5251301756037012,2022-04,2022-05
+S1,Descending orbit 7,1,VV_dB,All,ok,72,47.0,0.8691483807064467,13.42097519979374,2021-11,2021-12
+S1,Descending orbit 7,2,VH_dB,All,ok,72,47.0,-0.9178774177792008,13.231382014493539,2021-04,2021-05
+S1,Descending orbit 7,2,VH_minus_VV_dB,All,ok,72,47.0,-1.6299140019957903,40.90330297973616,2020-05,2020-06
+S1,Descending orbit 7,2,VV_dB,All,ok,72,47.0,1.7447312997411026,25.251090338365003,2020-04,2020-05
+S1,Descending orbit 7,3,VH_dB,All,ok,72,47.0,0.3551950945443306,-6.467532532996742,2020-12,2021-01
+S1,Descending orbit 7,3,VH_minus_VV_dB,All,ok,72,47.0,-0.8023274383360034,-1.4208842688631487,2019-02,2019-03
+S1,Descending orbit 7,3,VV_dB,All,ok,72,47.0,0.9737806850907732,3.2335552416248436,2019-07,2019-08
+S1,Descending orbit 7,4,VH_dB,All,ok,72,47.0,0.9255152055875784,1.1256035817624195,2022-02,2022-03
+S1,Descending orbit 7,4,VH_minus_VV_dB,All,ok,72,47.0,0.4681530511187516,-4.741670382398069,2020-12,2021-01
+S1,Descending orbit 7,4,VV_dB,All,ok,72,47.0,1.6317613384805814,1.9850588839465253,2022-03,2022-04
+S1,Descending orbit 7,5,VH_dB,All,ok,72,47.0,-2.9962139993589583,44.933522559535206,2019-01,2019-02
+S1,Descending orbit 7,5,VH_minus_VV_dB,All,ok,72,47.0,-1.7527787627247378,9.677943351632186,2022-06,2022-07
+S1,Descending orbit 7,5,VV_dB,All,ok,72,47.0,-3.145380047101917,14.112836688153246,2019-01,2019-02
+S1,Descending orbit 7,6,VH_dB,All,ok,72,47.0,-5.341071682747408,84.09196079843106,2021-02,2021-03
+S1,Descending orbit 7,6,VH_minus_VV_dB,All,ok,72,47.0,4.027082049646482,93.74098713647321,2021-10,2021-11
+S1,Descending orbit 7,6,VV_dB,All,ok,72,47.0,-9.330115755881959,140.21010380389419,2021-10,2021-11
+S1,Descending orbit 7,7,VH_dB,All,ok,72,47.0,-1.5703143072662682,15.421076706711998,2021-02,2021-03
+S1,Descending orbit 7,7,VH_minus_VV_dB,All,ok,72,47.0,-0.9774038503145401,12.24449741837624,2020-10,2020-11
+S1,Descending orbit 7,7,VV_dB,All,ok,72,47.0,-1.5877795353112387,10.004296160399784,2022-11,2022-12
+S1,Descending orbit 7,8,VH_dB,All,ok,72,47.0,0.6762541588474877,6.782597843618673,2019-06,2019-07
+S1,Descending orbit 7,8,VH_minus_VV_dB,All,ok,72,47.0,-0.5462005546032107,-5.876982723408956,2020-08,2020-09
+S1,Descending orbit 7,8,VV_dB,All,ok,72,47.0,0.8865691658980859,-1.5514976826816946,2020-05,2020-06
+S2,Optical,1,BSI,All,insufficient_support,27,,,,,
+S2,Optical,1,BSI,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,1,MNDWI,All,insufficient_support,27,,,,,
+S2,Optical,1,MNDWI,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,1,NBR,All,insufficient_support,27,,,,,
+S2,Optical,1,NBR,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,1,NDMI,All,insufficient_support,27,,,,,
+S2,Optical,1,NDMI,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,1,NDVI,All,insufficient_support,27,,,,,
+S2,Optical,1,NDVI,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,1,SWIR1,All,insufficient_support,27,,,,,
+S2,Optical,1,SWIR1,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,1,SWIR2,All,insufficient_support,27,,,,,
+S2,Optical,1,SWIR2,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,1,bare_fraction,All,insufficient_support,27,,,,,
+S2,Optical,1,bare_fraction,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,1,brightness,All,insufficient_support,27,,,,,
+S2,Optical,1,brightness,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,1,vegetation_fraction,All,insufficient_support,27,,,,,
+S2,Optical,1,vegetation_fraction,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,1,water_fraction,All,insufficient_support,27,,,,,
+S2,Optical,1,water_fraction,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,2,BSI,All,insufficient_support,27,,,,,
+S2,Optical,2,BSI,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,2,MNDWI,All,insufficient_support,27,,,,,
+S2,Optical,2,MNDWI,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,2,NBR,All,insufficient_support,27,,,,,
+S2,Optical,2,NBR,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,2,NDMI,All,insufficient_support,27,,,,,
+S2,Optical,2,NDMI,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,2,NDVI,All,insufficient_support,27,,,,,
+S2,Optical,2,NDVI,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,2,SWIR1,All,insufficient_support,27,,,,,
+S2,Optical,2,SWIR1,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,2,SWIR2,All,insufficient_support,27,,,,,
+S2,Optical,2,SWIR2,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,2,bare_fraction,All,insufficient_support,27,,,,,
+S2,Optical,2,bare_fraction,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,2,brightness,All,insufficient_support,27,,,,,
+S2,Optical,2,brightness,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,2,vegetation_fraction,All,insufficient_support,27,,,,,
+S2,Optical,2,vegetation_fraction,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,2,water_fraction,All,insufficient_support,27,,,,,
+S2,Optical,2,water_fraction,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,3,BSI,All,insufficient_support,27,,,,,
+S2,Optical,3,BSI,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,3,MNDWI,All,insufficient_support,27,,,,,
+S2,Optical,3,MNDWI,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,3,NBR,All,insufficient_support,27,,,,,
+S2,Optical,3,NBR,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,3,NDMI,All,insufficient_support,27,,,,,
+S2,Optical,3,NDMI,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,3,NDVI,All,insufficient_support,27,,,,,
+S2,Optical,3,NDVI,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,3,SWIR1,All,insufficient_support,27,,,,,
+S2,Optical,3,SWIR1,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,3,SWIR2,All,insufficient_support,27,,,,,
+S2,Optical,3,SWIR2,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,3,bare_fraction,All,insufficient_support,27,,,,,
+S2,Optical,3,bare_fraction,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,3,brightness,All,insufficient_support,27,,,,,
+S2,Optical,3,brightness,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,3,vegetation_fraction,All,insufficient_support,27,,,,,
+S2,Optical,3,vegetation_fraction,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,3,water_fraction,All,insufficient_support,27,,,,,
+S2,Optical,3,water_fraction,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,4,BSI,All,insufficient_support,27,,,,,
+S2,Optical,4,BSI,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,4,MNDWI,All,insufficient_support,27,,,,,
+S2,Optical,4,MNDWI,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,4,NBR,All,insufficient_support,27,,,,,
+S2,Optical,4,NBR,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,4,NDMI,All,insufficient_support,27,,,,,
+S2,Optical,4,NDMI,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,4,NDVI,All,insufficient_support,27,,,,,
+S2,Optical,4,NDVI,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,4,SWIR1,All,insufficient_support,27,,,,,
+S2,Optical,4,SWIR1,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,4,SWIR2,All,insufficient_support,27,,,,,
+S2,Optical,4,SWIR2,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,4,bare_fraction,All,insufficient_support,27,,,,,
+S2,Optical,4,bare_fraction,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,4,brightness,All,insufficient_support,27,,,,,
+S2,Optical,4,brightness,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,4,vegetation_fraction,All,insufficient_support,27,,,,,
+S2,Optical,4,vegetation_fraction,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,4,water_fraction,All,insufficient_support,27,,,,,
+S2,Optical,4,water_fraction,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,5,BSI,All,insufficient_support,24,,,,,
+S2,Optical,5,BSI,S2 dates not used in 03,insufficient_support,23,,,,,
+S2,Optical,5,MNDWI,All,insufficient_support,24,,,,,
+S2,Optical,5,MNDWI,S2 dates not used in 03,insufficient_support,23,,,,,
+S2,Optical,5,NBR,All,insufficient_support,24,,,,,
+S2,Optical,5,NBR,S2 dates not used in 03,insufficient_support,23,,,,,
+S2,Optical,5,NDMI,All,insufficient_support,24,,,,,
+S2,Optical,5,NDMI,S2 dates not used in 03,insufficient_support,23,,,,,
+S2,Optical,5,NDVI,All,insufficient_support,24,,,,,
+S2,Optical,5,NDVI,S2 dates not used in 03,insufficient_support,23,,,,,
+S2,Optical,5,SWIR1,All,insufficient_support,24,,,,,
+S2,Optical,5,SWIR1,S2 dates not used in 03,insufficient_support,23,,,,,
+S2,Optical,5,SWIR2,All,insufficient_support,24,,,,,
+S2,Optical,5,SWIR2,S2 dates not used in 03,insufficient_support,23,,,,,
+S2,Optical,5,bare_fraction,All,insufficient_support,24,,,,,
+S2,Optical,5,bare_fraction,S2 dates not used in 03,insufficient_support,23,,,,,
+S2,Optical,5,brightness,All,insufficient_support,24,,,,,
+S2,Optical,5,brightness,S2 dates not used in 03,insufficient_support,23,,,,,
+S2,Optical,5,vegetation_fraction,All,insufficient_support,24,,,,,
+S2,Optical,5,vegetation_fraction,S2 dates not used in 03,insufficient_support,23,,,,,
+S2,Optical,5,water_fraction,All,insufficient_support,24,,,,,
+S2,Optical,5,water_fraction,S2 dates not used in 03,insufficient_support,23,,,,,
+S2,Optical,6,BSI,All,insufficient_support,27,,,,,
+S2,Optical,6,BSI,S2 dates not used in 03,insufficient_support,23,,,,,
+S2,Optical,6,MNDWI,All,insufficient_support,27,,,,,
+S2,Optical,6,MNDWI,S2 dates not used in 03,insufficient_support,23,,,,,
+S2,Optical,6,NBR,All,insufficient_support,27,,,,,
+S2,Optical,6,NBR,S2 dates not used in 03,insufficient_support,23,,,,,
+S2,Optical,6,NDMI,All,insufficient_support,27,,,,,
+S2,Optical,6,NDMI,S2 dates not used in 03,insufficient_support,23,,,,,
+S2,Optical,6,NDVI,All,insufficient_support,27,,,,,
+S2,Optical,6,NDVI,S2 dates not used in 03,insufficient_support,23,,,,,
+S2,Optical,6,SWIR1,All,insufficient_support,27,,,,,
+S2,Optical,6,SWIR1,S2 dates not used in 03,insufficient_support,23,,,,,
+S2,Optical,6,SWIR2,All,insufficient_support,27,,,,,
+S2,Optical,6,SWIR2,S2 dates not used in 03,insufficient_support,23,,,,,
+S2,Optical,6,bare_fraction,All,insufficient_support,27,,,,,
+S2,Optical,6,bare_fraction,S2 dates not used in 03,insufficient_support,23,,,,,
+S2,Optical,6,brightness,All,insufficient_support,27,,,,,
+S2,Optical,6,brightness,S2 dates not used in 03,insufficient_support,23,,,,,
+S2,Optical,6,vegetation_fraction,All,insufficient_support,27,,,,,
+S2,Optical,6,vegetation_fraction,S2 dates not used in 03,insufficient_support,23,,,,,
+S2,Optical,6,water_fraction,All,insufficient_support,27,,,,,
+S2,Optical,6,water_fraction,S2 dates not used in 03,insufficient_support,23,,,,,
+S2,Optical,7,BSI,All,insufficient_support,27,,,,,
+S2,Optical,7,BSI,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,7,MNDWI,All,insufficient_support,27,,,,,
+S2,Optical,7,MNDWI,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,7,NBR,All,insufficient_support,27,,,,,
+S2,Optical,7,NBR,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,7,NDMI,All,insufficient_support,27,,,,,
+S2,Optical,7,NDMI,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,7,NDVI,All,insufficient_support,27,,,,,
+S2,Optical,7,NDVI,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,7,SWIR1,All,insufficient_support,27,,,,,
+S2,Optical,7,SWIR1,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,7,SWIR2,All,insufficient_support,27,,,,,
+S2,Optical,7,SWIR2,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,7,bare_fraction,All,insufficient_support,27,,,,,
+S2,Optical,7,bare_fraction,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,7,brightness,All,insufficient_support,27,,,,,
+S2,Optical,7,brightness,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,7,vegetation_fraction,All,insufficient_support,27,,,,,
+S2,Optical,7,vegetation_fraction,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,7,water_fraction,All,insufficient_support,27,,,,,
+S2,Optical,7,water_fraction,S2 dates not used in 03,insufficient_support,25,,,,,
+S2,Optical,8,BSI,All,insufficient_support,19,,,,,
+S2,Optical,8,BSI,S2 dates not used in 03,insufficient_support,17,,,,,
+S2,Optical,8,MNDWI,All,insufficient_support,19,,,,,
+S2,Optical,8,MNDWI,S2 dates not used in 03,insufficient_support,17,,,,,
+S2,Optical,8,NBR,All,insufficient_support,19,,,,,
+S2,Optical,8,NBR,S2 dates not used in 03,insufficient_support,17,,,,,
+S2,Optical,8,NDMI,All,insufficient_support,19,,,,,
+S2,Optical,8,NDMI,S2 dates not used in 03,insufficient_support,17,,,,,
+S2,Optical,8,NDVI,All,insufficient_support,19,,,,,
+S2,Optical,8,NDVI,S2 dates not used in 03,insufficient_support,17,,,,,
+S2,Optical,8,SWIR1,All,insufficient_support,19,,,,,
+S2,Optical,8,SWIR1,S2 dates not used in 03,insufficient_support,17,,,,,
+S2,Optical,8,SWIR2,All,insufficient_support,19,,,,,
+S2,Optical,8,SWIR2,S2 dates not used in 03,insufficient_support,17,,,,,
+S2,Optical,8,bare_fraction,All,insufficient_support,19,,,,,
+S2,Optical,8,bare_fraction,S2 dates not used in 03,insufficient_support,17,,,,,
+S2,Optical,8,brightness,All,insufficient_support,19,,,,,
+S2,Optical,8,brightness,S2 dates not used in 03,insufficient_support,17,,,,,
+S2,Optical,8,vegetation_fraction,All,insufficient_support,19,,,,,
+S2,Optical,8,vegetation_fraction,S2 dates not used in 03,insufficient_support,17,,,,,
+S2,Optical,8,water_fraction,All,insufficient_support,19,,,,,
+S2,Optical,8,water_fraction,S2 dates not used in 03,insufficient_support,17,,,,,

@@ -1,0 +1,12 @@
+component,metric,n_new,n_old,n_common,n_support_mismatches,max_absolute_difference,tolerance,status
+original fold,n_reference_test,504,504,504,0,0.0,0.0,verified
+original fold,n_target_complete,504,504,504,0,0.0,0.0,verified
+original fold,n_target_applicable,504,504,504,0,0.0,0.0,verified
+original fold,applicable_n,504,504,504,0,0.0,0.0,verified
+original fold,all_MAE_K,504,504,504,0,4.440892098500626e-16,0.02,verified
+original fold,applicable_MAE_K,504,504,504,0,4.440892098500626e-16,0.02,verified
+original fold,distance_q95,504,504,504,0,8.881784197001252e-16,0.02,verified
+original placebo,n_supported_cells,28864,28864,28864,0,0.0,0.0,verified
+original placebo,residual_K,28864,28864,28864,0,1.7763568394002505e-15,0.02,verified
+original R2 ensemble,n_applicable_folds,656,656,656,0,0.0,0.0,verified
+original R2 ensemble,predicted_LST_C,656,656,656,0,7.105427357601002e-15,0.02,verified

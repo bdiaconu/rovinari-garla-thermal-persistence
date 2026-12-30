@@ -1,0 +1,26 @@
+{
+  "geometry_source_archive": "04_Rovinari_Spectral_Topographic_Thermal_Residuals_v1.0_20261220T113347Z_3f04d0.zip",
+  "geometry_source_sha256": "0403a4ecb3f2b3960d02705ddb6a589e41907b2689adc8811fbeff6a1b6df0dc",
+  "night_source_archive": "05_Rovinari_ECOSTRESS_Nocturnal_Validation_v1.1_20261220T134728Z_c36f3e.zip",
+  "night_source_sha256": "9dfd22bcb8b999ccf8fef337e12b3cdc7ac0dae6c25c8fca891c6de8624bce5f",
+  "frozen_catalog_overpasses": 1516,
+  "day_eligible": 899,
+  "primary_selected": 180,
+  "pair_enrichment_selected": 12,
+  "required_tiles": 192,
+  "processed_tiles": 192,
+  "unique_primary_days": 80,
+  "unique_pair_days": 82,
+  "prior_unique_nights": 61,
+  "R2_valid_primary_local_days": 54,
+  "R2_valid_primary_matched_days": 54,
+  "pair_counts_metadata": {
+    "24": 4,
+    "72": 4
+  },
+  "R2_valid_matched_pairs": {
+    "24": 2,
+    "72": 2
+  },
+  "interpretation": "Same-sensor distribution and temporal sensitivity; selected nighttime data from exact experiment 05. No causal inference or absence-of-combustion claim."
+}

@@ -1,0 +1,17 @@
+{
+  "stage": "00AI",
+  "scientific_output_replay_pass": true,
+  "tables_passed": 26,
+  "configuration_and_summary_passed": 2,
+  "png_pixels_exact": 4,
+  "pdf_structure_valid": 4,
+  "byte_identical_tables": 24,
+  "verified_inputs": 498,
+  "source_archive": "21ef7b5e31a6fed74aa7dbf31a95e94a18af6e624403d8975c9e6555ae05df29",
+  "source_notebook": "a80fc816f81ca3676aaf7c87050b561d8da6cc2b4786d7f67cfa5ed342e66f70",
+  "upstream_00AH": "69827d8d4319a2caa1e392ebc0fa4b7a60998a3a661cc694b65cf5a0117c15a3",
+  "baseline": "50fd36516540051bd6c0b33b99003147cfb2e9f88abe8f18993e3b4b56487bfa",
+  "atol": 1e-08,
+  "rtol": 0,
+  "scope": "Frozen HLS inventory and historical catalog logs are inputs. Replayed 96 thermal crops, 308 masks and 94 spectral arrays. Two cache status fields verified separately. Figure diagnostics independent of scientific pass. PDF structure only."
+}

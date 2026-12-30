@@ -1,0 +1,5 @@
+fold,n_reference_train,n_reference_test,n_fixed_patches
+0,406,364,51
+1,491,301,41
+2,403,343,49
+3,522,279,35

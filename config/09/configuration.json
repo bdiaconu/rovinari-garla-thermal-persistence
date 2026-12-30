@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "source_archives": {
+    "4": "04_Rovinari_Spectral_Topographic_Thermal_Residuals_v1.0_20261220T113347Z_3f04d0.zip",
+    "6": "06_Rovinari_ECOSTRESS_Day_Night_Thermal_Specificity_v1.1_20261220T144243Z_0a69bc.zip",
+    "7": "07_Rovinari_ECOSTRESS_Meteorological_Modulation_v1.0_20261220T151109Z_0f8f1d.zip",
+    "8": "08_Rovinari_ECOSTRESS_Spatial_Placebo_Specificity_v1.0_20261220T152920Z_3c9733.zip"
+  },
+  "source_sha256": {
+    "4": "0403a4ecb3f2b3960d02705ddb6a589e41907b2689adc8811fbeff6a1b6df0dc",
+    "6": "15c5bb416363fde1ca09252a2aa23e524c3bd56bc9f0f89c71124cbbf12e124c",
+    "7": "1e3ee3c60e0593ced51b4394276e4c04967f68a236696908e87c3b97b74e6386",
+    "8": "c7dd0134fa5cc0a08351dd91a05ea0ea0eaed9e8761398108f7af24d5abbf033"
+  },
+  "archived_report_date": "2022-02-18",
+  "min_placebos": 10,
+  "min_placebo_fraction": 0.5,
+  "min_total_dates": 20,
+  "min_total_years": 5,
+  "min_side_dates": 8,
+  "min_side_years": 2,
+  "min_side_span_days": 365,
+  "balanced_core_fraction_each_half": 0.5,
+  "min_placebo_scan_pairs": 10,
+  "focus_regions": [
+    2,
+    5
+  ],
+  "winsor_quantiles": [
+    0.05,
+    0.95
+  ],
+  "weather_features": [
+    "solar_24h_MJ_m2",
+    "soil_moisture_m3_m3",
+    "log_precip_72h"
+  ],
+  "primary_model": "Annual harmonic + solar elevation; one unknown level shift",
+  "null_diagnostic": "Calendar-year wild residual sign flips; re-search all admissible breaks; approximate only; no causal claim",
+  "date_rule": "Only compare to report date after scan; split is the interval between consecutive observed dates"
+}
