@@ -1,6 +1,8 @@
 # Rovinari–Gârla | Thermal persistence and surface disturbance
 
-Private research repository • v0.4.0 candidate • 29 December 2026
+[Proposed license scope](LICENSING.md) · [Source notices](THIRD_PARTY_NOTICES.md)
+
+Private research repository • v0.4.1 candidate • 30 December 2026
 
 [Reproduction guide and validation record](REPRODUCIBILITY.md) · [Data access and release notes](RELEASE.md)
 
@@ -8,7 +10,7 @@ This snapshot connects the Rovinari–Gârla analysis to the reported values in 
 
 ## Companion data
 
-For the separated data candidate copy its inputs/ folder to portable/inputs/ before the model replay. See THIRD_PARTY_NOTICES.md and LICENSE_PROPOSAL.md. The offline checks and benchmark run without this folder.
+For the separated data candidate copy its inputs/ folder to portable/inputs/ before the model replay. See THIRD_PARTY_NOTICES.md and LICENSING.md. The offline checks and benchmark run without this folder.
 
 ## Start here
 
@@ -60,4 +62,4 @@ python portable/run.py
 
 The runner validates 140 archived arrays and 16 upstream files, refits the spatial and temporal models of experiment 17, then passes its fresh predictions to experiment 18. Solar geometry for 18 comes from the new scene design. A separate copy of the archived software record documents the reference environment. Software version tables are diagnostic. Model and benchmark CSV checks require matching schemas, exact discrete values and absolute tolerance 1e-8 for floats. JSON values and raster arrays must match. Figures are generated separately from the numerical acceptance checks. Each invocation writes a new directory under results/.
 
-Custodian only — To prepare the inputs from the code package, run python portable/export.py PATH_TO_ROVINARI with the original project root. This is unnecessary for the companion package. The 00AM files document the prior v0.1.0 verification only. Review rights for satellite derivatives and third-party data before sharing either package.
+Custodian only — To prepare the inputs from the code package, run python portable/export.py PATH_TO_ROVINARI with the original project root. This is unnecessary for the companion package. The 00AM files document the prior v0.1.1 verification only. Review rights for satellite derivatives and third-party data before sharing either package.
